@@ -1,0 +1,222 @@
+{
+ "sheets": {
+  "train": {
+   "sheet": "train_sheet.jpg",
+   "fullres": "train_fullres.jpg",
+   "fullres_name": "train_aimed_a_00004",
+   "picked": [
+    "train_aimed_a_00006",
+    "train_aimed_a_00004",
+    "train_aimed_a_00062",
+    "train_aimed_a_00018",
+    "train_aimed_a_00002",
+    "train_aimed_a_00009",
+    "train_aimed_a_00010",
+    "train_aimed_a_00008",
+    "train_aimed_b_00233"
+   ]
+  },
+  "val": {
+   "sheet": "val_sheet.jpg",
+   "fullres": "val_fullres.jpg",
+   "fullres_name": "val_mix_00000",
+   "picked": [
+    "val_mix_00000",
+    "val_mix_00001",
+    "val_mix_00005",
+    "val_mix_00006",
+    "val_mix_00014",
+    "val_mix_00053",
+    "val_mix_00010",
+    "val_mix_00101",
+    "val_mix_00074"
+   ]
+  },
+  "test": {
+   "sheet": "test_sheet.jpg",
+   "fullres": "test_fullres.jpg",
+   "fullres_name": "test_mix_00004",
+   "picked": [
+    "test_mix_00005",
+    "test_mix_00000",
+    "test_mix_00004",
+    "test_mix_00014",
+    "test_mix_00010",
+    "test_mix_00036",
+    "test_mix_00002",
+    "test_mix_00038",
+    "test_mix_00025"
+   ]
+  }
+ },
+ "picked": {
+  "train": [
+   {
+    "name": "train_aimed_a_00006",
+    "reason": "3 gates / clear",
+    "labels": 3,
+    "water": "clear"
+   },
+   {
+    "name": "train_aimed_a_00004",
+    "reason": "3 gates / training",
+    "labels": 3,
+    "water": "training"
+   },
+   {
+    "name": "train_aimed_a_00062",
+    "reason": "3 gates / overcast",
+    "labels": 3,
+    "water": "overcast"
+   },
+   {
+    "name": "train_aimed_a_00018",
+    "reason": "2 gates / clear",
+    "labels": 2,
+    "water": "clear"
+   },
+   {
+    "name": "train_aimed_a_00002",
+    "reason": "2 gates / clipped",
+    "labels": 2,
+    "water": "overcast"
+   },
+   {
+    "name": "train_aimed_a_00009",
+    "reason": "1 gate / clipped",
+    "labels": 1,
+    "water": "clear"
+   },
+   {
+    "name": "train_aimed_a_00010",
+    "reason": "1 gate / near",
+    "labels": 1,
+    "water": "training"
+   },
+   {
+    "name": "train_aimed_a_00008",
+    "reason": "1 gate / mid",
+    "labels": 1,
+    "water": "overcast"
+   },
+   {
+    "name": "train_aimed_b_00233",
+    "reason": "1 gate / far",
+    "labels": 1,
+    "water": "clear"
+   }
+  ],
+  "val": [
+   {
+    "name": "val_mix_00000",
+    "reason": "3 gates / clear",
+    "labels": 3,
+    "water": "clear"
+   },
+   {
+    "name": "val_mix_00001",
+    "reason": "3 gates / training",
+    "labels": 3,
+    "water": "training"
+   },
+   {
+    "name": "val_mix_00005",
+    "reason": "3 gates / overcast",
+    "labels": 3,
+    "water": "overcast"
+   },
+   {
+    "name": "val_mix_00006",
+    "reason": "2 gates / clear",
+    "labels": 2,
+    "water": "clear"
+   },
+   {
+    "name": "val_mix_00014",
+    "reason": "2 gates / clipped",
+    "labels": 2,
+    "water": "overcast"
+   },
+   {
+    "name": "val_mix_00053",
+    "reason": "1 gate / clipped",
+    "labels": 1,
+    "water": "overcast"
+   },
+   {
+    "name": "val_mix_00010",
+    "reason": "1 gate / near",
+    "labels": 1,
+    "water": "training"
+   },
+   {
+    "name": "val_mix_00101",
+    "reason": "1 gate / mid",
+    "labels": 1,
+    "water": "training"
+   },
+   {
+    "name": "val_mix_00074",
+    "reason": "1 gate / far",
+    "labels": 1,
+    "water": "overcast"
+   }
+  ],
+  "test": [
+   {
+    "name": "test_mix_00005",
+    "reason": "3 gates / clear",
+    "labels": 3,
+    "water": "clear"
+   },
+   {
+    "name": "test_mix_00000",
+    "reason": "3 gates / training",
+    "labels": 3,
+    "water": "training"
+   },
+   {
+    "name": "test_mix_00004",
+    "reason": "3 gates / overcast",
+    "labels": 3,
+    "water": "overcast"
+   },
+   {
+    "name": "test_mix_00014",
+    "reason": "2 gates / clear",
+    "labels": 2,
+    "water": "clear"
+   },
+   {
+    "name": "test_mix_00010",
+    "reason": "2 gates / clipped",
+    "labels": 2,
+    "water": "overcast"
+   },
+   {
+    "name": "test_mix_00036",
+    "reason": "1 gate / clipped",
+    "labels": 1,
+    "water": "overcast"
+   },
+   {
+    "name": "test_mix_00002",
+    "reason": "1 gate / near",
+    "labels": 1,
+    "water": "clear"
+   },
+   {
+    "name": "test_mix_00038",
+    "reason": "1 gate / mid",
+    "labels": 1,
+    "water": "overcast"
+   },
+   {
+    "name": "test_mix_00025",
+    "reason": "1 gate / far",
+    "labels": 1,
+    "water": "clear"
+   }
+  ]
+ }
+}

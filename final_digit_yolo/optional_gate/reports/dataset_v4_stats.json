@@ -1,0 +1,141 @@
+{
+ "total": {
+  "images": 898,
+  "labels": 898,
+  "boxes": 1400,
+  "empty_label_images": 274,
+  "multi_gate_images": 488,
+  "three_gate_images": 288,
+  "clipped_boxes": 237
+ },
+ "splits": {
+  "train": {
+   "images": 651,
+   "labels": 651,
+   "boxes": 955,
+   "empty_label_images": 224,
+   "multi_gate_images": 329,
+   "three_gate_images": 199,
+   "images_by_water": {
+    "clear": 213,
+    "overcast": 221,
+    "training": 217
+   },
+   "boxes_by_water": {
+    "training": 390,
+    "overcast": 260,
+    "clear": 305
+   },
+   "boxes_by_gate": {
+    "gate_center": 342,
+    "gate_right": 336,
+    "gate_left": 277
+   },
+   "boxes_by_depth": {
+    "<3m": 153,
+    "3-4.5m": 200,
+    "4.5-6m": 223,
+    "6-8m": 247,
+    ">=8m": 132
+   },
+   "boxes_by_vis": {
+    "1.00": 509,
+    "0.95-0.99": 174,
+    "0.80-0.94": 240,
+    "<0.80": 32
+   },
+   "images_by_branch": {
+    "negative": 72,
+    "aimed": 285,
+    "hard": 135,
+    "roam": 159
+   },
+   "clipped_boxes": 174
+  },
+  "val": {
+   "images": 118,
+   "labels": 118,
+   "boxes": 209,
+   "empty_label_images": 23,
+   "multi_gate_images": 79,
+   "three_gate_images": 35,
+   "images_by_water": {
+    "clear": 37,
+    "training": 39,
+    "overcast": 42
+   },
+   "boxes_by_water": {
+    "clear": 65,
+    "training": 74,
+    "overcast": 70
+   },
+   "boxes_by_gate": {
+    "gate_left": 52,
+    "gate_center": 80,
+    "gate_right": 77
+   },
+   "boxes_by_depth": {
+    "3-4.5m": 63,
+    "4.5-6m": 45,
+    "6-8m": 39,
+    "<3m": 36,
+    ">=8m": 26
+   },
+   "boxes_by_vis": {
+    "0.80-0.94": 44,
+    "1.00": 134,
+    "0.95-0.99": 30,
+    "<0.80": 1
+   },
+   "images_by_branch": {
+    "aimed": 59,
+    "roam": 38,
+    "hard": 21
+   },
+   "clipped_boxes": 42
+  },
+  "test": {
+   "images": 129,
+   "labels": 129,
+   "boxes": 236,
+   "empty_label_images": 27,
+   "multi_gate_images": 80,
+   "three_gate_images": 54,
+   "images_by_water": {
+    "training": 41,
+    "overcast": 43,
+    "clear": 45
+   },
+   "boxes_by_water": {
+    "training": 70,
+    "overcast": 84,
+    "clear": 82
+   },
+   "boxes_by_gate": {
+    "gate_left": 71,
+    "gate_center": 80,
+    "gate_right": 85
+   },
+   "boxes_by_depth": {
+    "3-4.5m": 53,
+    "6-8m": 56,
+    ">=8m": 38,
+    "<3m": 44,
+    "4.5-6m": 45
+   },
+   "boxes_by_vis": {
+    "1.00": 123,
+    "0.95-0.99": 59,
+    "0.80-0.94": 50,
+    "<0.80": 4
+   },
+   "images_by_branch": {
+    "aimed": 69,
+    "roam": 39,
+    "hard": 21
+   },
+   "clipped_boxes": 21
+  }
+ },
+ "note": "dataset_v4 = v2 采集数据按可见掩膜修正 313 个框后，train 另加 72 张无门负样本；val/test 不加负样本。"
+}

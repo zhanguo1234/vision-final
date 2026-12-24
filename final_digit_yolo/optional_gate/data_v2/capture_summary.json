@@ -1,0 +1,103 @@
+{
+ "version": 2,
+ "createdAt": "2026-12-23T07:06:56.128Z",
+ "site": "http://127.0.0.1:8765/",
+ "width": 1280,
+ "height": 720,
+ "fx": 762.722,
+ "cx": 640,
+ "cy": 360,
+ "vis_min": 0.5,
+ "sessions": [
+  {
+   "id": "train_aimed_a",
+   "split": "train",
+   "style": "aimed",
+   "seed": 5101,
+   "accepted": 260,
+   "positives": 260,
+   "background": 0,
+   "boxes": 556,
+   "full_boxes": 469,
+   "clipped_boxes": 87,
+   "attempts": 260,
+   "rejected": {}
+  },
+  {
+   "id": "train_aimed_b",
+   "split": "train",
+   "style": "aimed",
+   "seed": 5202,
+   "accepted": 240,
+   "positives": 240,
+   "background": 0,
+   "boxes": 526,
+   "full_boxes": 449,
+   "clipped_boxes": 77,
+   "attempts": 240,
+   "rejected": {}
+  },
+  {
+   "id": "train_roam",
+   "split": "train",
+   "style": "roam",
+   "seed": 5303,
+   "accepted": 180,
+   "positives": 163,
+   "background": 17,
+   "boxes": 374,
+   "full_boxes": 295,
+   "clipped_boxes": 79,
+   "attempts": 180,
+   "rejected": {}
+  },
+  {
+   "id": "train_hard_bg",
+   "split": "train",
+   "style": "hard",
+   "seed": 5404,
+   "accepted": 150,
+   "positives": 0,
+   "background": 150,
+   "boxes": 0,
+   "full_boxes": 0,
+   "clipped_boxes": 0,
+   "attempts": 193,
+   "rejected": {
+    "has_gate": 43
+   }
+  },
+  {
+   "id": "val_mix",
+   "split": "val",
+   "style": "mix",
+   "seed": 6101,
+   "accepted": 130,
+   "positives": 107,
+   "background": 23,
+   "boxes": 234,
+   "full_boxes": 188,
+   "clipped_boxes": 46,
+   "attempts": 135,
+   "rejected": {
+    "has_gate": 5
+   }
+  },
+  {
+   "id": "test_mix",
+   "split": "test",
+   "style": "mix",
+   "seed": 7101,
+   "accepted": 130,
+   "positives": 103,
+   "background": 27,
+   "boxes": 235,
+   "full_boxes": 214,
+   "clipped_boxes": 21,
+   "attempts": 135,
+   "rejected": {
+    "has_gate": 5
+   }
+  }
+ ]
+}

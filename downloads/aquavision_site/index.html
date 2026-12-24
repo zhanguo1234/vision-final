@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AquaVision · 水下视觉采集</title><link rel="stylesheet" href="style.css">
+<header><div><b><svg width="36" height="30" viewBox="0 0 36 30" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M2 13L10 5L23 18L34 7M2 23L10 15L23 28L34 17"/></svg>AquaVision</b><span>视觉训练池　/　07</span></div></header>
+<main><h1>水下视觉采集</h1>
+<p class="lead">录下黄绳旁的 10 块数字牌，下载视频后在自己的电脑上识别数字。</p>
+<section><article>
+<div class="top"><label>场地 <select id="scene"><option value="digits">识别数字</option><option value="gates">识别门</option></select></label><div class="tabs"><button id="down" aria-pressed="true">下视</button><button id="front" aria-pressed="false">前视</button></div>
+<label>水况 <select id="water"></select></label></div>
+<div class="feed"><canvas id="cam" width="1280" height="720"></canvas><div id="badge">●　实时预览</div><div id="time">00:00</div></div>
+<div class="strip"><span id="hud">起点</span><div class="track"><div id="progress"></div></div><span>终点</span></div>
+</article>
+<aside><h2>开始采集</h2>
+<ol><li>保持下视，点击<strong>开始录像</strong>。</li><li>按住 <kbd>W</kbd> 沿黄绳向前，看到尾端的深色压块后松开。</li><li>点击<strong>停止录像</strong>，下载视频。</li></ol>
+<button id="rec" disabled>●　开始录像</button>
+<a id="latest" hidden download>↓　下载本次录像</a>
+<div id="tip" role="status">正在准备水下画面…</div>
+<div class="buttons"><button id="reset">↺ 回到起点</button><button id="shuffle">⇄ 打乱号牌</button></div>
+<div class="keys"><h3>键盘驾驶</h3>
+<div><span><kbd>W</kbd> <kbd>S</kbd> 前进 / 后退</span><span><kbd>A</kbd> <kbd>D</kbd> 左右平移</span><span><kbd>R</kbd> <kbd>F</kbd> 上浮 / 下潜</span><span><kbd>Q</kbd> <kbd>E</kbd> 左右转向</span><span><kbd>T</kbd> <kbd>G</kbd> 抬头 / 低头</span><span><kbd>空格</kbd> 刹停</span></div></div></aside></section>
+<div id="clips" hidden><h2>本次素材</h2><div id="list"></div></div>
+<details><summary>录完以后要交什么？</summary><p>用自己采集的视频开发数字识别程序。提交代码、标出数字位置和识别结果的视频，以及已识别和遗漏的数字清单。每个数字只统计一次。建议打乱顺序后单独录制测试视频，避免用同一段录像训练和测试。</p></details>
+<footer>模拟相机　1280 × 720　·　WebM　 /　录像仅保留在当前页面，刷新前请下载。</footer></main>
+<script src="build/three.min.js"></script><script src="world.js"></script><script src="rov.js"></script><script src="props.js"></script><script src="water.js"></script><script src="app.js"></script></html>

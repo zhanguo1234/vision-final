@@ -1,0 +1,5 @@
+file 'videos/inference_final/vid_01_clear.mp4'
+file 'videos/inference_final/vid_02_green.mp4'
+file 'videos/inference_final/vid_03_overcast.mp4'
+file 'videos/inference_final/vid_04_training.mp4'
+file 'videos/inference_final/vid_05_green_b.mp4'

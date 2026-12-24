@@ -1,0 +1,6 @@
+﻿path: C:/Users/fgz/Desktop/rbwokd/final_digit_yolo/optional_gate/dataset_v5
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: gate

@@ -1,0 +1,11 @@
+{
+ "name": "gate_yolo11n_v5_edge800_e40",
+ "model": "C:\\Users\\fgz\\Desktop\\rbwokd\\cache\\weights\\yolo11n.pt",
+ "data": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\optional_gate\\dataset_v5\\data.yaml",
+ "epochs": 40,
+ "imgsz": 800,
+ "batch": 8,
+ "workers": 2,
+ "seed": 0,
+ "patience": 15
+}

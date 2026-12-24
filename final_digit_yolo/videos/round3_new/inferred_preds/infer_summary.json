@@ -1,0 +1,76 @@
+{
+ "weights": "final_digit_yolo\\runs\\round3_hard_n_640_e40\\weights\\best.pt",
+ "imgsz": 960,
+ "conf": 0.25,
+ "iou_nms": 0.7,
+ "videos": {
+  "vid_r3_01": {
+   "raw": "final_digit_yolo\\videos\\round3_new\\raw\\vid_r3_01_clear.mp4",
+   "output": "final_digit_yolo\\videos\\round3_new\\inferred\\vid_r3_01_clear.mp4",
+   "name": "clear",
+   "water": "clear",
+   "frames_in": 837,
+   "frames_out": 837,
+   "fps": 30.0,
+   "size": [
+    1280,
+    720
+   ],
+   "seconds": 22.4,
+   "avg_fps": 37.29,
+   "avg_infer_ms": 21.6,
+   "pred_boxes_total": 1309
+  },
+  "vid_r3_02": {
+   "raw": "final_digit_yolo\\videos\\round3_new\\raw\\vid_r3_02_green.mp4",
+   "output": "final_digit_yolo\\videos\\round3_new\\inferred\\vid_r3_02_green.mp4",
+   "name": "green",
+   "water": "green",
+   "frames_in": 837,
+   "frames_out": 837,
+   "fps": 30.0,
+   "size": [
+    1280,
+    720
+   ],
+   "seconds": 19.4,
+   "avg_fps": 43.04,
+   "avg_infer_ms": 17.62,
+   "pred_boxes_total": 1251
+  },
+  "vid_r3_03": {
+   "raw": "final_digit_yolo\\videos\\round3_new\\raw\\vid_r3_03_overcast.mp4",
+   "output": "final_digit_yolo\\videos\\round3_new\\inferred\\vid_r3_03_overcast.mp4",
+   "name": "overcast",
+   "water": "overcast",
+   "frames_in": 837,
+   "frames_out": 837,
+   "fps": 30.0,
+   "size": [
+    1280,
+    720
+   ],
+   "seconds": 17.5,
+   "avg_fps": 47.73,
+   "avg_infer_ms": 15.92,
+   "pred_boxes_total": 1297
+  },
+  "vid_r3_04": {
+   "raw": "final_digit_yolo\\videos\\round3_new\\raw\\vid_r3_04_training.mp4",
+   "output": "final_digit_yolo\\videos\\round3_new\\inferred\\vid_r3_04_training.mp4",
+   "name": "training",
+   "water": "training",
+   "frames_in": 837,
+   "frames_out": 837,
+   "fps": 30.0,
+   "size": [
+    1280,
+    720
+   ],
+   "seconds": 18.0,
+   "avg_fps": 46.39,
+   "avg_infer_ms": 16.49,
+   "pred_boxes_total": 1265
+  }
+ }
+}

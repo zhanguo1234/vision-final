@@ -1,0 +1,1 @@
+D:\ffmpeg\bin\ffmpeg.exe -y -hide_banner -loglevel error -framerate 24 -i _work\optional_gate\video_annot_v5\frames\%06d.jpg -c:v libx264 -preset slow -crf 20 -pix_fmt yuv420p -r 24 -movflags +faststart final_digit_yolo\optional_gate\video_v5\gate_full_inference_24fps.mp4

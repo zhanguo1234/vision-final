@@ -1,0 +1,9198 @@
+{
+ "session": "val_mix",
+ "split": "val",
+ "style": "mix",
+ "seed": 6101,
+ "requested": 130,
+ "accepted": 130,
+ "positives": 107,
+ "background": 23,
+ "attempts": 135,
+ "rejected": {
+  "has_gate": 5
+ },
+ "boxes": 234,
+ "full_boxes": 188,
+ "clipped_boxes": 46,
+ "images": [
+  "val_mix_00000.jpg",
+  "val_mix_00001.jpg",
+  "val_mix_00002.jpg",
+  "val_mix_00003.jpg",
+  "val_mix_00004.jpg",
+  "val_mix_00005.jpg",
+  "val_mix_00006.jpg",
+  "val_mix_00007.jpg",
+  "val_mix_00008.jpg",
+  "val_mix_00009.jpg",
+  "val_mix_00010.jpg",
+  "val_mix_00011.jpg",
+  "val_mix_00012.jpg",
+  "val_mix_00013.jpg",
+  "val_mix_00014.jpg",
+  "val_mix_00015.jpg",
+  "val_mix_00016.jpg",
+  "val_mix_00017.jpg",
+  "val_mix_00018.jpg",
+  "val_mix_00019.jpg",
+  "val_mix_00020.jpg",
+  "val_mix_00021.jpg",
+  "val_mix_00022.jpg",
+  "val_mix_00023.jpg",
+  "val_mix_00024.jpg",
+  "val_mix_00025.jpg",
+  "val_mix_00026.jpg",
+  "val_mix_00027.jpg",
+  "val_mix_00028.jpg",
+  "val_mix_00029.jpg",
+  "val_mix_00030.jpg",
+  "val_mix_00031.jpg",
+  "val_mix_00032.jpg",
+  "val_mix_00033.jpg",
+  "val_mix_00034.jpg",
+  "val_mix_00035.jpg",
+  "val_mix_00036.jpg",
+  "val_mix_00037.jpg",
+  "val_mix_00038.jpg",
+  "val_mix_00039.jpg",
+  "val_mix_00040.jpg",
+  "val_mix_00041.jpg",
+  "val_mix_00042.jpg",
+  "val_mix_00043.jpg",
+  "val_mix_00044.jpg",
+  "val_mix_00045.jpg",
+  "val_mix_00046.jpg",
+  "val_mix_00047.jpg",
+  "val_mix_00048.jpg",
+  "val_mix_00049.jpg",
+  "val_mix_00050.jpg",
+  "val_mix_00051.jpg",
+  "val_mix_00052.jpg",
+  "val_mix_00053.jpg",
+  "val_mix_00054.jpg",
+  "val_mix_00055.jpg",
+  "val_mix_00056.jpg",
+  "val_mix_00057.jpg",
+  "val_mix_00058.jpg",
+  "val_mix_00059.jpg",
+  "val_mix_00060.jpg",
+  "val_mix_00061.jpg",
+  "val_mix_00062.jpg",
+  "val_mix_00063.jpg",
+  "val_mix_00064.jpg",
+  "val_mix_00065.jpg",
+  "val_mix_00066.jpg",
+  "val_mix_00067.jpg",
+  "val_mix_00068.jpg",
+  "val_mix_00069.jpg",
+  "val_mix_00070.jpg",
+  "val_mix_00071.jpg",
+  "val_mix_00072.jpg",
+  "val_mix_00073.jpg",
+  "val_mix_00074.jpg",
+  "val_mix_00075.jpg",
+  "val_mix_00076.jpg",
+  "val_mix_00077.jpg",
+  "val_mix_00078.jpg",
+  "val_mix_00079.jpg",
+  "val_mix_00080.jpg",
+  "val_mix_00081.jpg",
+  "val_mix_00082.jpg",
+  "val_mix_00083.jpg",
+  "val_mix_00084.jpg",
+  "val_mix_00085.jpg",
+  "val_mix_00086.jpg",
+  "val_mix_00087.jpg",
+  "val_mix_00088.jpg",
+  "val_mix_00089.jpg",
+  "val_mix_00090.jpg",
+  "val_mix_00091.jpg",
+  "val_mix_00092.jpg",
+  "val_mix_00093.jpg",
+  "val_mix_00094.jpg",
+  "val_mix_00095.jpg",
+  "val_mix_00096.jpg",
+  "val_mix_00097.jpg",
+  "val_mix_00098.jpg",
+  "val_mix_00099.jpg",
+  "val_mix_00100.jpg",
+  "val_mix_00101.jpg",
+  "val_mix_00102.jpg",
+  "val_mix_00103.jpg",
+  "val_mix_00104.jpg",
+  "val_mix_00105.jpg",
+  "val_mix_00106.jpg",
+  "val_mix_00107.jpg",
+  "val_mix_00108.jpg",
+  "val_mix_00109.jpg",
+  "val_mix_00110.jpg",
+  "val_mix_00111.jpg",
+  "val_mix_00112.jpg",
+  "val_mix_00113.jpg",
+  "val_mix_00114.jpg",
+  "val_mix_00115.jpg",
+  "val_mix_00116.jpg",
+  "val_mix_00117.jpg",
+  "val_mix_00118.jpg",
+  "val_mix_00119.jpg",
+  "val_mix_00120.jpg",
+  "val_mix_00121.jpg",
+  "val_mix_00122.jpg",
+  "val_mix_00123.jpg",
+  "val_mix_00124.jpg",
+  "val_mix_00125.jpg",
+  "val_mix_00126.jpg",
+  "val_mix_00127.jpg",
+  "val_mix_00128.jpg",
+  "val_mix_00129.jpg"
+ ],
+ "records": [
+  {
+   "name": "val_mix_00000",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 1,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -1.402,
+    "y": 1.384,
+    "z": 5.883,
+    "h": 0.0363,
+    "p": 0.0547,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 3.89
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      413,
+      307,
+      748,
+      589
+     ],
+     "yolo": [
+      0.453515625,
+      0.6222222222222222,
+      0.26171875,
+      0.39166666666666666
+     ],
+     "vis_ratio": 0.924,
+     "visible_px": 10061,
+     "total_px": 10892,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.5392,
+      "theta": -4.665
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      716,
+      340,
+      918,
+      524
+     ],
+     "yolo": [
+      0.63828125,
+      0.6,
+      0.1578125,
+      0.25555555555555554
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4473,
+     "total_px": 4473,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.4447,
+      "theta": 13.259
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      943,
+      356,
+      1127,
+      492
+     ],
+     "yolo": [
+      0.80859375,
+      0.5888888888888889,
+      0.14375,
+      0.18888888888888888
+     ],
+     "vis_ratio": 0.951,
+     "visible_px": 2885,
+     "total_px": 3035,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.3332,
+      "theta": 27.183
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00001",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 2,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -2.815,
+    "y": 1.34,
+    "z": 4.776,
+    "h": 0.6835,
+    "p": 0.0631,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 5.46
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      135,
+      249,
+      619,
+      687
+     ],
+     "yolo": [
+      0.29453125,
+      0.65,
+      0.378125,
+      0.6083333333333333
+     ],
+     "vis_ratio": 0.934,
+     "visible_px": 20419,
+     "total_px": 21873,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.6166,
+      "theta": -16.443
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      441,
+      329,
+      616,
+      545
+     ],
+     "yolo": [
+      0.412890625,
+      0.6069444444444444,
+      0.13671875,
+      0.3
+     ],
+     "vis_ratio": 0.956,
+     "visible_px": 3538,
+     "total_px": 3699,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.0818,
+      "theta": -7.499
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      585,
+      363,
+      724,
+      486
+     ],
+     "yolo": [
+      0.511328125,
+      0.5895833333333333,
+      0.10859375,
+      0.17083333333333334
+     ],
+     "vis_ratio": 0.915,
+     "visible_px": 1897,
+     "total_px": 2074,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.0818,
+      "theta": 1.216
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00002",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 3,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 3.738,
+    "y": 1.121,
+    "z": 3.099,
+    "h": -0.4723,
+    "p": 0.0118,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 4.87
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      145,
+      227,
+      412,
+      481
+     ],
+     "yolo": [
+      0.217578125,
+      0.49166666666666664,
+      0.20859375,
+      0.3527777777777778
+     ],
+     "vis_ratio": 1,
+     "visible_px": 8520,
+     "total_px": 8520,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.9664,
+      "theta": -25.678
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      736,
+      229,
+      984,
+      479
+     ],
+     "yolo": [
+      0.671875,
+      0.49166666666666664,
+      0.19375,
+      0.3472222222222222
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6963,
+     "total_px": 6963,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.4092,
+      "theta": 15.015
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00003",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 4,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -0.497,
+    "y": 1.595,
+    "z": 6.839,
+    "h": -0.24,
+    "p": -0.0672,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 4.95
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      546,
+      263,
+      791,
+      484
+     ],
+     "yolo": [
+      0.522265625,
+      0.51875,
+      0.19140625,
+      0.30694444444444446
+     ],
+     "vis_ratio": 0.93,
+     "visible_px": 5859,
+     "total_px": 6302,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.646,
+      "theta": 1.571
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      812,
+      276,
+      1015,
+      435
+     ],
+     "yolo": [
+      0.713671875,
+      0.49375,
+      0.15859375,
+      0.22083333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4159,
+     "total_px": 4159,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.0499,
+      "theta": 19.649
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1080,
+      280,
+      1280,
+      421
+     ],
+     "yolo": [
+      0.921875,
+      0.48680555555555555,
+      0.15625,
+      0.19583333333333333
+     ],
+     "vis_ratio": 0.94,
+     "visible_px": 2777,
+     "total_px": 2953,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 7.1896,
+      "theta": 35.164
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00004",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 5,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -1.042,
+    "y": 1.018,
+    "z": 4.752,
+    "h": 0.2935,
+    "p": -0.0243,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 4.74
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      32,
+      470,
+      505
+     ],
+     "yolo": [
+      0.18359375,
+      0.3729166666666667,
+      0.3671875,
+      0.6569444444444444
+     ],
+     "vis_ratio": 0.984,
+     "visible_px": 19128,
+     "total_px": 19434,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.1622,
+      "theta": -30.673
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      463,
+      184,
+      710,
+      425
+     ],
+     "yolo": [
+      0.458203125,
+      0.42291666666666666,
+      0.19296875,
+      0.3347222222222222
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6880,
+     "total_px": 6880,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.4069,
+      "theta": -3.218
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      739,
+      250,
+      915,
+      390
+     ],
+     "yolo": [
+      0.64609375,
+      0.4444444444444444,
+      0.1375,
+      0.19444444444444445
+     ],
+     "vis_ratio": 0.962,
+     "visible_px": 2993,
+     "total_px": 3110,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.8669,
+      "theta": 13.688
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00005",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 6,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -0.577,
+    "y": 1.313,
+    "z": -7.709,
+    "h": 3.1406,
+    "p": -0.1777,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 9.04
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      657,
+      174,
+      788,
+      281
+     ],
+     "yolo": [
+      0.564453125,
+      0.3159722222222222,
+      0.10234375,
+      0.1486111111111111
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1824,
+     "total_px": 1824,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 9.2551,
+      "theta": 6.061
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      489,
+      161,
+      651,
+      295
+     ],
+     "yolo": [
+      0.4453125,
+      0.31666666666666665,
+      0.1265625,
+      0.18611111111111112
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2645,
+     "total_px": 2645,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.4359,
+      "theta": -5.066
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      118,
+      139,
+      301,
+      319
+     ],
+     "yolo": [
+      0.163671875,
+      0.31805555555555554,
+      0.14296875,
+      0.25
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4167,
+     "total_px": 4167,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.6667,
+      "theta": -29.538
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00006",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 7,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 0.684,
+    "y": 1.244,
+    "z": -1.548,
+    "h": -3.1431,
+    "p": -0.0069,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 5.69
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      973,
+      209,
+      1280,
+      521
+     ],
+     "yolo": [
+      0.880078125,
+      0.5069444444444444,
+      0.23984375,
+      0.43333333333333335
+     ],
+     "vis_ratio": 1,
+     "visible_px": 8817,
+     "total_px": 8817,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.2248,
+      "theta": 34.776
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      536,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.709375,
+      0.5,
+      0.58125,
+      1
+     ],
+     "vis_ratio": 1,
+     "visible_px": 45724,
+     "total_px": 45724,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3774,
+      "theta": 23.418
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00007",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 8,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 2.377,
+    "y": 1.007,
+    "z": 8.325,
+    "h": -0.5806,
+    "p": -0.1261,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 7.59
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      598,
+      160,
+      732,
+      310
+     ],
+     "yolo": [
+      0.51953125,
+      0.3263888888888889,
+      0.1046875,
+      0.20833333333333334
+     ],
+     "vis_ratio": 0.91,
+     "visible_px": 2380,
+     "total_px": 2615,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.0392,
+      "theta": 1.513
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      815,
+      173,
+      984,
+      304
+     ],
+     "yolo": [
+      0.702734375,
+      0.33125,
+      0.13203125,
+      0.18194444444444444
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2658,
+     "total_px": 2658,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.6814,
+      "theta": 18.512
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1108,
+      170,
+      1280,
+      305
+     ],
+     "yolo": [
+      0.9328125,
+      0.3298611111111111,
+      0.134375,
+      0.1875
+     ],
+     "vis_ratio": 0.938,
+     "visible_px": 1921,
+     "total_px": 2047,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 7.7868,
+      "theta": 36.163
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00008",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 9,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -2.963,
+    "y": 1.56,
+    "z": -6.386,
+    "h": -0.9047,
+    "p": -0.1566,
+    "water": "overcast",
+    "target": "wall_bg",
+    "target_distance": 2.56
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00009",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 10,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -1.692,
+    "y": 1.019,
+    "z": -7.962,
+    "h": -0.0531,
+    "p": 0.4,
+    "water": "clear",
+    "target": "wall_bg",
+    "target_distance": 2.01
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00010",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 11,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.849,
+    "y": 0.914,
+    "z": 3.205,
+    "h": -0.3915,
+    "p": 0.0993,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 3.15
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      557,
+      188,
+      1001,
+      546
+     ],
+     "yolo": [
+      0.60859375,
+      0.5097222222222222,
+      0.346875,
+      0.49722222222222223
+     ],
+     "vis_ratio": 1,
+     "visible_px": 17623,
+     "total_px": 17623,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.8065,
+      "theta": 9.391
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00011",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 12,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.35,
+    "y": 1.412,
+    "z": 1.707,
+    "h": -0.4511,
+    "p": -0.0914,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 5
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      514,
+      170,
+      772,
+      501
+     ],
+     "yolo": [
+      0.50234375,
+      0.46597222222222223,
+      0.2015625,
+      0.4597222222222222
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10149,
+     "total_px": 10149,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.4503,
+      "theta": -1.253
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00012",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 13,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -3.3,
+    "y": 1.363,
+    "z": 5.602,
+    "h": 0.5148,
+    "p": -0.0571,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 4
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      418,
+      206,
+      736,
+      489
+     ],
+     "yolo": [
+      0.45078125,
+      0.4826388888888889,
+      0.2484375,
+      0.39305555555555555
+     ],
+     "vis_ratio": 0.913,
+     "visible_px": 9116,
+     "total_px": 9986,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.6796,
+      "theta": -3.891
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      596,
+      249,
+      739,
+      422
+     ],
+     "yolo": [
+      0.521484375,
+      0.46597222222222223,
+      0.11171875,
+      0.24027777777777778
+     ],
+     "vis_ratio": 0.942,
+     "visible_px": 2964,
+     "total_px": 3147,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.0933,
+      "theta": 2.502
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      712,
+      274,
+      841,
+      384
+     ],
+     "yolo": [
+      0.606640625,
+      0.45694444444444443,
+      0.10078125,
+      0.1527777777777778
+     ],
+     "vis_ratio": 0.833,
+     "visible_px": 1466,
+     "total_px": 1760,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.9109,
+      "theta": 10.176
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00013",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 14,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -3.525,
+    "y": 1.442,
+    "z": 3.854,
+    "h": 1.0154,
+    "p": -0.0747,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 5.18
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      171,
+      118,
+      639,
+      665
+     ],
+     "yolo": [
+      0.31640625,
+      0.54375,
+      0.365625,
+      0.7597222222222222
+     ],
+     "vis_ratio": 1,
+     "visible_px": 26690,
+     "total_px": 26690,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.3464,
+      "theta": -12.82
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      347,
+      223,
+      505,
+      464
+     ],
+     "yolo": [
+      0.3328125,
+      0.47708333333333336,
+      0.1234375,
+      0.3347222222222222
+     ],
+     "vis_ratio": 1.001,
+     "visible_px": 5180,
+     "total_px": 5177,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.7087,
+      "theta": -14.766
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      426,
+      260,
+      566,
+      391
+     ],
+     "yolo": [
+      0.3875,
+      0.45208333333333334,
+      0.109375,
+      0.18194444444444444
+     ],
+     "vis_ratio": 0.953,
+     "visible_px": 2159,
+     "total_px": 2265,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.8159,
+      "theta": -10.34
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00014",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 15,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.883,
+    "y": 1.046,
+    "z": 3.173,
+    "h": 0.4717,
+    "p": -0.0294,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 5.13
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      193,
+      575
+     ],
+     "yolo": [
+      0.075390625,
+      0.3993055555555556,
+      0.15078125,
+      0.7986111111111112
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10468,
+     "total_px": 10468,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.007,
+      "theta": -46.024
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      410,
+      207,
+      663,
+      414
+     ],
+     "yolo": [
+      0.419140625,
+      0.43125,
+      0.19765625,
+      0.2875
+     ],
+     "vis_ratio": 0.978,
+     "visible_px": 6022,
+     "total_px": 6155,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.768,
+      "theta": -7.485
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00015",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 16,
+   "kind": "background",
+   "branch": "roam",
+   "pose": {
+    "x": -0.67,
+    "y": 1.235,
+    "z": -0.2,
+    "h": 2.1684,
+    "p": -0.1076,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 0.84
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00016",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 17,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -0.62,
+    "y": 1.576,
+    "z": 0.1,
+    "h": 1.2229,
+    "p": -0.0329,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 3.7
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      210,
+      0,
+      920,
+      720
+     ],
+     "yolo": [
+      0.44140625,
+      0.5,
+      0.5546875,
+      1
+     ],
+     "vis_ratio": 1,
+     "visible_px": 26928,
+     "total_px": 26928,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.3424,
+      "theta": 40.169
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      350,
+      261,
+      635,
+      611
+     ],
+     "yolo": [
+      0.384765625,
+      0.6055555555555555,
+      0.22265625,
+      0.4861111111111111
+     ],
+     "vis_ratio": 0.948,
+     "visible_px": 10885,
+     "total_px": 11483,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.3517,
+      "theta": -9.048
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00017",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 18,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -0.948,
+    "y": 1.178,
+    "z": -5.181,
+    "h": -2.9498,
+    "p": 0.0482,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 7.21
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      464,
+      326,
+      640,
+      467
+     ],
+     "yolo": [
+      0.43125,
+      0.5506944444444445,
+      0.1375,
+      0.19583333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3126,
+     "total_px": 3126,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.8368,
+      "theta": -6.491
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      159,
+      286,
+      441,
+      506
+     ],
+     "yolo": [
+      0.234375,
+      0.55,
+      0.2203125,
+      0.3055555555555556
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6914,
+     "total_px": 6914,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.7106,
+      "theta": -23.366
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00018",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 19,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": 2.287,
+    "y": 1.454,
+    "z": -7.928,
+    "h": -0.695,
+    "p": -0.0723,
+    "water": "clear",
+    "target": "wall_bg",
+    "target_distance": 2.91
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00019",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 20,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -0.508,
+    "y": 1.243,
+    "z": 4.239,
+    "h": 1.8664,
+    "p": 0.0363,
+    "water": "training",
+    "target": "wall_bg",
+    "target_distance": 5.86
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00020",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 21,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.226,
+    "y": 1.086,
+    "z": 6.25,
+    "h": 0.4683,
+    "p": 0.1148,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 8.26
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      48,
+      330,
+      331,
+      543
+     ],
+     "yolo": [
+      0.148046875,
+      0.60625,
+      0.22109375,
+      0.29583333333333334
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6473,
+     "total_px": 6473,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.0395,
+      "theta": -29.702
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      421,
+      378,
+      579,
+      504
+     ],
+     "yolo": [
+      0.390625,
+      0.6125,
+      0.1234375,
+      0.175
+     ],
+     "vis_ratio": 0.96,
+     "visible_px": 2412,
+     "total_px": 2512,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.7786,
+      "theta": -10.287
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00021",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 22,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -3.273,
+    "y": 1.248,
+    "z": 4.868,
+    "h": 0.3549,
+    "p": 0.029,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 3.35
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      600,
+      227,
+      985,
+      571
+     ],
+     "yolo": [
+      0.619140625,
+      0.5541666666666667,
+      0.30078125,
+      0.4777777777777778
+     ],
+     "vis_ratio": 0.978,
+     "visible_px": 14848,
+     "total_px": 15181,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.9652,
+      "theta": 11.791
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      774,
+      292,
+      933,
+      491
+     ],
+     "yolo": [
+      0.666796875,
+      0.54375,
+      0.12421875,
+      0.2763888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4303,
+     "total_px": 4303,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.2689,
+      "theta": 16.031
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      882,
+      326,
+      1036,
+      449
+     ],
+     "yolo": [
+      0.74921875,
+      0.5381944444444444,
+      0.1203125,
+      0.17083333333333334
+     ],
+     "vis_ratio": 0.927,
+     "visible_px": 2214,
+     "total_px": 2389,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.8417,
+      "theta": 22.695
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00022",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 23,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 2.15,
+    "y": 0.958,
+    "z": 3.394,
+    "h": -0.8021,
+    "p": 0.0711,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 3.84
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      241,
+      175,
+      333,
+      534
+     ],
+     "yolo": [
+      0.22421875,
+      0.49236111111111114,
+      0.071875,
+      0.4986111111111111
+     ],
+     "vis_ratio": 1,
+     "visible_px": 8428,
+     "total_px": 8428,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.3168,
+      "theta": -25.334
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      685,
+      201,
+      1041,
+      521
+     ],
+     "yolo": [
+      0.67421875,
+      0.5013888888888889,
+      0.278125,
+      0.4444444444444444
+     ],
+     "vis_ratio": 1,
+     "visible_px": 12237,
+     "total_px": 12237,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.4237,
+      "theta": 14.724
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00023",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 24,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.35,
+    "y": 1.542,
+    "z": 1.027,
+    "h": -0.3679,
+    "p": -0.1379,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 3.27
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      343,
+      139,
+      634,
+      554
+     ],
+     "yolo": [
+      0.381640625,
+      0.48125,
+      0.22734375,
+      0.5763888888888888
+     ],
+     "vis_ratio": 1,
+     "visible_px": 14836,
+     "total_px": 14836,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.8103,
+      "theta": -12.689
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00024",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 25,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -3.729,
+    "y": 0.941,
+    "z": 4.21,
+    "h": 0.8448,
+    "p": 0.0284,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 3.1
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      365,
+      89,
+      738,
+      510
+     ],
+     "yolo": [
+      0.430859375,
+      0.41597222222222224,
+      0.29140625,
+      0.5847222222222223
+     ],
+     "vis_ratio": 1,
+     "visible_px": 17155,
+     "total_px": 17155,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.7828,
+      "theta": -4.236
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      491,
+      235,
+      626,
+      446
+     ],
+     "yolo": [
+      0.436328125,
+      0.47291666666666665,
+      0.10546875,
+      0.29305555555555557
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3963,
+     "total_px": 3963,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.2365,
+      "theta": -5.464
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      559,
+      297,
+      687,
+      418
+     ],
+     "yolo": [
+      0.48671875,
+      0.4965277777777778,
+      0.1,
+      0.16805555555555557
+     ],
+     "vis_ratio": 0.965,
+     "visible_px": 1887,
+     "total_px": 1956,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.3372,
+      "theta": -1.059
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00025",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 26,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 3.486,
+    "y": 0.974,
+    "z": 2.224,
+    "h": -0.5178,
+    "p": -0.0544,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 8.82
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      20,
+      87,
+      342,
+      418
+     ],
+     "yolo": [
+      0.14140625,
+      0.3506944444444444,
+      0.2515625,
+      0.4597222222222222
+     ],
+     "vis_ratio": 1,
+     "visible_px": 13258,
+     "total_px": 13258,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.1456,
+      "theta": -31.455
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      762,
+      82,
+      1100,
+      421
+     ],
+     "yolo": [
+      0.72734375,
+      0.34930555555555554,
+      0.2640625,
+      0.4708333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 12269,
+     "total_px": 12269,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.447,
+      "theta": 18.933
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00026",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 27,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -2.813,
+    "y": 1.438,
+    "z": -0.566,
+    "h": 1.2217,
+    "p": -0.0294,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 5.56
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1083,
+      116,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.923046875,
+      0.5805555555555556,
+      0.15390625,
+      0.8388888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9383,
+     "total_px": 9383,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.1689,
+      "theta": 37.525
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      696,
+      270,
+      820,
+      480
+     ],
+     "yolo": [
+      0.5921875,
+      0.5208333333333334,
+      0.096875,
+      0.2916666666666667
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3965,
+     "total_px": 3965,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.1795,
+      "theta": 9.283
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00027",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 28,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 0.048,
+    "y": 1.448,
+    "z": -0.906,
+    "h": 1.129,
+    "p": -0.0685,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 2.7
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      585,
+      130,
+      908,
+      667
+     ],
+     "yolo": [
+      0.583203125,
+      0.5534722222222223,
+      0.25234375,
+      0.7458333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 21649,
+     "total_px": 21649,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.352,
+      "theta": 10.495
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00028",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 29,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -2.167,
+    "y": 1.072,
+    "z": 6.578,
+    "h": 1.6009,
+    "p": 0.0616,
+    "water": "training",
+    "target": "wall_bg",
+    "target_distance": 7.16
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00029",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 30,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -1.669,
+    "y": 1.498,
+    "z": 4.573,
+    "h": 1.4649,
+    "p": -0.2412,
+    "water": "overcast",
+    "target": "wall_bg",
+    "target_distance": 6.64
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00030",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 31,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -2.1,
+    "y": 1.36,
+    "z": 5.054,
+    "h": 0.1917,
+    "p": -0.1442,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 3.1
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      403,
+      99,
+      850,
+      453
+     ],
+     "yolo": [
+      0.489453125,
+      0.38333333333333336,
+      0.34921875,
+      0.49166666666666664
+     ],
+     "vis_ratio": 0.914,
+     "visible_px": 16309,
+     "total_px": 17837,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.7736,
+      "theta": -0.866
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      721,
+      160,
+      930,
+      373
+     ],
+     "yolo": [
+      0.644921875,
+      0.3701388888888889,
+      0.16328125,
+      0.29583333333333334
+     ],
+     "vis_ratio": 0.941,
+     "visible_px": 4934,
+     "total_px": 5243,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.8801,
+      "theta": 13.987
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      911,
+      192,
+      1099,
+      330
+     ],
+     "yolo": [
+      0.78515625,
+      0.3625,
+      0.146875,
+      0.19166666666666668
+     ],
+     "vis_ratio": 0.932,
+     "visible_px": 2252,
+     "total_px": 2416,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.1096,
+      "theta": 25.4
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00031",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 32,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -2.453,
+    "y": 1.564,
+    "z": 8.266,
+    "h": 0.2257,
+    "p": -0.0013,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 8.5
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      473,
+      325,
+      673,
+      487
+     ],
+     "yolo": [
+      0.44765625,
+      0.5638888888888889,
+      0.15625,
+      0.225
+     ],
+     "vis_ratio": 0.933,
+     "visible_px": 3763,
+     "total_px": 4034,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.9896,
+      "theta": -4.982
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      636,
+      333,
+      763,
+      456
+     ],
+     "yolo": [
+      0.546484375,
+      0.5479166666666667,
+      0.09921875,
+      0.17083333333333334
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1988,
+     "total_px": 1988,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.1597,
+      "theta": 4.64
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      782,
+      340,
+      898,
+      432
+     ],
+     "yolo": [
+      0.65625,
+      0.5361111111111111,
+      0.090625,
+      0.12777777777777777
+     ],
+     "vis_ratio": 0.939,
+     "visible_px": 1390,
+     "total_px": 1481,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 10.4847,
+      "theta": 14.67
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00032",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 33,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -1.444,
+    "y": 1.284,
+    "z": 5.52,
+    "h": 0.5826,
+    "p": -0.0116,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 8.25
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      162,
+      293,
+      594
+     ],
+     "yolo": [
+      0.114453125,
+      0.525,
+      0.22890625,
+      0.6
+     ],
+     "vis_ratio": 0.887,
+     "visible_px": 9527,
+     "total_px": 10742,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.5618,
+      "theta": -38.328
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      259,
+      257,
+      486,
+      473
+     ],
+     "yolo": [
+      0.291015625,
+      0.5069444444444444,
+      0.17734375,
+      0.3
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5490,
+     "total_px": 5490,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.0088,
+      "theta": -18.476
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      512,
+      297,
+      661,
+      421
+     ],
+     "yolo": [
+      0.458203125,
+      0.4986111111111111,
+      0.11640625,
+      0.17222222222222222
+     ],
+     "vis_ratio": 0.946,
+     "visible_px": 2245,
+     "total_px": 2374,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.9146,
+      "theta": -3.864
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00033",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 34,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -0.326,
+    "y": 1.584,
+    "z": 4.922,
+    "h": -0.3443,
+    "p": -0.1509,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 3.17
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      430,
+      149,
+      806,
+      534
+     ],
+     "yolo": [
+      0.4828125,
+      0.47430555555555554,
+      0.29375,
+      0.5347222222222222
+     ],
+     "vis_ratio": 0.888,
+     "visible_px": 14026,
+     "total_px": 15799,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.8654,
+      "theta": -3.313
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      861,
+      185,
+      1191,
+      429
+     ],
+     "yolo": [
+      0.8015625,
+      0.4263888888888889,
+      0.2578125,
+      0.3388888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9127,
+     "total_px": 9127,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.0398,
+      "theta": 26.365
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00034",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 35,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.485,
+    "y": 1.016,
+    "z": 2.881,
+    "h": -0.1789,
+    "p": 0.1372,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 2.76
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      413,
+      224,
+      922,
+      630
+     ],
+     "yolo": [
+      0.521484375,
+      0.5930555555555556,
+      0.39765625,
+      0.5638888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 23033,
+     "total_px": 23033,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.437,
+      "theta": 2.286
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1048,
+      293,
+      1280,
+      581
+     ],
+     "yolo": [
+      0.909375,
+      0.6069444444444444,
+      0.18125,
+      0.4
+     ],
+     "vis_ratio": 0.963,
+     "visible_px": 5531,
+     "total_px": 5745,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.7421,
+      "theta": 38.031
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00035",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 36,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -3.534,
+    "y": 1.273,
+    "z": 1.726,
+    "h": 1.0441,
+    "p": 0.0666,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 7.04
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      696,
+      269,
+      766,
+      608
+     ],
+     "yolo": [
+      0.57109375,
+      0.6090277777777777,
+      0.0546875,
+      0.4708333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6734,
+     "total_px": 6734,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.5915,
+      "theta": 7.288
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      588,
+      345,
+      725,
+      501
+     ],
+     "yolo": [
+      0.512890625,
+      0.5875,
+      0.10703125,
+      0.21666666666666667
+     ],
+     "vis_ratio": 0.965,
+     "visible_px": 2651,
+     "total_px": 2746,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.6938,
+      "theta": 1.584
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00036",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 37,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -0.656,
+    "y": 1.24,
+    "z": -4.333,
+    "h": -2.7975,
+    "p": 0.2687,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 2.58
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      349,
+      500,
+      573,
+      681
+     ],
+     "yolo": [
+      0.36015625,
+      0.8201388888888889,
+      0.175,
+      0.2513888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4676,
+     "total_px": 4676,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.708,
+      "theta": -12.781
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      447,
+      348,
+      720
+     ],
+     "yolo": [
+      0.1359375,
+      0.8104166666666667,
+      0.271875,
+      0.37916666666666665
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5226,
+     "total_px": 5226,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.4955,
+      "theta": -32.356
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00037",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 38,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 3.796,
+    "y": 1.281,
+    "z": 8.958,
+    "h": -0.3518,
+    "p": -0.0679,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 9.56
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      338,
+      251,
+      450,
+      377
+     ],
+     "yolo": [
+      0.3078125,
+      0.4361111111111111,
+      0.0875,
+      0.175
+     ],
+     "vis_ratio": 0.594,
+     "visible_px": 1176,
+     "total_px": 1981,
+     "clipped": false,
+     "full_bucket": false,
+     "gt": {
+      "depth": 8.0402,
+      "theta": -18.055
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      539,
+      260,
+      668,
+      366
+     ],
+     "yolo": [
+      0.471484375,
+      0.43472222222222223,
+      0.10078125,
+      0.14722222222222223
+     ],
+     "vis_ratio": 0.977,
+     "visible_px": 1761,
+     "total_px": 1802,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 9.2091,
+      "theta": -2.76
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      781,
+      262,
+      896,
+      363
+     ],
+     "yolo": [
+      0.655078125,
+      0.4340277777777778,
+      0.08984375,
+      0.14027777777777778
+     ],
+     "vis_ratio": 0.978,
+     "visible_px": 1488,
+     "total_px": 1522,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 10.0183,
+      "theta": 14.389
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00038",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 39,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -3.208,
+    "y": 1.111,
+    "z": -5.719,
+    "h": -0.8981,
+    "p": 0.0368,
+    "water": "overcast",
+    "target": "wall_bg",
+    "target_distance": 2.39
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00039",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 40,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -3.567,
+    "y": 1.266,
+    "z": -7.616,
+    "h": 0.6667,
+    "p": -0.247,
+    "water": "clear",
+    "target": "wall_bg",
+    "target_distance": 3.19
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00040",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 41,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -2.584,
+    "y": 0.981,
+    "z": 2.766,
+    "h": 0.76,
+    "p": -0.0271,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 3.74
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      1141,
+      720
+     ],
+     "yolo": [
+      0.445703125,
+      0.5,
+      0.89140625,
+      1
+     ],
+     "vis_ratio": 1,
+     "visible_px": 84343,
+     "total_px": 84343,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9412,
+      "theta": 13.259
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      555,
+      100,
+      750,
+      450
+     ],
+     "yolo": [
+      0.509765625,
+      0.3819444444444444,
+      0.15234375,
+      0.4861111111111111
+     ],
+     "vis_ratio": 1.001,
+     "visible_px": 9499,
+     "total_px": 9494,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.411,
+      "theta": 2.283
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      643,
+      232,
+      805,
+      389
+     ],
+     "yolo": [
+      0.565625,
+      0.43125,
+      0.1265625,
+      0.21805555555555556
+     ],
+     "vis_ratio": 0.988,
+     "visible_px": 3044,
+     "total_px": 3082,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.4714,
+      "theta": 6.561
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00041",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 42,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 2.454,
+    "y": 0.994,
+    "z": 5.332,
+    "h": 0.2787,
+    "p": 0.0941,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 6.98
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      264,
+      123,
+      530
+     ],
+     "yolo": [
+      0.048046875,
+      0.5513888888888889,
+      0.09609375,
+      0.36944444444444446
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3649,
+     "total_px": 3649,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.0119,
+      "theta": -42.672
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      339,
+      336,
+      527,
+      487
+     ],
+     "yolo": [
+      0.33828125,
+      0.5715277777777777,
+      0.146875,
+      0.20972222222222223
+     ],
+     "vis_ratio": 0.895,
+     "visible_px": 3187,
+     "total_px": 3561,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.4332,
+      "theta": -15.151
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00042",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 43,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -2.401,
+    "y": 0.947,
+    "z": 6.195,
+    "h": 0.1952,
+    "p": 0.0104,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 4.28
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      492,
+      197,
+      794,
+      442
+     ],
+     "yolo": [
+      0.50234375,
+      0.44375,
+      0.2359375,
+      0.3402777777777778
+     ],
+     "vis_ratio": 0.941,
+     "visible_px": 8249,
+     "total_px": 8763,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.9628,
+      "theta": 0.306
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      713,
+      252,
+      877,
+      418
+     ],
+     "yolo": [
+      0.62109375,
+      0.4652777777777778,
+      0.128125,
+      0.23055555555555557
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3525,
+     "total_px": 3525,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.0956,
+      "theta": 11.78
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      879,
+      287,
+      1029,
+      403
+     ],
+     "yolo": [
+      0.7453125,
+      0.4791666666666667,
+      0.1171875,
+      0.16111111111111112
+     ],
+     "vis_ratio": 0.957,
+     "visible_px": 2097,
+     "total_px": 2192,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.3559,
+      "theta": 22.28
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00043",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 44,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 3.821,
+    "y": 1.262,
+    "z": 3.676,
+    "h": -0.8998,
+    "p": 0.0354,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 5.13
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      307,
+      288,
+      351,
+      514
+     ],
+     "yolo": [
+      0.25703125,
+      0.5569444444444445,
+      0.034375,
+      0.3138888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3476,
+     "total_px": 3476,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.9232,
+      "theta": -22.377
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      612,
+      289,
+      830,
+      512
+     ],
+     "yolo": [
+      0.56328125,
+      0.55625,
+      0.1703125,
+      0.30972222222222223
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5685,
+     "total_px": 5685,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.7891,
+      "theta": 5.27
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1156,
+      254,
+      1280,
+      557
+     ],
+     "yolo": [
+      0.9515625,
+      0.5631944444444444,
+      0.096875,
+      0.42083333333333334
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3492,
+     "total_px": 3492,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.9116,
+      "theta": 41.305
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00044",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 45,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.312,
+    "y": 1.557,
+    "z": 1.32,
+    "h": -0.3887,
+    "p": -0.2245,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 3.41
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      410,
+      74,
+      697,
+      453
+     ],
+     "yolo": [
+      0.432421875,
+      0.3659722222222222,
+      0.22421875,
+      0.5263888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 12813,
+     "total_px": 12813,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.0567,
+      "theta": -7.855
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00045",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 46,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -2.899,
+    "y": 1.093,
+    "z": -3.163,
+    "h": 1.7059,
+    "p": 0.0852,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 5.74
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1149,
+      200,
+      1280,
+      608
+     ],
+     "yolo": [
+      0.948828125,
+      0.5611111111111111,
+      0.10234375,
+      0.5666666666666667
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4686,
+     "total_px": 4686,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.0847,
+      "theta": 43.036
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      734,
+      309,
+      757,
+      518
+     ],
+     "yolo": [
+      0.582421875,
+      0.5743055555555555,
+      0.01796875,
+      0.2902777777777778
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2653,
+     "total_px": 2653,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.3608,
+      "theta": 7.997
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00046",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 47,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -0.185,
+    "y": 1.375,
+    "z": -4.421,
+    "h": 2.3822,
+    "p": 0.0166,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 3.96
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1124,
+      250,
+      1280,
+      596
+     ],
+     "yolo": [
+      0.9390625,
+      0.5875,
+      0.121875,
+      0.48055555555555557
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5643,
+     "total_px": 5643,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.1811,
+      "theta": 42.818
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      547,
+      257,
+      703,
+      584
+     ],
+     "yolo": [
+      0.48828125,
+      0.5840277777777778,
+      0.121875,
+      0.45416666666666666
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7727,
+     "total_px": 7727,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.6312,
+      "theta": -2.225
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00047",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 48,
+   "kind": "background",
+   "branch": "roam",
+   "pose": {
+    "x": -0.235,
+    "y": 0.863,
+    "z": 1.232,
+    "h": 2.0551,
+    "p": 0.3222,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 3.61
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00048",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 49,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -0.653,
+    "y": 1.333,
+    "z": 4.924,
+    "h": 1.4664,
+    "p": -0.0335,
+    "water": "clear",
+    "target": "wall_bg",
+    "target_distance": 5.65
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00049",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 50,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -0.058,
+    "y": 1.409,
+    "z": 3.753,
+    "h": 1.7626,
+    "p": 0.0859,
+    "water": "training",
+    "target": "wall_bg",
+    "target_distance": 5.25
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00050",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 51,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 2.639,
+    "y": 1.029,
+    "z": 0.783,
+    "h": -0.2324,
+    "p": -0.0071,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 2.43
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      605,
+      0,
+      1213,
+      570
+     ],
+     "yolo": [
+      0.71015625,
+      0.3958333333333333,
+      0.475,
+      0.7916666666666666
+     ],
+     "vis_ratio": 1,
+     "visible_px": 36203,
+     "total_px": 36203,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.0461,
+      "theta": 15.341
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00051",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 52,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -4.025,
+    "y": 1.321,
+    "z": 5.079,
+    "h": 0.5569,
+    "p": -0.0991,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 3.95
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      580,
+      155,
+      881,
+      449
+     ],
+     "yolo": [
+      0.570703125,
+      0.41944444444444445,
+      0.23515625,
+      0.4083333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10056,
+     "total_px": 10056,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.5947,
+      "theta": 7.505
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      685,
+      208,
+      811,
+      384
+     ],
+     "yolo": [
+      0.584375,
+      0.4111111111111111,
+      0.0984375,
+      0.24444444444444444
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3149,
+     "total_px": 3149,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.02,
+      "theta": 8.391
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      756,
+      236,
+      884,
+      347
+     ],
+     "yolo": [
+      0.640625,
+      0.4048611111111111,
+      0.1,
+      0.15416666666666667
+     ],
+     "vis_ratio": 0.945,
+     "visible_px": 1665,
+     "total_px": 1762,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.8817,
+      "theta": 13.31
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00052",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 53,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -0.356,
+    "y": 1.111,
+    "z": 4.821,
+    "h": 0.1287,
+    "p": -0.0337,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 4.69
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      87,
+      390,
+      510
+     ],
+     "yolo": [
+      0.15234375,
+      0.41458333333333336,
+      0.3046875,
+      0.5875
+     ],
+     "vis_ratio": 1,
+     "visible_px": 16396,
+     "total_px": 16396,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.3199,
+      "theta": -33.683
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      473,
+      197,
+      736,
+      433
+     ],
+     "yolo": [
+      0.472265625,
+      0.4375,
+      0.20546875,
+      0.3277777777777778
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7149,
+     "total_px": 7149,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.3639,
+      "theta": -2.063
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      798,
+      246,
+      992,
+      398
+     ],
+     "yolo": [
+      0.69921875,
+      0.44722222222222224,
+      0.1515625,
+      0.2111111111111111
+     ],
+     "vis_ratio": 0.962,
+     "visible_px": 3493,
+     "total_px": 3630,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.4751,
+      "theta": 18.294
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00053",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 54,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.35,
+    "y": 1.136,
+    "z": 0.337,
+    "h": -0.6721,
+    "p": 0.1266,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 3.37
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      494,
+      163,
+      806,
+      720
+     ],
+     "yolo": [
+      0.5078125,
+      0.6131944444444445,
+      0.24375,
+      0.7736111111111111
+     ],
+     "vis_ratio": 1,
+     "visible_px": 22049,
+     "total_px": 22049,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.2867,
+      "theta": -2.527
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00054",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 55,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -2.004,
+    "y": 0.913,
+    "z": 9.09,
+    "h": -0.1527,
+    "p": 0.0664,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 7.1
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      726,
+      304,
+      913,
+      455
+     ],
+     "yolo": [
+      0.640234375,
+      0.5270833333333333,
+      0.14609375,
+      0.20972222222222223
+     ],
+     "vis_ratio": 0.935,
+     "visible_px": 3159,
+     "total_px": 3380,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.6222,
+      "theta": 12.986
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      887,
+      327,
+      1032,
+      445
+     ],
+     "yolo": [
+      0.749609375,
+      0.5361111111111111,
+      0.11328125,
+      0.1638888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2155,
+     "total_px": 2155,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.1977,
+      "theta": 22.702
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1063,
+      337,
+      1215,
+      441
+     ],
+     "yolo": [
+      0.88984375,
+      0.5402777777777777,
+      0.11875,
+      0.14444444444444443
+     ],
+     "vis_ratio": 0.954,
+     "visible_px": 1895,
+     "total_px": 1986,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 9.5859,
+      "theta": 32.994
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00055",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 56,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -3.558,
+    "y": 1.597,
+    "z": 5.314,
+    "h": 0.3991,
+    "p": -0.1372,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 3.88
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      594,
+      189,
+      921,
+      476
+     ],
+     "yolo": [
+      0.591796875,
+      0.4618055555555556,
+      0.25546875,
+      0.39861111111111114
+     ],
+     "vis_ratio": 0.929,
+     "visible_px": 9923,
+     "total_px": 10685,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.5321,
+      "theta": 9.047
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      739,
+      215,
+      885,
+      393
+     ],
+     "yolo": [
+      0.634375,
+      0.4222222222222222,
+      0.1140625,
+      0.24722222222222223
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3496,
+     "total_px": 3496,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.852,
+      "theta": 13.033
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      839,
+      229,
+      983,
+      344
+     ],
+     "yolo": [
+      0.71171875,
+      0.39791666666666664,
+      0.1125,
+      0.1597222222222222
+     ],
+     "vis_ratio": 0.823,
+     "visible_px": 1620,
+     "total_px": 1968,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.4765,
+      "theta": 19.518
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00056",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 57,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 0.926,
+    "y": 0.884,
+    "z": 0.527,
+    "h": 0.5359,
+    "p": 0.1524,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 2.77
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      501,
+      184,
+      988,
+      606
+     ],
+     "yolo": [
+      0.581640625,
+      0.5486111111111112,
+      0.38046875,
+      0.5861111111111111
+     ],
+     "vis_ratio": 0.993,
+     "visible_px": 22290,
+     "total_px": 22451,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.4431,
+      "theta": 8.431
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00057",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 58,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -3.279,
+    "y": 0.938,
+    "z": -9.01,
+    "h": 3.0367,
+    "p": -0.0787,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 9.26
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      547,
+      233,
+      654,
+      325
+     ],
+     "yolo": [
+      0.469140625,
+      0.3875,
+      0.08359375,
+      0.12777777777777777
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1328,
+     "total_px": 1328,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 10.7555,
+      "theta": -3.016
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      370,
+      221,
+      506,
+      329
+     ],
+     "yolo": [
+      0.3421875,
+      0.3819444444444444,
+      0.10625,
+      0.15
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1908,
+     "total_px": 1908,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 9.0925,
+      "theta": -14.736
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      72,
+      202,
+      182,
+      336
+     ],
+     "yolo": [
+      0.09921875,
+      0.3736111111111111,
+      0.0859375,
+      0.18611111111111112
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2264,
+     "total_px": 2264,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.5741,
+      "theta": -34.037
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00058",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 59,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": 0.07,
+    "y": 1.443,
+    "z": 4.79,
+    "h": 1.8132,
+    "p": -0.0296,
+    "water": "training",
+    "target": "wall_bg",
+    "target_distance": 5.09
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00059",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 60,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": 1.853,
+    "y": 0.999,
+    "z": 7.487,
+    "h": -2.6309,
+    "p": 0.1099,
+    "water": "overcast",
+    "target": "wall_bg",
+    "target_distance": 2.81
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00060",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 61,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 1.714,
+    "y": 1.31,
+    "z": 4.857,
+    "h": -0.9931,
+    "p": 0.0628,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 4.34
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      684,
+      292,
+      865,
+      589
+     ],
+     "yolo": [
+      0.605078125,
+      0.6118055555555556,
+      0.14140625,
+      0.4125
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7270,
+     "total_px": 7270,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.9592,
+      "theta": 8.772
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1094,
+      285,
+      1280,
+      601
+     ],
+     "yolo": [
+      0.92734375,
+      0.6152777777777778,
+      0.1453125,
+      0.4388888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5087,
+     "total_px": 5087,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.5963,
+      "theta": 40.36
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00061",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 62,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.528,
+    "y": 1.167,
+    "z": 3.779,
+    "h": 0.0493,
+    "p": -0.0418,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 3.66
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      296,
+      157,
+      670,
+      473
+     ],
+     "yolo": [
+      0.37734375,
+      0.4375,
+      0.2921875,
+      0.4388888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 13055,
+     "total_px": 13055,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.2785,
+      "theta": -10.646
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      793,
+      224,
+      1039,
+      417
+     ],
+     "yolo": [
+      0.715625,
+      0.44513888888888886,
+      0.1921875,
+      0.26805555555555555
+     ],
+     "vis_ratio": 0.965,
+     "visible_px": 5357,
+     "total_px": 5550,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.2003,
+      "theta": 19.504
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00062",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 63,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 1.158,
+    "y": 1.044,
+    "z": 1.174,
+    "h": 0.3422,
+    "p": 0.0745,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 3.19
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      549,
+      213,
+      977,
+      555
+     ],
+     "yolo": [
+      0.59609375,
+      0.5333333333333333,
+      0.334375,
+      0.475
+     ],
+     "vis_ratio": 0.994,
+     "visible_px": 16887,
+     "total_px": 16992,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.8404,
+      "theta": 8.972
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00063",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 64,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.649,
+    "y": 1.013,
+    "z": 5.318,
+    "h": -0.6059,
+    "p": 0.1382,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 3.98
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      547,
+      279,
+      806,
+      590
+     ],
+     "yolo": [
+      0.528515625,
+      0.6034722222222222,
+      0.20234375,
+      0.43194444444444446
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9367,
+     "total_px": 9367,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.6475,
+      "theta": 1.289
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      932,
+      318,
+      1276,
+      563
+     ],
+     "yolo": [
+      0.8625,
+      0.6118055555555556,
+      0.26875,
+      0.3402777777777778
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9023,
+     "total_px": 9023,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.2286,
+      "theta": 30.428
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00064",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 65,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 1.933,
+    "y": 1.461,
+    "z": 3.446,
+    "h": -0.438,
+    "p": -0.0794,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 3.78
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      416,
+      206,
+      756,
+      498
+     ],
+     "yolo": [
+      0.4578125,
+      0.4888888888888889,
+      0.265625,
+      0.40555555555555556
+     ],
+     "vis_ratio": 1,
+     "visible_px": 11307,
+     "total_px": 11307,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.4554,
+      "theta": -4.486
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1011,
+      211,
+      1280,
+      489
+     ],
+     "yolo": [
+      0.894921875,
+      0.4861111111111111,
+      0.21015625,
+      0.3861111111111111
+     ],
+     "vis_ratio": 0.921,
+     "visible_px": 5364,
+     "total_px": 5827,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.0022,
+      "theta": 34.993
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00065",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 66,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 0.369,
+    "y": 1.296,
+    "z": -3.402,
+    "h": -2.7422,
+    "p": 0.0143,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 5.73
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      480,
+      294,
+      699,
+      478
+     ],
+     "yolo": [
+      0.460546875,
+      0.5361111111111111,
+      0.17109375,
+      0.25555555555555554
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4675,
+     "total_px": 4675,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.4011,
+      "theta": -3.524
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      124,
+      215,
+      535,
+      588
+     ],
+     "yolo": [
+      0.257421875,
+      0.5576388888888889,
+      0.32109375,
+      0.5180555555555556
+     ],
+     "vis_ratio": 1,
+     "visible_px": 16179,
+     "total_px": 16179,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.0592,
+      "theta": -20.177
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00066",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 67,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -0.908,
+    "y": 1.383,
+    "z": 0.347,
+    "h": -2.8057,
+    "p": -0.1675,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 1.77
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      192,
+      0,
+      1075,
+      649
+     ],
+     "yolo": [
+      0.494921875,
+      0.45069444444444445,
+      0.68984375,
+      0.9013888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 44038,
+     "total_px": 44038,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.4579,
+      "theta": 2.407
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00067",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 68,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 1.628,
+    "y": 1.131,
+    "z": -3.019,
+    "h": -2.4281,
+    "p": 0.0268,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 6.61
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      409,
+      278,
+      614,
+      465
+     ],
+     "yolo": [
+      0.399609375,
+      0.5159722222222223,
+      0.16015625,
+      0.25972222222222224
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4438,
+     "total_px": 4438,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.5544,
+      "theta": -9.023
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      209,
+      166,
+      550,
+      560
+     ],
+     "yolo": [
+      0.296484375,
+      0.5041666666666667,
+      0.26640625,
+      0.5472222222222223
+     ],
+     "vis_ratio": 1,
+     "visible_px": 14845,
+     "total_px": 14845,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.0832,
+      "theta": -16.464
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00068",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 69,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": 2.035,
+    "y": 1.171,
+    "z": 8.803,
+    "h": 2.5187,
+    "p": 0.4,
+    "water": "overcast",
+    "target": "wall_bg",
+    "target_distance": 1.35
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00069",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 70,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -1.455,
+    "y": 1.313,
+    "z": 7.937,
+    "h": 2.8593,
+    "p": -0.3416,
+    "water": "clear",
+    "target": "wall_bg",
+    "target_distance": 2.18
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00070",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 71,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 2.247,
+    "y": 1.535,
+    "z": 6.018,
+    "h": -0.422,
+    "p": 0.0138,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 6.25
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      282,
+      321,
+      445,
+      537
+     ],
+     "yolo": [
+      0.283984375,
+      0.5958333333333333,
+      0.12734375,
+      0.3
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4910,
+     "total_px": 4910,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.8956,
+      "theta": -20.375
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      598,
+      332,
+      799,
+      499
+     ],
+     "yolo": [
+      0.545703125,
+      0.5770833333333333,
+      0.15703125,
+      0.23194444444444445
+     ],
+     "vis_ratio": 0.918,
+     "visible_px": 3824,
+     "total_px": 4164,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.9115,
+      "theta": 4.215
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      956,
+      334,
+      1160,
+      495
+     ],
+     "yolo": [
+      0.8265625,
+      0.5756944444444444,
+      0.159375,
+      0.22361111111111112
+     ],
+     "vis_ratio": 0.947,
+     "visible_px": 3633,
+     "total_px": 3837,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.5091,
+      "theta": 28.262
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00071",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 72,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 2.81,
+    "y": 1.2,
+    "z": 0.723,
+    "h": -0.1548,
+    "p": 0.0101,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 2.38
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      479,
+      82,
+      1042,
+      658
+     ],
+     "yolo": [
+      0.594140625,
+      0.5138888888888888,
+      0.43984375,
+      0.8
+     ],
+     "vis_ratio": 1,
+     "visible_px": 34115,
+     "total_px": 34115,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.0507,
+      "theta": 5.512
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00072",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 73,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -2.806,
+    "y": 1.544,
+    "z": 4.393,
+    "h": 0.5663,
+    "p": -0.0913,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 2.7
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      287,
+      171,
+      786,
+      631
+     ],
+     "yolo": [
+      0.419140625,
+      0.5569444444444445,
+      0.38984375,
+      0.6388888888888888
+     ],
+     "vis_ratio": 0.946,
+     "visible_px": 22851,
+     "total_px": 24166,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.3934,
+      "theta": -5.345
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      569,
+      233,
+      744,
+      458
+     ],
+     "yolo": [
+      0.512890625,
+      0.4798611111111111,
+      0.13671875,
+      0.3125
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5081,
+     "total_px": 5081,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.8244,
+      "theta": 1.988
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      699,
+      258,
+      847,
+      386
+     ],
+     "yolo": [
+      0.60390625,
+      0.44722222222222224,
+      0.115625,
+      0.17777777777777778
+     ],
+     "vis_ratio": 0.794,
+     "visible_px": 1773,
+     "total_px": 2233,
+     "clipped": false,
+     "full_bucket": false,
+     "gt": {
+      "depth": 7.6994,
+      "theta": 9.972
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00073",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 74,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -1.771,
+    "y": 1.578,
+    "z": 3.648,
+    "h": 0.2735,
+    "p": -0.0434,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 3.96
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      2,
+      159,
+      942,
+      720
+     ],
+     "yolo": [
+      0.36875,
+      0.6104166666666667,
+      0.734375,
+      0.7791666666666667
+     ],
+     "vis_ratio": 0.723,
+     "visible_px": 35958,
+     "total_px": 49711,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3413,
+      "theta": -9.828
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      677,
+      263,
+      941,
+      565
+     ],
+     "yolo": [
+      0.63203125,
+      0.575,
+      0.20625,
+      0.41944444444444445
+     ],
+     "vis_ratio": 0.525,
+     "visible_px": 4794,
+     "total_px": 9132,
+     "clipped": false,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.5634,
+      "theta": 13.371
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      896,
+      293,
+      1106,
+      454
+     ],
+     "yolo": [
+      0.78203125,
+      0.51875,
+      0.1640625,
+      0.22361111111111112
+     ],
+     "vis_ratio": 0.648,
+     "visible_px": 2485,
+     "total_px": 3835,
+     "clipped": false,
+     "full_bucket": false,
+     "gt": {
+      "depth": 5.983,
+      "theta": 25.205
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00074",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 75,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.35,
+    "y": 0.959,
+    "z": 3.801,
+    "h": -0.0967,
+    "p": 0.0655,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 6.42
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      379,
+      280,
+      571,
+      474
+     ],
+     "yolo": [
+      0.37109375,
+      0.5236111111111111,
+      0.15,
+      0.26944444444444443
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4655,
+     "total_px": 4655,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.2744,
+      "theta": -12.566
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00075",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 76,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -3.755,
+    "y": 1.021,
+    "z": 5.017,
+    "h": 0.7475,
+    "p": -0.0173,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 6.2
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      358,
+      135,
+      686,
+      462
+     ],
+     "yolo": [
+      0.4078125,
+      0.41458333333333336,
+      0.25625,
+      0.45416666666666666
+     ],
+     "vis_ratio": 1,
+     "visible_px": 11752,
+     "total_px": 11752,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.388,
+      "theta": -7.297
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      502,
+      227,
+      636,
+      412
+     ],
+     "yolo": [
+      0.44453125,
+      0.44375,
+      0.1046875,
+      0.2569444444444444
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3494,
+     "total_px": 3494,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.8593,
+      "theta": -4.768
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      590,
+      274,
+      713,
+      386
+     ],
+     "yolo": [
+      0.508984375,
+      0.4583333333333333,
+      0.09609375,
+      0.15555555555555556
+     ],
+     "vis_ratio": 0.952,
+     "visible_px": 1634,
+     "total_px": 1716,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.9124,
+      "theta": 1.014
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00076",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 77,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 0.547,
+    "y": 1.004,
+    "z": -4.387,
+    "h": -2.9121,
+    "p": -0.0267,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 7.38
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      617,
+      238,
+      804,
+      391
+     ],
+     "yolo": [
+      0.555078125,
+      0.43680555555555556,
+      0.14609375,
+      0.2125
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3474,
+     "total_px": 3474,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.369,
+      "theta": 5.284
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      384,
+      173,
+      660,
+      424
+     ],
+     "yolo": [
+      0.4078125,
+      0.41458333333333336,
+      0.215625,
+      0.3486111111111111
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7805,
+     "total_px": 7805,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.1952,
+      "theta": -7.966
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00077",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 78,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 1.317,
+    "y": 1.059,
+    "z": -7.073,
+    "h": -2.7107,
+    "p": -0.0731,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 9.52
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      473,
+      235,
+      605,
+      344
+     ],
+     "yolo": [
+      0.42109375,
+      0.40208333333333335,
+      0.103125,
+      0.15138888888888888
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1836,
+     "total_px": 1836,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 9.0856,
+      "theta": -7.429
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      330,
+      206,
+      506,
+      361
+     ],
+     "yolo": [
+      0.3265625,
+      0.39375,
+      0.1375,
+      0.2152777777777778
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3230,
+     "total_px": 3230,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.7261,
+      "theta": -15.79
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      148,
+      149,
+      393
+     ],
+     "yolo": [
+      0.058203125,
+      0.37569444444444444,
+      0.11640625,
+      0.3402777777777778
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4348,
+     "total_px": 4348,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.0327,
+      "theta": -40.687
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00078",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 80,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -0.476,
+    "y": 1.556,
+    "z": 2.96,
+    "h": 1.4832,
+    "p": -0.1386,
+    "water": "training",
+    "target": "wall_bg",
+    "target_distance": 5.47
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00079",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 81,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 3.719,
+    "y": 1.396,
+    "z": 2.823,
+    "h": -0.9054,
+    "p": 0.0327,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 4.51
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      164,
+      297,
+      192,
+      561
+     ],
+     "yolo": [
+      0.1390625,
+      0.5958333333333333,
+      0.021875,
+      0.36666666666666664
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4517,
+     "total_px": 4517,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.3242,
+      "theta": -31.071
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      513,
+      298,
+      741,
+      559
+     ],
+     "yolo": [
+      0.48984375,
+      0.5951388888888889,
+      0.178125,
+      0.3625
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7158,
+     "total_px": 7158,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.1762,
+      "theta": -1.888
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1127,
+      259,
+      1280,
+      638
+     ],
+     "yolo": [
+      0.940234375,
+      0.6229166666666667,
+      0.11953125,
+      0.5263888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4830,
+     "total_px": 4830,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.282,
+      "theta": 40.997
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00080",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 82,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 1.629,
+    "y": 0.895,
+    "z": 1.363,
+    "h": 0.4521,
+    "p": 0.1185,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 3.18
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      302,
+      205,
+      739,
+      555
+     ],
+     "yolo": [
+      0.406640625,
+      0.5277777777777778,
+      0.34140625,
+      0.4861111111111111
+     ],
+     "vis_ratio": 0.993,
+     "visible_px": 16940,
+     "total_px": 17056,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.8459,
+      "theta": -8.135
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00081",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 83,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.249,
+    "y": 1.297,
+    "z": 5.242,
+    "h": -0.5472,
+    "p": -0.0459,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 3.71
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      549,
+      178,
+      842,
+      513
+     ],
+     "yolo": [
+      0.543359375,
+      0.4798611111111111,
+      0.22890625,
+      0.4652777777777778
+     ],
+     "vis_ratio": 0.956,
+     "visible_px": 10688,
+     "total_px": 11179,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.3852,
+      "theta": 2.545
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      949,
+      216,
+      1280,
+      465
+     ],
+     "yolo": [
+      0.870703125,
+      0.47291666666666665,
+      0.25859375,
+      0.3458333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9234,
+     "total_px": 9234,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.111,
+      "theta": 31.443
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00082",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 84,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.32,
+    "y": 1.29,
+    "z": 3.1,
+    "h": -0.0235,
+    "p": -0.055,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 2.96
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      350,
+      142,
+      809,
+      534
+     ],
+     "yolo": [
+      0.452734375,
+      0.46944444444444444,
+      0.35859375,
+      0.5444444444444444
+     ],
+     "vis_ratio": 1,
+     "visible_px": 19688,
+     "total_px": 19688,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.6351,
+      "theta": -3.488
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      918,
+      213,
+      1235,
+      448
+     ],
+     "yolo": [
+      0.841015625,
+      0.45902777777777776,
+      0.24765625,
+      0.3263888888888889
+     ],
+     "vis_ratio": 0.96,
+     "visible_px": 7995,
+     "total_px": 8324,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.372,
+      "theta": 29.075
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00083",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 85,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.093,
+    "y": 1.181,
+    "z": 2.919,
+    "h": -0.4756,
+    "p": 0.0305,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 4.79
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      73,
+      255,
+      336,
+      509
+     ],
+     "yolo": [
+      0.159765625,
+      0.5305555555555556,
+      0.20546875,
+      0.3527777777777778
+     ],
+     "vis_ratio": 1,
+     "visible_px": 8501,
+     "total_px": 8501,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.9731,
+      "theta": -29.968
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      677,
+      257,
+      910,
+      507
+     ],
+     "yolo": [
+      0.619921875,
+      0.5305555555555556,
+      0.18203125,
+      0.3472222222222222
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6829,
+     "total_px": 6829,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.4056,
+      "theta": 10.295
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00084",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 86,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 1.691,
+    "y": 0.943,
+    "z": -0.291,
+    "h": -2.0386,
+    "p": 0.2694,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 1.66
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      348,
+      365,
+      622,
+      702
+     ],
+     "yolo": [
+      0.37890625,
+      0.7409722222222223,
+      0.2140625,
+      0.46805555555555556
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10426,
+     "total_px": 10426,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.5327,
+      "theta": -9.377
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      766,
+      0,
+      972,
+      720
+     ],
+     "yolo": [
+      0.67890625,
+      0.5,
+      0.1609375,
+      1
+     ],
+     "vis_ratio": 1,
+     "visible_px": 37669,
+     "total_px": 37669,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3175,
+      "theta": 13.992
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00085",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 87,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -3.028,
+    "y": 0.874,
+    "z": -7.088,
+    "h": 2.8159,
+    "p": -0.0418,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 12.57
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      708,
+      239,
+      841,
+      354
+     ],
+     "yolo": [
+      0.605078125,
+      0.41180555555555554,
+      0.10390625,
+      0.1597222222222222
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1966,
+     "total_px": 1966,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.7416,
+      "theta": 9.785
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      497,
+      228,
+      654,
+      358
+     ],
+     "yolo": [
+      0.449609375,
+      0.40694444444444444,
+      0.12265625,
+      0.18055555555555555
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2638,
+     "total_px": 2638,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.5147,
+      "theta": -4.854
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      179,
+      207,
+      271,
+      364
+     ],
+     "yolo": [
+      0.17578125,
+      0.39652777777777776,
+      0.071875,
+      0.21805555555555556
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2540,
+     "total_px": 2540,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.626,
+      "theta": -28.716
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00086",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 88,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -3.114,
+    "y": 1.503,
+    "z": 1.337,
+    "h": 0.8363,
+    "p": -0.0046,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 8.15
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      944,
+      241,
+      999,
+      685
+     ],
+     "yolo": [
+      0.758984375,
+      0.6430555555555556,
+      0.04296875,
+      0.6166666666666667
+     ],
+     "vis_ratio": 1,
+     "visible_px": 11342,
+     "total_px": 11342,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.8548,
+      "theta": 23.922
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      769,
+      312,
+      922,
+      484
+     ],
+     "yolo": [
+      0.660546875,
+      0.5527777777777778,
+      0.11953125,
+      0.2388888888888889
+     ],
+     "vis_ratio": 0.937,
+     "visible_px": 3380,
+     "total_px": 3608,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.9537,
+      "theta": 15.397
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00087",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 89,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -0.388,
+    "y": 1.444,
+    "z": -7.978,
+    "h": 0.7599,
+    "p": 0.2038,
+    "water": "training",
+    "target": "wall_bg",
+    "target_distance": 2.93
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00088",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 90,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -0.778,
+    "y": 1.156,
+    "z": 4.67,
+    "h": 1.8612,
+    "p": -0.1156,
+    "water": "overcast",
+    "target": "wall_bg",
+    "target_distance": 6.1
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00089",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 91,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.35,
+    "y": 1.491,
+    "z": 5.18,
+    "h": -0.2757,
+    "p": -0.0678,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 8.14
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      166,
+      259,
+      380,
+      429
+     ],
+     "yolo": [
+      0.21328125,
+      0.4777777777777778,
+      0.1671875,
+      0.2361111111111111
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4498,
+     "total_px": 4498,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.6856,
+      "theta": -25.647
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      593,
+      264,
+      746,
+      417
+     ],
+     "yolo": [
+      0.523046875,
+      0.47291666666666665,
+      0.11953125,
+      0.2125
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2935,
+     "total_px": 2935,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.7211,
+      "theta": 1.822
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00090",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 92,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -4.35,
+    "y": 1.177,
+    "z": 8.335,
+    "h": 0.3593,
+    "p": -0.0715,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 8.24
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      595,
+      224,
+      773,
+      375
+     ],
+     "yolo": [
+      0.534375,
+      0.41597222222222224,
+      0.1390625,
+      0.20972222222222223
+     ],
+     "vis_ratio": 0.925,
+     "visible_px": 3016,
+     "total_px": 3259,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.5757,
+      "theta": 3.426
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      696,
+      244,
+      800,
+      358
+     ],
+     "yolo": [
+      0.584375,
+      0.41805555555555557,
+      0.08125,
+      0.15833333333333333
+     ],
+     "vis_ratio": 0.929,
+     "visible_px": 1502,
+     "total_px": 1617,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.8783,
+      "theta": 8.194
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      790,
+      260,
+      895,
+      344
+     ],
+     "yolo": [
+      0.658203125,
+      0.41944444444444445,
+      0.08203125,
+      0.11666666666666667
+     ],
+     "vis_ratio": 0.936,
+     "visible_px": 1137,
+     "total_px": 1215,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 11.4534,
+      "theta": 14.831
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00091",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 93,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -0.039,
+    "y": 1.066,
+    "z": 3.56,
+    "h": -0.0793,
+    "p": 0.1146,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 3.41
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      269,
+      720
+     ],
+     "yolo": [
+      0.105078125,
+      0.5,
+      0.21015625,
+      1
+     ],
+     "vis_ratio": 1,
+     "visible_px": 26863,
+     "total_px": 26863,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3591,
+      "theta": -45.492
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      542,
+      261,
+      929,
+      591
+     ],
+     "yolo": [
+      0.574609375,
+      0.5916666666666667,
+      0.30234375,
+      0.4583333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 14425,
+     "total_px": 14425,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.0622,
+      "theta": 7.419
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1000,
+      321,
+      1280,
+      544
+     ],
+     "yolo": [
+      0.890625,
+      0.6006944444444444,
+      0.21875,
+      0.30972222222222223
+     ],
+     "vis_ratio": 0.957,
+     "visible_px": 5033,
+     "total_px": 5257,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.6441,
+      "theta": 33.581
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00092",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 94,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.985,
+    "y": 1.566,
+    "z": 4.716,
+    "h": 0.3602,
+    "p": -0.1645,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 6.58
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      155,
+      312,
+      455
+     ],
+     "yolo": [
+      0.121875,
+      0.4236111111111111,
+      0.24375,
+      0.4166666666666667
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7243,
+     "total_px": 7243,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.644,
+      "theta": -33.881
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      454,
+      193,
+      651,
+      350
+     ],
+     "yolo": [
+      0.431640625,
+      0.3770833333333333,
+      0.15390625,
+      0.21805555555555556
+     ],
+     "vis_ratio": 0.936,
+     "visible_px": 3556,
+     "total_px": 3801,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.1924,
+      "theta": -6.404
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00093",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 95,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 1.479,
+    "y": 1.087,
+    "z": 5.742,
+    "h": -0.8717,
+    "p": -0.0765,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 4.81
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      714,
+      141,
+      917,
+      402
+     ],
+     "yolo": [
+      0.637109375,
+      0.3770833333333333,
+      0.15859375,
+      0.3625
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6455,
+     "total_px": 6455,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.3841,
+      "theta": 11.789
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1075,
+      147,
+      1280,
+      398
+     ],
+     "yolo": [
+      0.919921875,
+      0.3784722222222222,
+      0.16015625,
+      0.3486111111111111
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4452,
+     "total_px": 4452,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.3195,
+      "theta": 38.096
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00094",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 96,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -1.614,
+    "y": 1.466,
+    "z": -4.843,
+    "h": 2.0885,
+    "p": -0.0768,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 4.55
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1170,
+      203,
+      1280,
+      515
+     ],
+     "yolo": [
+      0.95703125,
+      0.4986111111111111,
+      0.0859375,
+      0.43333333333333335
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3733,
+     "total_px": 3733,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.6404,
+      "theta": 43.836
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      706,
+      230,
+      795,
+      458
+     ],
+     "yolo": [
+      0.586328125,
+      0.4777777777777778,
+      0.06953125,
+      0.31666666666666665
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3858,
+     "total_px": 3858,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.9616,
+      "theta": 7.683
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00095",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 97,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 2.398,
+    "y": 1.549,
+    "z": 2.055,
+    "h": -0.0434,
+    "p": 0.0175,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 7.26
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      570,
+      305,
+      920,
+      620
+     ],
+     "yolo": [
+      0.58203125,
+      0.6423611111111112,
+      0.2734375,
+      0.4375
+     ],
+     "vis_ratio": 0.966,
+     "visible_px": 11699,
+     "total_px": 12112,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.3643,
+      "theta": 6.823
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00096",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 98,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -0.303,
+    "y": 1.322,
+    "z": -2.598,
+    "h": -2.9828,
+    "p": -0.0223,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 4.76
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      592,
+      254,
+      864,
+      472
+     ],
+     "yolo": [
+      0.56875,
+      0.5041666666666667,
+      0.2125,
+      0.30277777777777776
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6151,
+     "total_px": 6151,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.4189,
+      "theta": 6.51
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      55,
+      146,
+      613,
+      624
+     ],
+     "yolo": [
+      0.2609375,
+      0.5347222222222222,
+      0.4359375,
+      0.6638888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 27947,
+     "total_px": 27947,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.3333,
+      "theta": -19.419
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00097",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 99,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -0.463,
+    "y": 1.228,
+    "z": 5.909,
+    "h": 1.2364,
+    "p": 0.0702,
+    "water": "overcast",
+    "target": "wall_bg",
+    "target_distance": 5.57
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00098",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 101,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 2.516,
+    "y": 1.51,
+    "z": 3.193,
+    "h": -0.0151,
+    "p": -0.0502,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 4.84
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      221,
+      227,
+      592
+     ],
+     "yolo": [
+      0.088671875,
+      0.5645833333333333,
+      0.17734375,
+      0.5152777777777777
+     ],
+     "vis_ratio": 1,
+     "visible_px": 8751,
+     "total_px": 8751,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.771,
+      "theta": -40.657
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      552,
+      261,
+      808,
+      487
+     ],
+     "yolo": [
+      0.53125,
+      0.5194444444444445,
+      0.2,
+      0.3138888888888889
+     ],
+     "vis_ratio": 0.963,
+     "visible_px": 6407,
+     "total_px": 6653,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.53,
+      "theta": 2.492
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00099",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 102,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.269,
+    "y": 1.076,
+    "z": 9.3,
+    "h": -0.1439,
+    "p": 0.0715,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 7.6
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      483,
+      334,
+      640,
+      473
+     ],
+     "yolo": [
+      0.438671875,
+      0.5604166666666667,
+      0.12265625,
+      0.19305555555555556
+     ],
+     "vis_ratio": 0.933,
+     "visible_px": 2580,
+     "total_px": 2765,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.1551,
+      "theta": -6.01
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      671,
+      351,
+      807,
+      462
+     ],
+     "yolo": [
+      0.57734375,
+      0.5645833333333333,
+      0.10625,
+      0.15416666666666667
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1959,
+     "total_px": 1959,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.7468,
+      "theta": 7.393
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      873,
+      358,
+      1000,
+      456
+     ],
+     "yolo": [
+      0.731640625,
+      0.5652777777777778,
+      0.09921875,
+      0.1361111111111111
+     ],
+     "vis_ratio": 0.938,
+     "visible_px": 1490,
+     "total_px": 1588,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 10.1589,
+      "theta": 21.084
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00100",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 103,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 1.116,
+    "y": 1.007,
+    "z": 4.015,
+    "h": -0.0289,
+    "p": 0.1083,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 4
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      256,
+      268,
+      610,
+      552
+     ],
+     "yolo": [
+      0.33828125,
+      0.5694444444444444,
+      0.2765625,
+      0.39444444444444443
+     ],
+     "vis_ratio": 1,
+     "visible_px": 11184,
+     "total_px": 11184,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.5711,
+      "theta": -14.355
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      769,
+      324,
+      1013,
+      516
+     ],
+     "yolo": [
+      0.69609375,
+      0.5833333333333334,
+      0.190625,
+      0.26666666666666666
+     ],
+     "vis_ratio": 0.976,
+     "visible_px": 5205,
+     "total_px": 5332,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.2865,
+      "theta": 17.699
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00101",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 104,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 2.97,
+    "y": 1.022,
+    "z": 2.777,
+    "h": 0.0739,
+    "p": 0.0009,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 4.44
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      385,
+      201,
+      660,
+      450
+     ],
+     "yolo": [
+      0.408203125,
+      0.45208333333333334,
+      0.21484375,
+      0.3458333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 8060,
+     "total_px": 8060,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.0707,
+      "theta": -9.154
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00102",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 105,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.727,
+    "y": 1.544,
+    "z": 3.779,
+    "h": -0.8243,
+    "p": -0.0869,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 2.89
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      472,
+      165,
+      726,
+      660
+     ],
+     "yolo": [
+      0.46796875,
+      0.5729166666666666,
+      0.1984375,
+      0.6875
+     ],
+     "vis_ratio": 1,
+     "visible_px": 17142,
+     "total_px": 17142,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.5785,
+      "theta": -5.325
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1027,
+      181,
+      1280,
+      617
+     ],
+     "yolo": [
+      0.901171875,
+      0.5541666666666667,
+      0.19765625,
+      0.6055555555555555
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9048,
+     "total_px": 9048,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.6307,
+      "theta": 40.304
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00103",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 106,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 1.028,
+    "y": 1.372,
+    "z": -8.16,
+    "h": 2.9647,
+    "p": 0.0143,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 6.71
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      929,
+      332,
+      1071,
+      440
+     ],
+     "yolo": [
+      0.78125,
+      0.5361111111111111,
+      0.1109375,
+      0.15
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1944,
+     "total_px": 1944,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 9.2244,
+      "theta": 25.124
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      800,
+      326,
+      953,
+      452
+     ],
+     "yolo": [
+      0.684765625,
+      0.5402777777777777,
+      0.11953125,
+      0.175
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2457,
+     "total_px": 2457,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.692,
+      "theta": 17.231
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      511,
+      313,
+      672,
+      474
+     ],
+     "yolo": [
+      0.462109375,
+      0.5465277777777777,
+      0.12578125,
+      0.22361111111111112
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3327,
+     "total_px": 3327,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.3689,
+      "theta": -3.963
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00104",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 107,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -0.421,
+    "y": 1.057,
+    "z": 8.035,
+    "h": -0.2602,
+    "p": -0.0085,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 10.4
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      607,
+      245,
+      804,
+      421
+     ],
+     "yolo": [
+      0.551171875,
+      0.4625,
+      0.15390625,
+      0.24444444444444444
+     ],
+     "vis_ratio": 0.934,
+     "visible_px": 3906,
+     "total_px": 4184,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.8009,
+      "theta": 4.55
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      825,
+      271,
+      994,
+      405
+     ],
+     "yolo": [
+      0.710546875,
+      0.46944444444444444,
+      0.13203125,
+      0.18611111111111112
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2927,
+     "total_px": 2927,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 7.1666,
+      "theta": 19.39
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1061,
+      278,
+      1236,
+      401
+     ],
+     "yolo": [
+      0.897265625,
+      0.47152777777777777,
+      0.13671875,
+      0.17083333333333334
+     ],
+     "vis_ratio": 0.957,
+     "visible_px": 2491,
+     "total_px": 2604,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.2499,
+      "theta": 33.448
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00105",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 108,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -1.681,
+    "y": 1.425,
+    "z": 3.507,
+    "h": 0.5344,
+    "p": -0.1254,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 3.8
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      689,
+      720
+     ],
+     "yolo": [
+      0.269140625,
+      0.5,
+      0.53828125,
+      1
+     ],
+     "vis_ratio": 1,
+     "visible_px": 21640,
+     "total_px": 21640,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.061,
+      "theta": -31.681
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      438,
+      144,
+      716,
+      473
+     ],
+     "yolo": [
+      0.45078125,
+      0.4284722222222222,
+      0.2171875,
+      0.45694444444444443
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10079,
+     "total_px": 10079,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.4693,
+      "theta": -3.064
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      680,
+      207,
+      864,
+      365
+     ],
+     "yolo": [
+      0.603125,
+      0.3972222222222222,
+      0.14375,
+      0.21944444444444444
+     ],
+     "vis_ratio": 0.947,
+     "visible_px": 3298,
+     "total_px": 3484,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.2948,
+      "theta": 9.841
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00106",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 109,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -3.067,
+    "y": 1.204,
+    "z": 5.48,
+    "h": 1.4771,
+    "p": 0.0402,
+    "water": "clear",
+    "target": "wall_bg",
+    "target_distance": 8.1
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00107",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 110,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": 0.874,
+    "y": 1.084,
+    "z": 6.641,
+    "h": 1.8405,
+    "p": -0.0633,
+    "water": "training",
+    "target": "wall_bg",
+    "target_distance": 4.39
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00108",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 111,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -1.096,
+    "y": 1.188,
+    "z": 7.647,
+    "h": -0.2561,
+    "p": -0.0816,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 5.66
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      677,
+      193,
+      907,
+      389
+     ],
+     "yolo": [
+      0.61875,
+      0.4041666666666667,
+      0.1796875,
+      0.2722222222222222
+     ],
+     "vis_ratio": 0.929,
+     "visible_px": 4765,
+     "total_px": 5131,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.2383,
+      "theta": 10.715
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      898,
+      219,
+      1088,
+      366
+     ],
+     "yolo": [
+      0.77578125,
+      0.40625,
+      0.1484375,
+      0.20416666666666666
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3387,
+     "total_px": 3387,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.608,
+      "theta": 24.751
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1136,
+      227,
+      1280,
+      360
+     ],
+     "yolo": [
+      0.94375,
+      0.4076388888888889,
+      0.1125,
+      0.18472222222222223
+     ],
+     "vis_ratio": 0.924,
+     "visible_px": 1720,
+     "total_px": 1862,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 7.6997,
+      "theta": 37.785
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00109",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 112,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 1.672,
+    "y": 1.299,
+    "z": 4.105,
+    "h": -0.6075,
+    "p": 0.0634,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 4.26
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      224,
+      265,
+      401,
+      625
+     ],
+     "yolo": [
+      0.244140625,
+      0.6180555555555556,
+      0.13828125,
+      0.5
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10080,
+     "total_px": 10080,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.2341,
+      "theta": -24.06
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      681,
+      299,
+      1008,
+      573
+     ],
+     "yolo": [
+      0.659765625,
+      0.6055555555555555,
+      0.25546875,
+      0.38055555555555554
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9868,
+     "total_px": 9868,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.8158,
+      "theta": 14.102
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00110",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 113,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.35,
+    "y": 1.306,
+    "z": 1.942,
+    "h": -0.3617,
+    "p": -0.0524,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 4.35
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      464,
+      187,
+      710,
+      493
+     ],
+     "yolo": [
+      0.45859375,
+      0.4722222222222222,
+      0.1921875,
+      0.425
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9127,
+     "total_px": 9127,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.6448,
+      "theta": -5.147
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00111",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 114,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -1.573,
+    "y": 1.363,
+    "z": 6.567,
+    "h": 0.0626,
+    "p": 0.0061,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 4.57
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      455,
+      279,
+      734,
+      511
+     ],
+     "yolo": [
+      0.464453125,
+      0.5486111111111112,
+      0.21796875,
+      0.32222222222222224
+     ],
+     "vis_ratio": 0.924,
+     "visible_px": 6877,
+     "total_px": 7445,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.2384,
+      "theta": -3.547
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      705,
+      305,
+      880,
+      467
+     ],
+     "yolo": [
+      0.619140625,
+      0.5361111111111111,
+      0.13671875,
+      0.225
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3476,
+     "total_px": 3476,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.1874,
+      "theta": 11.495
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      908,
+      320,
+      1068,
+      441
+     ],
+     "yolo": [
+      0.771875,
+      0.5284722222222222,
+      0.125,
+      0.16805555555555557
+     ],
+     "vis_ratio": 0.949,
+     "visible_px": 2354,
+     "total_px": 2481,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.1433,
+      "theta": 24.381
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00112",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 115,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.091,
+    "y": 0.929,
+    "z": 3.025,
+    "h": -0.1729,
+    "p": 0.0958,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 2.88
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      550,
+      168,
+      1030,
+      558
+     ],
+     "yolo": [
+      0.6171875,
+      0.5041666666666667,
+      0.375,
+      0.5416666666666666
+     ],
+     "vis_ratio": 1,
+     "visible_px": 21317,
+     "total_px": 21317,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.5252,
+      "theta": 11.061
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1108,
+      244,
+      1280,
+      521
+     ],
+     "yolo": [
+      0.9328125,
+      0.53125,
+      0.134375,
+      0.38472222222222224
+     ],
+     "vis_ratio": 0.955,
+     "visible_px": 4397,
+     "total_px": 4602,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.8536,
+      "theta": 40.706
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00113",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 116,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 3.473,
+    "y": 1.296,
+    "z": 4.355,
+    "h": -0.1893,
+    "p": -0.1417,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 5.01
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      48,
+      147,
+      347,
+      369
+     ],
+     "yolo": [
+      0.154296875,
+      0.35833333333333334,
+      0.23359375,
+      0.30833333333333335
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7752,
+     "total_px": 7752,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.4123,
+      "theta": -29.843
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      592,
+      166,
+      786,
+      349
+     ],
+     "yolo": [
+      0.53828125,
+      0.3576388888888889,
+      0.1515625,
+      0.25416666666666665
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4220,
+     "total_px": 4220,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.6874,
+      "theta": 3.139
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00114",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 117,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 0.105,
+    "y": 1.32,
+    "z": 3.122,
+    "h": 0.5944,
+    "p": -0.0347,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 5.4
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      73,
+      322,
+      693
+     ],
+     "yolo": [
+      0.12578125,
+      0.5319444444444444,
+      0.2515625,
+      0.8611111111111112
+     ],
+     "vis_ratio": 1,
+     "visible_px": 12838,
+     "total_px": 12838,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.1365,
+      "theta": -38.125
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      431,
+      251,
+      667,
+      450
+     ],
+     "yolo": [
+      0.42890625,
+      0.48680555555555555,
+      0.184375,
+      0.2763888888888889
+     ],
+     "vis_ratio": 0.953,
+     "visible_px": 5215,
+     "total_px": 5474,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.0541,
+      "theta": -6.459
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00115",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 118,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -1.822,
+    "y": 1.434,
+    "z": -2.849,
+    "h": 1.8483,
+    "p": -0.0229,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 4.62
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1133,
+      156,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.942578125,
+      0.6083333333333333,
+      0.11484375,
+      0.7833333333333333
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7106,
+     "total_px": 7106,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.3451,
+      "theta": 45.187
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      610,
+      255,
+      640,
+      527
+     ],
+     "yolo": [
+      0.48828125,
+      0.5430555555555555,
+      0.0234375,
+      0.37777777777777777
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4339,
+     "total_px": 4339,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.3039,
+      "theta": -0.922
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00116",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 121,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.35,
+    "y": 1.243,
+    "z": 0.211,
+    "h": -0.8702,
+    "p": -0.0996,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 2.61
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      89,
+      36,
+      476
+     ],
+     "yolo": [
+      0.0140625,
+      0.3923611111111111,
+      0.028125,
+      0.5375
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4746,
+     "total_px": 4746,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.9639,
+      "theta": -42.329
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      643,
+      0,
+      981,
+      608
+     ],
+     "yolo": [
+      0.634375,
+      0.4222222222222222,
+      0.2640625,
+      0.8444444444444444
+     ],
+     "vis_ratio": 1,
+     "visible_px": 26008,
+     "total_px": 26008,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.1788,
+      "theta": 8.362
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00117",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 122,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -1.443,
+    "y": 0.861,
+    "z": 5.334,
+    "h": -0.2128,
+    "p": 0.1576,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 3.34
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      607,
+      225,
+      1030,
+      583
+     ],
+     "yolo": [
+      0.639453125,
+      0.5611111111111111,
+      0.33046875,
+      0.49722222222222223
+     ],
+     "vis_ratio": 0.977,
+     "visible_px": 15613,
+     "total_px": 15978,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.9739,
+      "theta": 11.398
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      946,
+      323,
+      1236,
+      543
+     ],
+     "yolo": [
+      0.85234375,
+      0.6013888888888889,
+      0.2265625,
+      0.3055555555555556
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7338,
+     "total_px": 7338,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.4177,
+      "theta": 30.414
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00118",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 123,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 3.821,
+    "y": 1.296,
+    "z": 3.708,
+    "h": -0.7321,
+    "p": 0.0022,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 5.16
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      140,
+      258,
+      188,
+      503
+     ],
+     "yolo": [
+      0.128125,
+      0.5284722222222222,
+      0.0375,
+      0.3402777777777778
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4321,
+     "total_px": 4321,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.5403,
+      "theta": -32.145
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      478,
+      270,
+      692,
+      487
+     ],
+     "yolo": [
+      0.45703125,
+      0.5256944444444445,
+      0.1671875,
+      0.3013888888888889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5456,
+     "total_px": 5456,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.82,
+      "theta": -4.705
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      983,
+      254,
+      1266,
+      509
+     ],
+     "yolo": [
+      0.878515625,
+      0.5298611111111111,
+      0.22109375,
+      0.3541666666666667
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7927,
+     "total_px": 7927,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.4543,
+      "theta": 31.251
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00119",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 124,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.35,
+    "y": 1.306,
+    "z": 3.053,
+    "h": -0.1758,
+    "p": -0.036,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 5.03
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      400,
+      235,
+      610,
+      463
+     ],
+     "yolo": [
+      0.39453125,
+      0.4847222222222222,
+      0.1640625,
+      0.31666666666666665
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5941,
+     "total_px": 5941,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.6102,
+      "theta": -10.58
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00120",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 125,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 0.539,
+    "y": 1.33,
+    "z": 6.528,
+    "h": -0.2956,
+    "p": 0.0306,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 4.99
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      424,
+      296,
+      646,
+      522
+     ],
+     "yolo": [
+      0.41796875,
+      0.5680555555555555,
+      0.1734375,
+      0.3138888888888889
+     ],
+     "vis_ratio": 0.909,
+     "visible_px": 5607,
+     "total_px": 6165,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.6139,
+      "theta": -8.376
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      723,
+      320,
+      929,
+      484
+     ],
+     "yolo": [
+      0.6453125,
+      0.5583333333333333,
+      0.1609375,
+      0.22777777777777777
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4243,
+     "total_px": 4243,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.9053,
+      "theta": 13.599
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1029,
+      325,
+      1238,
+      475
+     ],
+     "yolo": [
+      0.885546875,
+      0.5555555555555556,
+      0.16328125,
+      0.20833333333333334
+     ],
+     "vis_ratio": 0.955,
+     "visible_px": 3483,
+     "total_px": 3649,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.8839,
+      "theta": 32.54
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00121",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 126,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 0.907,
+    "y": 1.55,
+    "z": -8.889,
+    "h": 3.2824,
+    "p": -0.1708,
+    "water": "overcast",
+    "target": "roam",
+    "target_distance": 13.45
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      649,
+      204,
+      762,
+      295
+     ],
+     "yolo": [
+      0.551171875,
+      0.34652777777777777,
+      0.08828125,
+      0.12638888888888888
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1398,
+     "total_px": 1398,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 10.7036,
+      "theta": 4.83
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      531,
+      197,
+      664,
+      313
+     ],
+     "yolo": [
+      0.466796875,
+      0.3541666666666667,
+      0.10390625,
+      0.16111111111111112
+     ],
+     "vis_ratio": 1,
+     "visible_px": 1962,
+     "total_px": 1962,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.6718,
+      "theta": -3.034
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      234,
+      188,
+      412,
+      339
+     ],
+     "yolo": [
+      0.25234375,
+      0.3659722222222222,
+      0.1390625,
+      0.20972222222222223
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3303,
+     "total_px": 3303,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.5629,
+      "theta": -22.599
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00122",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 127,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": -0.462,
+    "y": 1.106,
+    "z": -6.645,
+    "h": 2.5283,
+    "p": 0.0879,
+    "water": "clear",
+    "target": "roam",
+    "target_distance": 5.88
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      995,
+      327,
+      1255,
+      510
+     ],
+     "yolo": [
+      0.87890625,
+      0.58125,
+      0.203125,
+      0.25416666666666665
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5403,
+     "total_px": 5403,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.5399,
+      "theta": 31.984
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      622,
+      320,
+      768,
+      516
+     ],
+     "yolo": [
+      0.54296875,
+      0.5805555555555556,
+      0.1140625,
+      0.2722222222222222
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3799,
+     "total_px": 3799,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.5357,
+      "theta": 3.497
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00123",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 128,
+   "kind": "positive",
+   "branch": "roam",
+   "pose": {
+    "x": 1.909,
+    "y": 1.336,
+    "z": 4.978,
+    "h": -0.4817,
+    "p": 0.1155,
+    "water": "training",
+    "target": "roam",
+    "target_distance": 6.26
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      222,
+      348,
+      413,
+      634
+     ],
+     "yolo": [
+      0.248046875,
+      0.6819444444444445,
+      0.14921875,
+      0.3972222222222222
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7534,
+     "total_px": 7534,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.8777,
+      "theta": -23.496
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      618,
+      373,
+      875,
+      586
+     ],
+     "yolo": [
+      0.583203125,
+      0.6659722222222222,
+      0.20078125,
+      0.29583333333333334
+     ],
+     "vis_ratio": 0.972,
+     "visible_px": 6077,
+     "total_px": 6253,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.7515,
+      "theta": 7.49
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1058,
+      373,
+      1280,
+      585
+     ],
+     "yolo": [
+      0.91328125,
+      0.6652777777777777,
+      0.1734375,
+      0.29444444444444445
+     ],
+     "vis_ratio": 0.925,
+     "visible_px": 3542,
+     "total_px": 3829,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 5.1626,
+      "theta": 35.764
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00124",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 129,
+   "kind": "background",
+   "branch": "hard",
+   "pose": {
+    "x": -1.513,
+    "y": 1.258,
+    "z": 4.558,
+    "h": 1.3453,
+    "p": 0.0434,
+    "water": "overcast",
+    "target": "wall_bg",
+    "target_distance": 6.59
+   },
+   "labels": [],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00125",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 131,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 1.713,
+    "y": 1.468,
+    "z": 3.321,
+    "h": 0.3488,
+    "p": -0.1267,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 5.06
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      370,
+      195,
+      632,
+      403
+     ],
+     "yolo": [
+      0.39140625,
+      0.4152777777777778,
+      0.2046875,
+      0.28888888888888886
+     ],
+     "vis_ratio": 0.939,
+     "visible_px": 6057,
+     "total_px": 6448,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.6624,
+      "theta": -10.067
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00126",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 132,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 3.459,
+    "y": 1.426,
+    "z": 8.335,
+    "h": -0.7268,
+    "p": 0.0155,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 8.08
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      842,
+      332,
+      1000,
+      458
+     ],
+     "yolo": [
+      0.71953125,
+      0.5486111111111112,
+      0.1234375,
+      0.175
+     ],
+     "vis_ratio": 0.911,
+     "visible_px": 2273,
+     "total_px": 2495,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 8.0308,
+      "theta": 19.988
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1153,
+      329,
+      1280,
+      466
+     ],
+     "yolo": [
+      0.950390625,
+      0.5520833333333334,
+      0.09921875,
+      0.19027777777777777
+     ],
+     "vis_ratio": 0.936,
+     "visible_px": 1574,
+     "total_px": 1682,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 7.6816,
+      "theta": 38.099
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00127",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 133,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 1.19,
+    "y": 1.249,
+    "z": 4.21,
+    "h": -0.2951,
+    "p": 0.0225,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 4.21
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      182,
+      217,
+      614
+     ],
+     "yolo": [
+      0.084765625,
+      0.5527777777777778,
+      0.16953125,
+      0.6
+     ],
+     "vis_ratio": 1,
+     "visible_px": 12068,
+     "total_px": 12068,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.5895,
+      "theta": -37.386
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      512,
+      263,
+      822,
+      515
+     ],
+     "yolo": [
+      0.52109375,
+      0.5402777777777777,
+      0.2421875,
+      0.35
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9181,
+     "total_px": 9181,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.8823,
+      "theta": 1.893
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      991,
+      278,
+      1280,
+      497
+     ],
+     "yolo": [
+      0.887109375,
+      0.5381944444444444,
+      0.22578125,
+      0.30416666666666664
+     ],
+     "vis_ratio": 0.959,
+     "visible_px": 6252,
+     "total_px": 6518,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.8626,
+      "theta": 32.448
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00128",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 134,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": 4.222,
+    "y": 1.344,
+    "z": 0.746,
+    "h": -0.5774,
+    "p": -0.1258,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 2.87
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      511,
+      45,
+      837,
+      545
+     ],
+     "yolo": [
+      0.5265625,
+      0.4097222222222222,
+      0.2546875,
+      0.6944444444444444
+     ],
+     "vis_ratio": 1,
+     "visible_px": 19159,
+     "total_px": 19159,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.5465,
+      "theta": -0.398
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "val_mix_00129",
+   "split": "val",
+   "session": "val_mix",
+   "attempt": 135,
+   "kind": "positive",
+   "branch": "aimed",
+   "pose": {
+    "x": -0.347,
+    "y": 1.021,
+    "z": 5.623,
+    "h": -0.2323,
+    "p": 0.1038,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 3.82
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      419,
+      255,
+      735,
+      559
+     ],
+     "yolo": [
+      0.45078125,
+      0.5652777777777778,
+      0.246875,
+      0.4222222222222222
+     ],
+     "vis_ratio": 0.949,
+     "visible_px": 10269,
+     "total_px": 10819,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.4807,
+      "theta": -5.524
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      779,
+      319,
+      1031,
+      517
+     ],
+     "yolo": [
+      0.70703125,
+      0.5805555555555556,
+      0.196875,
+      0.275
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5889,
+     "total_px": 5889,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.8958,
+      "theta": 18.994
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1098,
+      335,
+      1280,
+      506
+     ],
+     "yolo": [
+      0.92890625,
+      0.5840277777777778,
+      0.1421875,
+      0.2375
+     ],
+     "vis_ratio": 0.935,
+     "visible_px": 2651,
+     "total_px": 2834,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 6.0541,
+      "theta": 37.115
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  }
+ ]
+}

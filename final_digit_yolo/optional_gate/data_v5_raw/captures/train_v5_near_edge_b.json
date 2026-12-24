@@ -1,0 +1,7584 @@
+{
+ "session": "train_v5_near_edge_b",
+ "split": "train",
+ "style": "near_edge",
+ "seed": 8202,
+ "requested": 100,
+ "accepted": 100,
+ "positives": 100,
+ "background": 0,
+ "attempts": 449,
+ "rejected": {
+  "target_not_near_edge": 349
+ },
+ "boxes": 163,
+ "clipped_boxes": 130,
+ "near_edge_boxes": 104,
+ "gate_counts": {
+  "0": 52,
+  "1": 58,
+  "2": 53
+ },
+ "water_counts": {
+  "clear": 34,
+  "overcast": 29,
+  "training": 37
+ },
+ "images": [
+  "train_v5_near_edge_b_00000.jpg",
+  "train_v5_near_edge_b_00001.jpg",
+  "train_v5_near_edge_b_00002.jpg",
+  "train_v5_near_edge_b_00003.jpg",
+  "train_v5_near_edge_b_00004.jpg",
+  "train_v5_near_edge_b_00005.jpg",
+  "train_v5_near_edge_b_00006.jpg",
+  "train_v5_near_edge_b_00007.jpg",
+  "train_v5_near_edge_b_00008.jpg",
+  "train_v5_near_edge_b_00009.jpg",
+  "train_v5_near_edge_b_00010.jpg",
+  "train_v5_near_edge_b_00011.jpg",
+  "train_v5_near_edge_b_00012.jpg",
+  "train_v5_near_edge_b_00013.jpg",
+  "train_v5_near_edge_b_00014.jpg",
+  "train_v5_near_edge_b_00015.jpg",
+  "train_v5_near_edge_b_00016.jpg",
+  "train_v5_near_edge_b_00017.jpg",
+  "train_v5_near_edge_b_00018.jpg",
+  "train_v5_near_edge_b_00019.jpg",
+  "train_v5_near_edge_b_00020.jpg",
+  "train_v5_near_edge_b_00021.jpg",
+  "train_v5_near_edge_b_00022.jpg",
+  "train_v5_near_edge_b_00023.jpg",
+  "train_v5_near_edge_b_00024.jpg",
+  "train_v5_near_edge_b_00025.jpg",
+  "train_v5_near_edge_b_00026.jpg",
+  "train_v5_near_edge_b_00027.jpg",
+  "train_v5_near_edge_b_00028.jpg",
+  "train_v5_near_edge_b_00029.jpg",
+  "train_v5_near_edge_b_00030.jpg",
+  "train_v5_near_edge_b_00031.jpg",
+  "train_v5_near_edge_b_00032.jpg",
+  "train_v5_near_edge_b_00033.jpg",
+  "train_v5_near_edge_b_00034.jpg",
+  "train_v5_near_edge_b_00035.jpg",
+  "train_v5_near_edge_b_00036.jpg",
+  "train_v5_near_edge_b_00037.jpg",
+  "train_v5_near_edge_b_00038.jpg",
+  "train_v5_near_edge_b_00039.jpg",
+  "train_v5_near_edge_b_00040.jpg",
+  "train_v5_near_edge_b_00041.jpg",
+  "train_v5_near_edge_b_00042.jpg",
+  "train_v5_near_edge_b_00043.jpg",
+  "train_v5_near_edge_b_00044.jpg",
+  "train_v5_near_edge_b_00045.jpg",
+  "train_v5_near_edge_b_00046.jpg",
+  "train_v5_near_edge_b_00047.jpg",
+  "train_v5_near_edge_b_00048.jpg",
+  "train_v5_near_edge_b_00049.jpg",
+  "train_v5_near_edge_b_00050.jpg",
+  "train_v5_near_edge_b_00051.jpg",
+  "train_v5_near_edge_b_00052.jpg",
+  "train_v5_near_edge_b_00053.jpg",
+  "train_v5_near_edge_b_00054.jpg",
+  "train_v5_near_edge_b_00055.jpg",
+  "train_v5_near_edge_b_00056.jpg",
+  "train_v5_near_edge_b_00057.jpg",
+  "train_v5_near_edge_b_00058.jpg",
+  "train_v5_near_edge_b_00059.jpg",
+  "train_v5_near_edge_b_00060.jpg",
+  "train_v5_near_edge_b_00061.jpg",
+  "train_v5_near_edge_b_00062.jpg",
+  "train_v5_near_edge_b_00063.jpg",
+  "train_v5_near_edge_b_00064.jpg",
+  "train_v5_near_edge_b_00065.jpg",
+  "train_v5_near_edge_b_00066.jpg",
+  "train_v5_near_edge_b_00067.jpg",
+  "train_v5_near_edge_b_00068.jpg",
+  "train_v5_near_edge_b_00069.jpg",
+  "train_v5_near_edge_b_00070.jpg",
+  "train_v5_near_edge_b_00071.jpg",
+  "train_v5_near_edge_b_00072.jpg",
+  "train_v5_near_edge_b_00073.jpg",
+  "train_v5_near_edge_b_00074.jpg",
+  "train_v5_near_edge_b_00075.jpg",
+  "train_v5_near_edge_b_00076.jpg",
+  "train_v5_near_edge_b_00077.jpg",
+  "train_v5_near_edge_b_00078.jpg",
+  "train_v5_near_edge_b_00079.jpg",
+  "train_v5_near_edge_b_00080.jpg",
+  "train_v5_near_edge_b_00081.jpg",
+  "train_v5_near_edge_b_00082.jpg",
+  "train_v5_near_edge_b_00083.jpg",
+  "train_v5_near_edge_b_00084.jpg",
+  "train_v5_near_edge_b_00085.jpg",
+  "train_v5_near_edge_b_00086.jpg",
+  "train_v5_near_edge_b_00087.jpg",
+  "train_v5_near_edge_b_00088.jpg",
+  "train_v5_near_edge_b_00089.jpg",
+  "train_v5_near_edge_b_00090.jpg",
+  "train_v5_near_edge_b_00091.jpg",
+  "train_v5_near_edge_b_00092.jpg",
+  "train_v5_near_edge_b_00093.jpg",
+  "train_v5_near_edge_b_00094.jpg",
+  "train_v5_near_edge_b_00095.jpg",
+  "train_v5_near_edge_b_00096.jpg",
+  "train_v5_near_edge_b_00097.jpg",
+  "train_v5_near_edge_b_00098.jpg",
+  "train_v5_near_edge_b_00099.jpg"
+ ],
+ "records": [
+  {
+   "name": "train_v5_near_edge_b_00000",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 3,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.798,
+    "y": 1.169,
+    "z": 2.981,
+    "h": -0.2848,
+    "p": 0.2293,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.24
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      1041,
+      720
+     ],
+     "yolo": [
+      0.406640625,
+      0.5,
+      0.81328125,
+      1
+     ],
+     "full_projection_xyxy": [
+      -274,
+      -225,
+      1229,
+      2197
+     ],
+     "vis_ratio": 1,
+     "visible_px": 61019,
+     "total_px": 61019,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8096,
+      "theta": -28.853
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      933,
+      334,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.864453125,
+      0.7319444444444444,
+      0.27109375,
+      0.5361111111111111
+     ],
+     "full_projection_xyxy": [
+      930,
+      327,
+      1620,
+      816
+     ],
+     "vis_ratio": 1,
+     "visible_px": 5472,
+     "total_px": 5472,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.0899,
+      "theta": 38.251
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00001",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 9,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.039,
+    "y": 1.125,
+    "z": 1.822,
+    "h": -0.4363,
+    "p": -0.0489,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 1.67
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      634,
+      0,
+      1280,
+      673
+     ],
+     "yolo": [
+      0.74765625,
+      0.4673611111111111,
+      0.5046875,
+      0.9347222222222222
+     ],
+     "full_projection_xyxy": [
+      631,
+      -250,
+      1842,
+      725
+     ],
+     "vis_ratio": 1,
+     "visible_px": 30451,
+     "total_px": 30451,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1684,
+      "theta": 32.794
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00002",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 11,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.845,
+    "y": 1.052,
+    "z": -0.589,
+    "h": -0.3422,
+    "p": 0.1097,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 1.61
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      440,
+      720
+     ],
+     "yolo": [
+      0.171875,
+      0.5,
+      0.34375,
+      1
+     ],
+     "full_projection_xyxy": [
+      -83,
+      -421,
+      474,
+      1205
+     ],
+     "vis_ratio": 1,
+     "visible_px": 40093,
+     "total_px": 40093,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0916,
+      "theta": -35.517
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00003",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 15,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.77,
+    "y": 1.024,
+    "z": 3.199,
+    "h": -0.0612,
+    "p": 0.2959,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.43
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      689,
+      720
+     ],
+     "yolo": [
+      0.269140625,
+      0.5,
+      0.53828125,
+      1
+     ],
+     "full_projection_xyxy": [
+      -641,
+      -26,
+      716,
+      1384
+     ],
+     "vis_ratio": 1,
+     "visible_px": 47324,
+     "total_px": 47324,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9217,
+      "theta": -37.42
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      720,
+      378,
+      1175,
+      720
+     ],
+     "yolo": [
+      0.740234375,
+      0.7625,
+      0.35546875,
+      0.475
+     ],
+     "full_projection_xyxy": [
+      718,
+      376,
+      1191,
+      786
+     ],
+     "vis_ratio": 1,
+     "visible_px": 12907,
+     "total_px": 12907,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.592,
+      "theta": 21.955
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1132,
+      466,
+      1280,
+      699
+     ],
+     "yolo": [
+      0.9421875,
+      0.8090277777777778,
+      0.115625,
+      0.3236111111111111
+     ],
+     "full_projection_xyxy": [
+      1130,
+      452,
+      1556,
+      711
+     ],
+     "vis_ratio": 0.929,
+     "visible_px": 3575,
+     "total_px": 3848,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.1614,
+      "theta": 41.642
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00004",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 20,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.629,
+    "y": 1.133,
+    "z": 0.439,
+    "h": -0.8879,
+    "p": 0.2331,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.57
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      502,
+      720
+     ],
+     "yolo": [
+      0.19609375,
+      0.5,
+      0.3921875,
+      1
+     ],
+     "full_projection_xyxy": [
+      -157,
+      -153,
+      528,
+      1752
+     ],
+     "vis_ratio": 1,
+     "visible_px": 48584,
+     "total_px": 48584,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0345,
+      "theta": -35.832
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00005",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 21,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.166,
+    "y": 1.327,
+    "z": -0.434,
+    "h": 0.1405,
+    "p": -0.219,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 1.33
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      719,
+      720
+     ],
+     "yolo": [
+      0.280859375,
+      0.5,
+      0.56171875,
+      1
+     ],
+     "full_projection_xyxy": [
+      -769,
+      -693,
+      747,
+      879
+     ],
+     "vis_ratio": 1,
+     "visible_px": 31242,
+     "total_px": 31242,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.811,
+      "theta": -40.438
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00006",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 28,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.281,
+    "y": 1.045,
+    "z": 1.975,
+    "h": -2.1722,
+    "p": 0.2979,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.83
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      1072,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.91875,
+      0.5,
+      0.1625,
+      1
+     ],
+     "full_projection_xyxy": [
+      1053,
+      -85,
+      1503,
+      1620
+     ],
+     "vis_ratio": 1,
+     "visible_px": 47278,
+     "total_px": 47278,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1823,
+      "theta": 40.657
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00007",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 31,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.495,
+    "y": 1.383,
+    "z": -0.87,
+    "h": -2.7689,
+    "p": -0.32,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.74
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      873,
+      0,
+      1227,
+      281
+     ],
+     "yolo": [
+      0.8203125,
+      0.1951388888888889,
+      0.2765625,
+      0.3902777777777778
+     ],
+     "full_projection_xyxy": [
+      870,
+      -41,
+      1238,
+      278
+     ],
+     "vis_ratio": 1,
+     "visible_px": 8044,
+     "total_px": 8044,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.3273,
+      "theta": 28.291
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      888,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.846875,
+      0.5,
+      0.30625,
+      1
+     ],
+     "full_projection_xyxy": [
+      876,
+      -804,
+      1551,
+      759
+     ],
+     "vis_ratio": 1,
+     "visible_px": 43405,
+     "total_px": 43405,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1249,
+      "theta": 39.796
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00008",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 37,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.257,
+    "y": 1.038,
+    "z": -0.222,
+    "h": -0.0671,
+    "p": 0.2097,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.56
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      822,
+      720
+     ],
+     "yolo": [
+      0.32109375,
+      0.5,
+      0.6421875,
+      1
+     ],
+     "full_projection_xyxy": [
+      -100,
+      -66,
+      853,
+      1118
+     ],
+     "vis_ratio": 1,
+     "visible_px": 49160,
+     "total_px": 49160,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1478,
+      "theta": -24.368
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00009",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 39,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -2.137,
+    "y": 1.508,
+    "z": 3.703,
+    "h": -0.2352,
+    "p": -0.3037,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.8
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      752,
+      0,
+      1280,
+      617
+     ],
+     "yolo": [
+      0.79375,
+      0.4284722222222222,
+      0.4125,
+      0.8569444444444444
+     ],
+     "full_projection_xyxy": [
+      749,
+      -338,
+      2406,
+      732
+     ],
+     "vis_ratio": 1,
+     "visible_px": 21595,
+     "total_px": 21595,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2219,
+      "theta": 38.378
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00010",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 40,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.432,
+    "y": 1.491,
+    "z": 1.511,
+    "h": 0.0219,
+    "p": -0.3214,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.46
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      398,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.65546875,
+      0.5,
+      0.6890625,
+      1
+     ],
+     "full_projection_xyxy": [
+      348,
+      -429,
+      1557,
+      729
+     ],
+     "vis_ratio": 1,
+     "visible_px": 45927,
+     "total_px": 45927,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0738,
+      "theta": 24.62
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00011",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 42,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 2.585,
+    "y": 1.164,
+    "z": -0.026,
+    "h": 0.4873,
+    "p": -0.198,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 1.62
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      673,
+      550
+     ],
+     "yolo": [
+      0.262890625,
+      0.3819444444444444,
+      0.52578125,
+      0.7638888888888888
+     ],
+     "full_projection_xyxy": [
+      -708,
+      -470,
+      683,
+      587
+     ],
+     "vis_ratio": 1,
+     "visible_px": 28514,
+     "total_px": 28514,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1051,
+      "theta": -32.787
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00012",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 46,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.398,
+    "y": 1.17,
+    "z": 3.661,
+    "h": 0.3951,
+    "p": 0.0241,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.67
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      266,
+      0,
+      628,
+      720
+     ],
+     "yolo": [
+      0.34921875,
+      0.5,
+      0.2828125,
+      1
+     ],
+     "full_projection_xyxy": [
+      -613,
+      -138,
+      631,
+      875
+     ],
+     "vis_ratio": 1,
+     "visible_px": 23710,
+     "total_px": 23710,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1548,
+      "theta": -34.023
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      484,
+      214,
+      770,
+      533
+     ],
+     "yolo": [
+      0.48984375,
+      0.51875,
+      0.2234375,
+      0.44305555555555554
+     ],
+     "full_projection_xyxy": [
+      484,
+      214,
+      770,
+      533
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9883,
+     "total_px": 9883,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.4929,
+      "theta": 0.36
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      753,
+      297,
+      946,
+      455
+     ],
+     "yolo": [
+      0.663671875,
+      0.5222222222222223,
+      0.15078125,
+      0.21944444444444444
+     ],
+     "full_projection_xyxy": [
+      753,
+      297,
+      946,
+      455
+     ],
+     "vis_ratio": 0.945,
+     "visible_px": 3173,
+     "total_px": 3357,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.1349,
+      "theta": 15.338
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00013",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 47,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.106,
+    "y": 1.116,
+    "z": 1.241,
+    "h": -0.3061,
+    "p": -0.063,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.49
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      744,
+      720
+     ],
+     "yolo": [
+      0.290625,
+      0.5,
+      0.58125,
+      1
+     ],
+     "full_projection_xyxy": [
+      -439,
+      -310,
+      754,
+      721
+     ],
+     "vis_ratio": 1,
+     "visible_px": 44769,
+     "total_px": 44769,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0185,
+      "theta": -32.145
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00014",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 48,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.023,
+    "y": 1.13,
+    "z": -0.368,
+    "h": 0.1765,
+    "p": 0.3049,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 1.34
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      71,
+      811,
+      720
+     ],
+     "yolo": [
+      0.316796875,
+      0.5493055555555556,
+      0.63359375,
+      0.9013888888888889
+     ],
+     "full_projection_xyxy": [
+      -779,
+      59,
+      882,
+      1621
+     ],
+     "vis_ratio": 1,
+     "visible_px": 48583,
+     "total_px": 48583,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8407,
+      "theta": -35.611
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00015",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 57,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -2.804,
+    "y": 1.277,
+    "z": 0.69,
+    "h": 2.0431,
+    "p": -0.2365,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.81
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      757,
+      0,
+      1280,
+      699
+     ],
+     "yolo": [
+      0.795703125,
+      0.48541666666666666,
+      0.40859375,
+      0.9708333333333333
+     ],
+     "full_projection_xyxy": [
+      753,
+      -831,
+      1943,
+      808
+     ],
+     "vis_ratio": 1,
+     "visible_px": 19633,
+     "total_px": 19633,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3631,
+      "theta": 23.621
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00016",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 67,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.279,
+    "y": 1.465,
+    "z": 0.741,
+    "h": 0.7714,
+    "p": -0.2191,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.49
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      874,
+      0,
+      1122,
+      720
+     ],
+     "yolo": [
+      0.7796875,
+      0.5,
+      0.19375,
+      1
+     ],
+     "full_projection_xyxy": [
+      812,
+      -983,
+      1127,
+      1337
+     ],
+     "vis_ratio": 1,
+     "visible_px": 67304,
+     "total_px": 67299,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0827,
+      "theta": 27.742
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      723,
+      96,
+      974,
+      357
+     ],
+     "yolo": [
+      0.662890625,
+      0.3145833333333333,
+      0.19609375,
+      0.3625
+     ],
+     "full_projection_xyxy": [
+      723,
+      96,
+      974,
+      357
+     ],
+     "vis_ratio": 0.966,
+     "visible_px": 5015,
+     "total_px": 5194,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.0776,
+      "theta": 15.656
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00017",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 73,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.864,
+    "y": 1.569,
+    "z": -2.989,
+    "h": -2.8865,
+    "p": -0.2713,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.81
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      1058,
+      98,
+      1280,
+      274
+     ],
+     "yolo": [
+      0.91328125,
+      0.25833333333333336,
+      0.1734375,
+      0.24444444444444444
+     ],
+     "full_projection_xyxy": [
+      1056,
+      98,
+      1285,
+      272
+     ],
+     "vis_ratio": 0.985,
+     "visible_px": 4419,
+     "total_px": 4485,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 5.746,
+      "theta": 34.708
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1119,
+      61,
+      1280,
+      362
+     ],
+     "yolo": [
+      0.937109375,
+      0.29375,
+      0.12578125,
+      0.41805555555555557
+     ],
+     "full_projection_xyxy": [
+      1117,
+      59,
+      1357,
+      359
+     ],
+     "vis_ratio": 0.995,
+     "visible_px": 5793,
+     "total_px": 5821,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.6227,
+      "theta": 38.288
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      675,
+      0,
+      1280,
+      638
+     ],
+     "yolo": [
+      0.763671875,
+      0.44305555555555554,
+      0.47265625,
+      0.8861111111111111
+     ],
+     "full_projection_xyxy": [
+      674,
+      -106,
+      1791,
+      660
+     ],
+     "vis_ratio": 1,
+     "visible_px": 26304,
+     "total_px": 26304,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3247,
+      "theta": 32.579
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00018",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 78,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -2.506,
+    "y": 1.363,
+    "z": 3.331,
+    "h": 0.9878,
+    "p": -0.0536,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.64
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      112,
+      0,
+      619,
+      720
+     ],
+     "yolo": [
+      0.285546875,
+      0.5,
+      0.39609375,
+      1
+     ],
+     "full_projection_xyxy": [
+      -763,
+      -302,
+      624,
+      1215
+     ],
+     "vis_ratio": 1,
+     "visible_px": 24409,
+     "total_px": 24409,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2174,
+      "theta": -25.66
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      234,
+      189,
+      476,
+      523
+     ],
+     "yolo": [
+      0.27734375,
+      0.49444444444444446,
+      0.1890625,
+      0.4638888888888889
+     ],
+     "full_projection_xyxy": [
+      234,
+      189,
+      476,
+      523
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9879,
+     "total_px": 9879,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.6015,
+      "theta": -18.805
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      400,
+      260,
+      567,
+      414
+     ],
+     "yolo": [
+      0.377734375,
+      0.46805555555555556,
+      0.13046875,
+      0.21388888888888888
+     ],
+     "full_projection_xyxy": [
+      400,
+      260,
+      567,
+      414
+     ],
+     "vis_ratio": 0.946,
+     "visible_px": 2883,
+     "total_px": 3048,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.7168,
+      "theta": -11.161
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00019",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 83,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.391,
+    "y": 1.083,
+    "z": 0.405,
+    "h": 1.057,
+    "p": 0.0415,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.5
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      920,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.859375,
+      0.5,
+      0.28125,
+      1
+     ],
+     "full_projection_xyxy": [
+      920,
+      -1123,
+      1416,
+      1655
+     ],
+     "vis_ratio": 1,
+     "visible_px": 64684,
+     "total_px": 64684,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0987,
+      "theta": 24.719
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      555,
+      240,
+      769,
+      502
+     ],
+     "yolo": [
+      0.5171875,
+      0.5152777777777777,
+      0.1671875,
+      0.3638888888888889
+     ],
+     "full_projection_xyxy": [
+      555,
+      240,
+      769,
+      502
+     ],
+     "vis_ratio": 0.995,
+     "visible_px": 6810,
+     "total_px": 6842,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.2015,
+      "theta": 2.61
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00020",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 94,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.902,
+    "y": 1.391,
+    "z": -0.015,
+    "h": -0.1262,
+    "p": 0.0688,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.79
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      755,
+      153,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.794921875,
+      0.60625,
+      0.41015625,
+      0.7875
+     ],
+     "full_projection_xyxy": [
+      752,
+      47,
+      2224,
+      1235
+     ],
+     "vis_ratio": 0.984,
+     "visible_px": 21437,
+     "total_px": 21780,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1924,
+      "theta": 38.189
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00021",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 96,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.438,
+    "y": 1.361,
+    "z": 0.165,
+    "h": -2.5157,
+    "p": -0.1925,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.84
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      511,
+      642
+     ],
+     "yolo": [
+      0.199609375,
+      0.44583333333333336,
+      0.39921875,
+      0.8916666666666667
+     ],
+     "full_projection_xyxy": [
+      -1061,
+      -338,
+      514,
+      784
+     ],
+     "vis_ratio": 1,
+     "visible_px": 21568,
+     "total_px": 21568,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2349,
+      "theta": -38.555
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00022",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 106,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.59,
+    "y": 1.231,
+    "z": -1.37,
+    "h": -3.4542,
+    "p": -0.191,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.6
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      753,
+      0,
+      1280,
+      644
+     ],
+     "yolo": [
+      0.794140625,
+      0.44722222222222224,
+      0.41171875,
+      0.8944444444444445
+     ],
+     "full_projection_xyxy": [
+      752,
+      -466,
+      2380,
+      681
+     ],
+     "vis_ratio": 1,
+     "visible_px": 33383,
+     "total_px": 33383,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9549,
+      "theta": 44.646
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00023",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 107,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.473,
+    "y": 1.317,
+    "z": -2.25,
+    "h": -2.5728,
+    "p": -0.1789,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 1.03
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      802,
+      141,
+      976,
+      316
+     ],
+     "yolo": [
+      0.69453125,
+      0.3173611111111111,
+      0.1359375,
+      0.24305555555555555
+     ],
+     "full_projection_xyxy": [
+      802,
+      141,
+      976,
+      316
+     ],
+     "vis_ratio": 0.981,
+     "visible_px": 3609,
+     "total_px": 3678,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.8868,
+      "theta": 18.266
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      889,
+      65,
+      1053,
+      399
+     ],
+     "yolo": [
+      0.75859375,
+      0.32222222222222224,
+      0.128125,
+      0.4638888888888889
+     ],
+     "full_projection_xyxy": [
+      889,
+      65,
+      1053,
+      399
+     ],
+     "vis_ratio": 0.982,
+     "visible_px": 8310,
+     "total_px": 8463,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.4837,
+      "theta": 24.091
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      154,
+      720
+     ],
+     "yolo": [
+      0.06015625,
+      0.5,
+      0.1203125,
+      1
+     ],
+     "full_projection_xyxy": [
+      -243,
+      -1153,
+      1916,
+      1203
+     ],
+     "vis_ratio": 1,
+     "visible_px": 54606,
+     "total_px": 54606,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.6398,
+      "theta": 30.62
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00024",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 110,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.049,
+    "y": 1.102,
+    "z": 2.854,
+    "h": -0.704,
+    "p": -0.0037,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 1.81
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      172,
+      0,
+      488,
+      720
+     ],
+     "yolo": [
+      0.2578125,
+      0.5,
+      0.246875,
+      1
+     ],
+     "full_projection_xyxy": [
+      170,
+      -379,
+      506,
+      889
+     ],
+     "vis_ratio": 1,
+     "visible_px": 44629,
+     "total_px": 44629,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3656,
+      "theta": -26.001
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1041,
+      58,
+      1280,
+      574
+     ],
+     "yolo": [
+      0.906640625,
+      0.4388888888888889,
+      0.18671875,
+      0.7166666666666667
+     ],
+     "full_projection_xyxy": [
+      1041,
+      -57,
+      2044,
+      657
+     ],
+     "vis_ratio": 1,
+     "visible_px": 15526,
+     "total_px": 15526,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.7142,
+      "theta": 46.102
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00025",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 113,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.471,
+    "y": 1.294,
+    "z": 1.815,
+    "h": -0.1949,
+    "p": -0.0263,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.76
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      703,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.774609375,
+      0.5,
+      0.45078125,
+      1
+     ],
+     "full_projection_xyxy": [
+      699,
+      -27,
+      1692,
+      809
+     ],
+     "vis_ratio": 1,
+     "visible_px": 29830,
+     "total_px": 29830,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2068,
+      "theta": 35.878
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00026",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 116,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.934,
+    "y": 0.994,
+    "z": -2.59,
+    "h": 2.9078,
+    "p": 0.1801,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 1.18
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      1059,
+      720
+     ],
+     "yolo": [
+      0.413671875,
+      0.5,
+      0.82734375,
+      1
+     ],
+     "full_projection_xyxy": [
+      -189,
+      -817,
+      1209,
+      2096
+     ],
+     "vis_ratio": 1,
+     "visible_px": 64380,
+     "total_px": 64380,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.7774,
+      "theta": -31.102
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00027",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 124,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.137,
+    "y": 0.991,
+    "z": 0.702,
+    "h": -3.1491,
+    "p": 0.2752,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.36
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      388,
+      25,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.6515625,
+      0.5173611111111112,
+      0.696875,
+      0.9652777777777778
+     ],
+     "full_projection_xyxy": [
+      348,
+      -18,
+      2008,
+      1182
+     ],
+     "vis_ratio": 1,
+     "visible_px": 39435,
+     "total_px": 39435,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9829,
+      "theta": 23.271
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00028",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 130,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.319,
+    "y": 1.035,
+    "z": 1.766,
+    "h": -0.2201,
+    "p": 0.0717,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.67
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      624,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.74375,
+      0.5,
+      0.5125,
+      1
+     ],
+     "full_projection_xyxy": [
+      622,
+      -85,
+      1684,
+      757
+     ],
+     "vis_ratio": 1,
+     "visible_px": 24613,
+     "total_px": 24613,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1757,
+      "theta": 32.602
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00029",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 142,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 2.192,
+    "y": 1.053,
+    "z": -2.936,
+    "h": 3.2566,
+    "p": 0.2901,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.36
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      999,
+      478,
+      1280,
+      689
+     ],
+     "yolo": [
+      0.890234375,
+      0.8104166666666667,
+      0.21953125,
+      0.29305555555555557
+     ],
+     "full_projection_xyxy": [
+      997,
+      478,
+      1292,
+      687
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6364,
+     "total_px": 6364,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.832,
+      "theta": 33.107
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      911,
+      394,
+      1271,
+      720
+     ],
+     "yolo": [
+      0.85234375,
+      0.7736111111111111,
+      0.28125,
+      0.4527777777777778
+     ],
+     "full_projection_xyxy": [
+      908,
+      392,
+      1281,
+      776
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10568,
+     "total_px": 10568,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.8907,
+      "theta": 30.957
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      815,
+      720
+     ],
+     "yolo": [
+      0.318359375,
+      0.5,
+      0.63671875,
+      1
+     ],
+     "full_projection_xyxy": [
+      -579,
+      -23,
+      872,
+      1444
+     ],
+     "vis_ratio": 1,
+     "visible_px": 51637,
+     "total_px": 51637,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8969,
+      "theta": -33.454
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00030",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 154,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.241,
+    "y": 1.126,
+    "z": 0.721,
+    "h": -2.7836,
+    "p": 0.2357,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.83
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      648,
+      166,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.753125,
+      0.6152777777777778,
+      0.49375,
+      0.7694444444444445
+     ],
+     "full_projection_xyxy": [
+      646,
+      159,
+      1559,
+      1043
+     ],
+     "vis_ratio": 1,
+     "visible_px": 27315,
+     "total_px": 27315,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3081,
+      "theta": 30.738
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00031",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 155,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.771,
+    "y": 1.298,
+    "z": 1.471,
+    "h": 0.15,
+    "p": 0.0367,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.58
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      585,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.728515625,
+      0.5,
+      0.54296875,
+      1
+     ],
+     "full_projection_xyxy": [
+      569,
+      -99,
+      1418,
+      1123
+     ],
+     "vis_ratio": 1,
+     "visible_px": 39375,
+     "total_px": 39375,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1103,
+      "theta": 30.497
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1115,
+      270,
+      1280,
+      560
+     ],
+     "yolo": [
+      0.935546875,
+      0.5763888888888888,
+      0.12890625,
+      0.4027777777777778
+     ],
+     "full_projection_xyxy": [
+      1113,
+      262,
+      1548,
+      571
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6070,
+     "total_px": 6070,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.2697,
+      "theta": 41.633
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00032",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 169,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.511,
+    "y": 1.351,
+    "z": -2.992,
+    "h": 2.8187,
+    "p": -0.0426,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.75
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1158,
+      160,
+      1280,
+      590
+     ],
+     "yolo": [
+      0.95234375,
+      0.5208333333333334,
+      0.0953125,
+      0.5972222222222222
+     ],
+     "full_projection_xyxy": [
+      1154,
+      149,
+      1776,
+      600
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10013,
+     "total_px": 10013,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.2129,
+      "theta": 46.655
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      82,
+      0,
+      614,
+      720
+     ],
+     "yolo": [
+      0.271875,
+      0.5,
+      0.415625,
+      1
+     ],
+     "full_projection_xyxy": [
+      79,
+      -144,
+      632,
+      1016
+     ],
+     "vis_ratio": 1,
+     "visible_px": 47437,
+     "total_px": 47437,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3158,
+      "theta": -26.107
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00033",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 170,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.925,
+    "y": 1.381,
+    "z": 3.549,
+    "h": -0.0461,
+    "p": -0.3681,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 1.67
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      790,
+      519
+     ],
+     "yolo": [
+      0.30859375,
+      0.36041666666666666,
+      0.6171875,
+      0.7208333333333333
+     ],
+     "full_projection_xyxy": [
+      -265,
+      -498,
+      830,
+      513
+     ],
+     "vis_ratio": 1,
+     "visible_px": 31473,
+     "total_px": 31473,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2157,
+      "theta": -24.458
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      745,
+      0,
+      1148,
+      262
+     ],
+     "yolo": [
+      0.739453125,
+      0.18194444444444444,
+      0.31484375,
+      0.3638888888888889
+     ],
+     "full_projection_xyxy": [
+      743,
+      -120,
+      1176,
+      259
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6549,
+     "total_px": 6549,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.8694,
+      "theta": 22.193
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1116,
+      0,
+      1280,
+      187
+     ],
+     "yolo": [
+      0.9359375,
+      0.12986111111111112,
+      0.128125,
+      0.25972222222222224
+     ],
+     "full_projection_xyxy": [
+      1115,
+      -51,
+      1518,
+      196
+     ],
+     "vis_ratio": 0.993,
+     "visible_px": 2575,
+     "total_px": 2593,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.4374,
+      "theta": 40.581
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00034",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 172,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.814,
+    "y": 0.996,
+    "z": 1.287,
+    "h": -0.1601,
+    "p": 0.2234,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.35
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      71,
+      0,
+      836,
+      720
+     ],
+     "yolo": [
+      0.354296875,
+      0.5,
+      0.59765625,
+      1
+     ],
+     "full_projection_xyxy": [
+      -773,
+      -72,
+      865,
+      1082
+     ],
+     "vis_ratio": 1,
+     "visible_px": 34621,
+     "total_px": 34621,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9323,
+      "theta": -29.779
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1078,
+      298,
+      1280,
+      698
+     ],
+     "yolo": [
+      0.92109375,
+      0.6916666666666667,
+      0.1578125,
+      0.5555555555555556
+     ],
+     "full_projection_xyxy": [
+      1077,
+      240,
+      1924,
+      755
+     ],
+     "vis_ratio": 0.994,
+     "visible_px": 9547,
+     "total_px": 9601,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.2687,
+      "theta": 45.027
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00035",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 177,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.439,
+    "y": 1.123,
+    "z": -3.058,
+    "h": -3.1529,
+    "p": -0.1514,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 1.62
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      684,
+      0,
+      1280,
+      589
+     ],
+     "yolo": [
+      0.7671875,
+      0.40902777777777777,
+      0.465625,
+      0.8180555555555555
+     ],
+     "full_projection_xyxy": [
+      680,
+      -620,
+      2384,
+      693
+     ],
+     "vis_ratio": 1,
+     "visible_px": 26778,
+     "total_px": 26778,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0513,
+      "theta": 37.781
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00036",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 189,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.279,
+    "y": 1.024,
+    "z": 1.866,
+    "h": -1.3335,
+    "p": 0.3466,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.83
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      6,
+      0,
+      444,
+      720
+     ],
+     "yolo": [
+      0.17578125,
+      0.5,
+      0.3421875,
+      1
+     ],
+     "full_projection_xyxy": [
+      -281,
+      -17,
+      446,
+      1675
+     ],
+     "vis_ratio": 1,
+     "visible_px": 50443,
+     "total_px": 50443,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3822,
+      "theta": -22.063
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00037",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 190,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.245,
+    "y": 1.319,
+    "z": -0.093,
+    "h": 2.2532,
+    "p": 0.0812,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.36
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      576,
+      720
+     ],
+     "yolo": [
+      0.225,
+      0.5,
+      0.45,
+      1
+     ],
+     "full_projection_xyxy": [
+      -147,
+      -466,
+      613,
+      2304
+     ],
+     "vis_ratio": 1,
+     "visible_px": 57653,
+     "total_px": 57653,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8557,
+      "theta": -37.362
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00038",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 196,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 2.003,
+    "y": 1.552,
+    "z": 0.084,
+    "h": -0.0606,
+    "p": -0.4254,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.85
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      648,
+      0,
+      1280,
+      502
+     ],
+     "yolo": [
+      0.753125,
+      0.3486111111111111,
+      0.49375,
+      0.6972222222222222
+     ],
+     "full_projection_xyxy": [
+      644,
+      -405,
+      1998,
+      547
+     ],
+     "vis_ratio": 0.989,
+     "visible_px": 18731,
+     "total_px": 18931,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3667,
+      "theta": 28.461
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00039",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 201,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.99,
+    "y": 1.337,
+    "z": 3.301,
+    "h": 0.0809,
+    "p": -0.196,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.42
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      737,
+      720
+     ],
+     "yolo": [
+      0.287890625,
+      0.5,
+      0.57578125,
+      1
+     ],
+     "full_projection_xyxy": [
+      -661,
+      -385,
+      756,
+      773
+     ],
+     "vis_ratio": 1,
+     "visible_px": 36607,
+     "total_px": 36607,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9342,
+      "theta": -35.375
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      661,
+      35,
+      1044,
+      409
+     ],
+     "yolo": [
+      0.666015625,
+      0.30833333333333335,
+      0.29921875,
+      0.5194444444444445
+     ],
+     "full_projection_xyxy": [
+      661,
+      35,
+      1044,
+      409
+     ],
+     "vis_ratio": 1,
+     "visible_px": 15134,
+     "total_px": 15134,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.8728,
+      "theta": 15.964
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1013,
+      115,
+      1280,
+      326
+     ],
+     "yolo": [
+      0.895703125,
+      0.30625,
+      0.20859375,
+      0.29305555555555557
+     ],
+     "full_projection_xyxy": [
+      1004,
+      113,
+      1312,
+      324
+     ],
+     "vis_ratio": 0.916,
+     "visible_px": 3731,
+     "total_px": 4071,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.8347,
+      "theta": 33.648
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00040",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 202,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.244,
+    "y": 1.337,
+    "z": -1.113,
+    "h": 3.0089,
+    "p": -0.2079,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.84
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      630,
+      11,
+      1119,
+      411
+     ],
+     "yolo": [
+      0.683203125,
+      0.29305555555555557,
+      0.38203125,
+      0.5555555555555556
+     ],
+     "full_projection_xyxy": [
+      630,
+      11,
+      1119,
+      411
+     ],
+     "vis_ratio": 1,
+     "visible_px": 20361,
+     "total_px": 20361,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.6879,
+      "theta": 14.9
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      419,
+      633
+     ],
+     "yolo": [
+      0.163671875,
+      0.4395833333333333,
+      0.32734375,
+      0.8791666666666667
+     ],
+     "full_projection_xyxy": [
+      -1053,
+      -301,
+      422,
+      683
+     ],
+     "vis_ratio": 1,
+     "visible_px": 26499,
+     "total_px": 26499,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1059,
+      "theta": -46.248
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00041",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 203,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.891,
+    "y": 1.006,
+    "z": -2.38,
+    "h": -2.5559,
+    "p": 0.3428,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 1.45
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      819,
+      534,
+      995,
+      712
+     ],
+     "yolo": [
+      0.70859375,
+      0.8652777777777778,
+      0.1375,
+      0.24722222222222223
+     ],
+     "full_projection_xyxy": [
+      819,
+      534,
+      995,
+      712
+     ],
+     "vis_ratio": 1,
+     "visible_px": 3641,
+     "total_px": 3641,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.0155,
+      "theta": 19.354
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      916,
+      462,
+      1073,
+      720
+     ],
+     "yolo": [
+      0.776953125,
+      0.8208333333333333,
+      0.12265625,
+      0.35833333333333334
+     ],
+     "full_projection_xyxy": [
+      914,
+      460,
+      1080,
+      781
+     ],
+     "vis_ratio": 0.991,
+     "visible_px": 5373,
+     "total_px": 5424,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.7097,
+      "theta": 25.494
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      530,
+      48,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.70703125,
+      0.5333333333333333,
+      0.5859375,
+      0.9333333333333333
+     ],
+     "full_projection_xyxy": [
+      486,
+      36,
+      1802,
+      1433
+     ],
+     "vis_ratio": 1,
+     "visible_px": 43836,
+     "total_px": 43836,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9694,
+      "theta": 33.389
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00042",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 215,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -3.124,
+    "y": 1.37,
+    "z": 1.774,
+    "h": 1.3569,
+    "p": 0.0613,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 1.59
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      962,
+      0,
+      1144,
+      720
+     ],
+     "yolo": [
+      0.82265625,
+      0.5,
+      0.1421875,
+      1
+     ],
+     "full_projection_xyxy": [
+      962,
+      -318,
+      1228,
+      2028
+     ],
+     "vis_ratio": 1,
+     "visible_px": 67564,
+     "total_px": 67564,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1569,
+      "theta": 25.626
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      342,
+      268,
+      467,
+      675
+     ],
+     "yolo": [
+      0.316015625,
+      0.6548611111111111,
+      0.09765625,
+      0.5652777777777778
+     ],
+     "full_projection_xyxy": [
+      342,
+      268,
+      467,
+      675
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10297,
+     "total_px": 10297,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.1485,
+      "theta": -16.033
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      275,
+      345,
+      447,
+      525
+     ],
+     "yolo": [
+      0.28203125,
+      0.6041666666666666,
+      0.134375,
+      0.25
+     ],
+     "full_projection_xyxy": [
+      275,
+      345,
+      447,
+      525
+     ],
+     "vis_ratio": 0.947,
+     "visible_px": 3452,
+     "total_px": 3645,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.0171,
+      "theta": -19.43
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00043",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 225,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.77,
+    "y": 1.259,
+    "z": 1.065,
+    "h": 0.354,
+    "p": 0.023,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 1.26
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      358,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.63984375,
+      0.5,
+      0.7203125,
+      1
+     ],
+     "full_projection_xyxy": [
+      321,
+      -719,
+      1352,
+      1842
+     ],
+     "vis_ratio": 1,
+     "visible_px": 55258,
+     "total_px": 55258,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8347,
+      "theta": 30.388
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      971,
+      251,
+      1280,
+      540
+     ],
+     "yolo": [
+      0.879296875,
+      0.5493055555555556,
+      0.24140625,
+      0.4013888888888889
+     ],
+     "full_projection_xyxy": [
+      969,
+      251,
+      1325,
+      536
+     ],
+     "vis_ratio": 0.963,
+     "visible_px": 8321,
+     "total_px": 8638,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.4064,
+      "theta": 33.532
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00044",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 226,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.019,
+    "y": 1.339,
+    "z": -1.05,
+    "h": 0.6462,
+    "p": 0.0964,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.73
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      795,
+      59,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.810546875,
+      0.5409722222222222,
+      0.37890625,
+      0.9180555555555555
+     ],
+     "full_projection_xyxy": [
+      787,
+      47,
+      1651,
+      1210
+     ],
+     "vis_ratio": 1,
+     "visible_px": 36618,
+     "total_px": 36618,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.115,
+      "theta": 39.918
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00045",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 235,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.443,
+    "y": 1.273,
+    "z": 0.794,
+    "h": -2.7801,
+    "p": -0.0898,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.64
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      530,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.70703125,
+      0.5,
+      0.5859375,
+      1
+     ],
+     "full_projection_xyxy": [
+      521,
+      -174,
+      1466,
+      771
+     ],
+     "vis_ratio": 1,
+     "visible_px": 35962,
+     "total_px": 35962,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2,
+      "theta": 26.905
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00046",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 237,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.483,
+    "y": 1.435,
+    "z": -0.731,
+    "h": 1.7635,
+    "p": -0.2882,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 1.8
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      716,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.7796875,
+      0.5,
+      0.440625,
+      1
+     ],
+     "full_projection_xyxy": [
+      712,
+      -604,
+      1922,
+      833
+     ],
+     "vis_ratio": 1,
+     "visible_px": 19778,
+     "total_px": 19778,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3888,
+      "theta": 22.083
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      101,
+      0,
+      367,
+      350
+     ],
+     "yolo": [
+      0.1828125,
+      0.24305555555555555,
+      0.2078125,
+      0.4861111111111111
+     ],
+     "full_projection_xyxy": [
+      93,
+      -18,
+      368,
+      346
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10568,
+     "total_px": 10568,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.4578,
+      "theta": -26.068
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00047",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 247,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.966,
+    "y": 1.297,
+    "z": -2.311,
+    "h": 2.4611,
+    "p": -0.0579,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.8
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      143,
+      720
+     ],
+     "yolo": [
+      0.055859375,
+      0.5,
+      0.11171875,
+      1
+     ],
+     "full_projection_xyxy": [
+      -59,
+      -460,
+      144,
+      1196
+     ],
+     "vis_ratio": 1,
+     "visible_px": 57210,
+     "total_px": 57210,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.25,
+      "theta": -35.306
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00048",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 254,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -2.065,
+    "y": 1.492,
+    "z": 0.68,
+    "h": 3.2888,
+    "p": -0.4353,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 1.42
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      700,
+      587
+     ],
+     "yolo": [
+      0.2734375,
+      0.4076388888888889,
+      0.546875,
+      0.8152777777777778
+     ],
+     "full_projection_xyxy": [
+      -1132,
+      -634,
+      732,
+      580
+     ],
+     "vis_ratio": 1,
+     "visible_px": 35477,
+     "total_px": 35477,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9186,
+      "theta": -37.429
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00049",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 255,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.242,
+    "y": 1.473,
+    "z": -0.919,
+    "h": -2.9485,
+    "p": 0.0226,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 1.57
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      988,
+      290,
+      1280,
+      612
+     ],
+     "yolo": [
+      0.8859375,
+      0.6263888888888889,
+      0.228125,
+      0.44722222222222224
+     ],
+     "full_projection_xyxy": [
+      986,
+      290,
+      1378,
+      608
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9530,
+     "total_px": 9530,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.0735,
+      "theta": 35.347
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      895,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.849609375,
+      0.5,
+      0.30078125,
+      1
+     ],
+     "full_projection_xyxy": [
+      881,
+      -60,
+      1659,
+      1577
+     ],
+     "vis_ratio": 1,
+     "visible_px": 51032,
+     "total_px": 51032,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9437,
+      "theta": 44.441
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00050",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 256,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.127,
+    "y": 1.041,
+    "z": -0.713,
+    "h": 0.6285,
+    "p": 0.2742,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.78
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      593,
+      133,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.731640625,
+      0.5923611111111111,
+      0.53671875,
+      0.8152777777777778
+     ],
+     "full_projection_xyxy": [
+      576,
+      125,
+      1455,
+      1068
+     ],
+     "vis_ratio": 1,
+     "visible_px": 31144,
+     "total_px": 31144,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.309,
+      "theta": 27.209
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00051",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 258,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -3.223,
+    "y": 1.013,
+    "z": 2.199,
+    "h": 0.9085,
+    "p": 0.0986,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.69
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      995,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.888671875,
+      0.5,
+      0.22265625,
+      1
+     ],
+     "full_projection_xyxy": [
+      953,
+      -492,
+      1346,
+      1127
+     ],
+     "vis_ratio": 1,
+     "visible_px": 43047,
+     "total_px": 43047,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1331,
+      "theta": 37.577
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      660,
+      228,
+      780,
+      566
+     ],
+     "yolo": [
+      0.5625,
+      0.5513888888888889,
+      0.09375,
+      0.46944444444444444
+     ],
+     "full_projection_xyxy": [
+      660,
+      228,
+      780,
+      566
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7466,
+     "total_px": 7466,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.5522,
+      "theta": 6.766
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      628,
+      340,
+      775,
+      494
+     ],
+     "yolo": [
+      0.548046875,
+      0.5791666666666667,
+      0.11484375,
+      0.21388888888888888
+     ],
+     "full_projection_xyxy": [
+      628,
+      340,
+      775,
+      494
+     ],
+     "vis_ratio": 0.967,
+     "visible_px": 2277,
+     "total_px": 2354,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.6548,
+      "theta": 4.896
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00052",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 266,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.797,
+    "y": 1.188,
+    "z": 0.709,
+    "h": -0.9319,
+    "p": 0.177,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.8
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      130,
+      40,
+      668,
+      720
+     ],
+     "yolo": [
+      0.31171875,
+      0.5277777777777778,
+      0.4203125,
+      0.9444444444444444
+     ],
+     "full_projection_xyxy": [
+      113,
+      25,
+      687,
+      1202
+     ],
+     "vis_ratio": 1,
+     "visible_px": 42696,
+     "total_px": 42696,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3591,
+      "theta": -22.722
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00053",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 271,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.081,
+    "y": 1.506,
+    "z": -3.213,
+    "h": -3.2674,
+    "p": -0.3509,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.62
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      607,
+      0,
+      1280,
+      625
+     ],
+     "yolo": [
+      0.737109375,
+      0.4340277777777778,
+      0.52578125,
+      0.8680555555555556
+     ],
+     "full_projection_xyxy": [
+      594,
+      -478,
+      2242,
+      712
+     ],
+     "vis_ratio": 1,
+     "visible_px": 24004,
+     "total_px": 24004,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1894,
+      "theta": 28.046
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00054",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 272,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.651,
+    "y": 1.202,
+    "z": 3.538,
+    "h": -0.8372,
+    "p": -0.0494,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 1.78
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      679,
+      0,
+      1164,
+      720
+     ],
+     "yolo": [
+      0.719921875,
+      0.5,
+      0.37890625,
+      1
+     ],
+     "full_projection_xyxy": [
+      675,
+      -402,
+      1704,
+      957
+     ],
+     "vis_ratio": 1,
+     "visible_px": 21489,
+     "total_px": 21489,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3755,
+      "theta": 21.45
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00055",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 275,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.551,
+    "y": 1.292,
+    "z": 0.238,
+    "h": -1.2102,
+    "p": 0.0864,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.46
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      230,
+      0,
+      657,
+      720
+     ],
+     "yolo": [
+      0.346484375,
+      0.5,
+      0.33359375,
+      1
+     ],
+     "full_projection_xyxy": [
+      222,
+      -413,
+      698,
+      2036
+     ],
+     "vis_ratio": 1,
+     "visible_px": 63538,
+     "total_px": 63538,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0649,
+      "theta": -22.133
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00056",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 286,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.037,
+    "y": 1.359,
+    "z": -0.224,
+    "h": 0.3313,
+    "p": 0.0331,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.48
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      589,
+      720
+     ],
+     "yolo": [
+      0.230078125,
+      0.5,
+      0.46015625,
+      1
+     ],
+     "full_projection_xyxy": [
+      -822,
+      -10,
+      590,
+      1107
+     ],
+     "vis_ratio": 1,
+     "visible_px": 43697,
+     "total_px": 43697,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8934,
+      "theta": -43.21
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00057",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 291,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -2.599,
+    "y": 1.277,
+    "z": 3.013,
+    "h": 0.3977,
+    "p": -0.2296,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.46
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      472,
+      0,
+      1280,
+      715
+     ],
+     "yolo": [
+      0.684375,
+      0.4965277777777778,
+      0.63125,
+      0.9930555555555556
+     ],
+     "full_projection_xyxy": [
+      437,
+      -564,
+      1649,
+      708
+     ],
+     "vis_ratio": 1,
+     "visible_px": 47304,
+     "total_px": 47304,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0026,
+      "theta": 29.827
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      829,
+      1,
+      1067,
+      353
+     ],
+     "yolo": [
+      0.740625,
+      0.24583333333333332,
+      0.1859375,
+      0.4888888888888889
+     ],
+     "full_projection_xyxy": [
+      826,
+      -1,
+      1070,
+      350
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10753,
+     "total_px": 10749,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.2819,
+      "theta": 22.662
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      927,
+      95,
+      1145,
+      265
+     ],
+     "yolo": [
+      0.809375,
+      0.25,
+      0.1703125,
+      0.2361111111111111
+     ],
+     "full_projection_xyxy": [
+      927,
+      95,
+      1145,
+      265
+     ],
+     "vis_ratio": 0.964,
+     "visible_px": 4117,
+     "total_px": 4270,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.8596,
+      "theta": 27.298
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00058",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 292,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.353,
+    "y": 1.256,
+    "z": 1.914,
+    "h": -0.613,
+    "p": 0.0123,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.78
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      676,
+      13,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.7640625,
+      0.5090277777777777,
+      0.471875,
+      0.9819444444444444
+     ],
+     "full_projection_xyxy": [
+      672,
+      -77,
+      1848,
+      918
+     ],
+     "vis_ratio": 1,
+     "visible_px": 29787,
+     "total_px": 29787,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2733,
+      "theta": 32.132
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00059",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 294,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.38,
+    "y": 1.418,
+    "z": -1.214,
+    "h": 0.8381,
+    "p": 0.0266,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 1.33
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      418,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.66328125,
+      0.5,
+      0.6734375,
+      1
+     ],
+     "full_projection_xyxy": [
+      389,
+      -213,
+      1386,
+      1732
+     ],
+     "vis_ratio": 1,
+     "visible_px": 56363,
+     "total_px": 56363,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.902,
+      "theta": 29.899
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00060",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 295,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -2.414,
+    "y": 1.356,
+    "z": 0.996,
+    "h": 2.9601,
+    "p": 0.0658,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.32
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      719,
+      720
+     ],
+     "yolo": [
+      0.280859375,
+      0.5,
+      0.56171875,
+      1
+     ],
+     "full_projection_xyxy": [
+      -433,
+      -199,
+      745,
+      1684
+     ],
+     "vis_ratio": 1,
+     "visible_px": 43917,
+     "total_px": 43917,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8107,
+      "theta": -39.512
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00061",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 298,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.672,
+    "y": 1.153,
+    "z": -0.283,
+    "h": 2.2435,
+    "p": 0.0761,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.81
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      31,
+      0,
+      517,
+      720
+     ],
+     "yolo": [
+      0.2140625,
+      0.5,
+      0.3796875,
+      1
+     ],
+     "full_projection_xyxy": [
+      27,
+      -149,
+      535,
+      1010
+     ],
+     "vis_ratio": 1,
+     "visible_px": 46102,
+     "total_px": 46102,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3267,
+      "theta": -29.781
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00062",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 299,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.97,
+    "y": 1.42,
+    "z": -1.47,
+    "h": 0.8744,
+    "p": -0.3935,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 1.68
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      855,
+      0,
+      1280,
+      709
+     ],
+     "yolo": [
+      0.833984375,
+      0.49236111111111114,
+      0.33203125,
+      0.9847222222222223
+     ],
+     "full_projection_xyxy": [
+      844,
+      -1002,
+      1698,
+      708
+     ],
+     "vis_ratio": 1,
+     "visible_px": 42676,
+     "total_px": 42676,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0542,
+      "theta": 41.513
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00063",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 300,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -2.77,
+    "y": 1.316,
+    "z": 2.982,
+    "h": 0.563,
+    "p": -0.1885,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.57
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      451,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.676171875,
+      0.5,
+      0.64765625,
+      1
+     ],
+     "full_projection_xyxy": [
+      422,
+      -407,
+      1357,
+      774
+     ],
+     "vis_ratio": 1,
+     "visible_px": 52920,
+     "total_px": 52920,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1571,
+      "theta": 23.686
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      724,
+      60,
+      922,
+      386
+     ],
+     "yolo": [
+      0.64296875,
+      0.30972222222222223,
+      0.1546875,
+      0.4527777777777778
+     ],
+     "full_projection_xyxy": [
+      724,
+      60,
+      922,
+      386
+     ],
+     "vis_ratio": 1.001,
+     "visible_px": 8703,
+     "total_px": 8697,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.5536,
+      "theta": 14.319
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      801,
+      141,
+      981,
+      299
+     ],
+     "yolo": [
+      0.69609375,
+      0.3055555555555556,
+      0.140625,
+      0.21944444444444444
+     ],
+     "full_projection_xyxy": [
+      801,
+      141,
+      981,
+      299
+     ],
+     "vis_ratio": 0.964,
+     "visible_px": 3265,
+     "total_px": 3388,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.3857,
+      "theta": 18.226
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00064",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 306,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.166,
+    "y": 1.036,
+    "z": -0.928,
+    "h": 2.7157,
+    "p": -0.0463,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 1.66
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      903,
+      26,
+      1280,
+      487
+     ],
+     "yolo": [
+      0.852734375,
+      0.35625,
+      0.29453125,
+      0.6402777777777777
+     ],
+     "full_projection_xyxy": [
+      901,
+      -39,
+      1626,
+      520
+     ],
+     "vis_ratio": 1,
+     "visible_px": 14833,
+     "total_px": 14833,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.1775,
+      "theta": 35.607
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      688,
+      667
+     ],
+     "yolo": [
+      0.26875,
+      0.46319444444444446,
+      0.5375,
+      0.9263888888888889
+     ],
+     "full_projection_xyxy": [
+      -250,
+      -310,
+      693,
+      658
+     ],
+     "vis_ratio": 1,
+     "visible_px": 37583,
+     "total_px": 37583,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1714,
+      "theta": -30.805
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00065",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 307,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.913,
+    "y": 1.22,
+    "z": -2.863,
+    "h": 2.9179,
+    "p": -0.1047,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.41
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      22,
+      0,
+      916,
+      720
+     ],
+     "yolo": [
+      0.36640625,
+      0.5,
+      0.6984375,
+      1
+     ],
+     "full_projection_xyxy": [
+      3,
+      -661,
+      957,
+      1001
+     ],
+     "vis_ratio": 1,
+     "visible_px": 60482,
+     "total_px": 60482,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0188,
+      "theta": -23.35
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00066",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 313,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.269,
+    "y": 1.223,
+    "z": 3.395,
+    "h": 0.1179,
+    "p": -0.1201,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.42
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      901,
+      720
+     ],
+     "yolo": [
+      0.351953125,
+      0.5,
+      0.70390625,
+      1
+     ],
+     "full_projection_xyxy": [
+      -336,
+      -287,
+      926,
+      720
+     ],
+     "vis_ratio": 1,
+     "visible_px": 47953,
+     "total_px": 47953,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0253,
+      "theta": -23.375
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      701,
+      83,
+      1045,
+      435
+     ],
+     "yolo": [
+      0.68203125,
+      0.3597222222222222,
+      0.26875,
+      0.4888888888888889
+     ],
+     "full_projection_xyxy": [
+      701,
+      83,
+      1045,
+      435
+     ],
+     "vis_ratio": 1,
+     "visible_px": 13279,
+     "total_px": 13279,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.0407,
+      "theta": 17.656
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      999,
+      166,
+      1276,
+      362
+     ],
+     "yolo": [
+      0.888671875,
+      0.36666666666666664,
+      0.21640625,
+      0.2722222222222222
+     ],
+     "full_projection_xyxy": [
+      999,
+      166,
+      1276,
+      362
+     ],
+     "vis_ratio": 0.956,
+     "visible_px": 5790,
+     "total_px": 6057,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.1131,
+      "theta": 32.746
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00067",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 317,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.702,
+    "y": 0.977,
+    "z": -1.48,
+    "h": -3.1662,
+    "p": 0.3054,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.74
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      1000,
+      410,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.890625,
+      0.7847222222222222,
+      0.21875,
+      0.4305555555555556
+     ],
+     "full_projection_xyxy": [
+      998,
+      402,
+      1528,
+      751
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6011,
+     "total_px": 6011,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.0122,
+      "theta": 37.806
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      567,
+      141,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.721484375,
+      0.5979166666666667,
+      0.55703125,
+      0.8041666666666667
+     ],
+     "full_projection_xyxy": [
+      550,
+      133,
+      1519,
+      1039
+     ],
+     "vis_ratio": 1,
+     "visible_px": 29722,
+     "total_px": 29722,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2868,
+      "theta": 26.868
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00068",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 319,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 4.3,
+    "y": 1.192,
+    "z": -2.137,
+    "h": -1.5517,
+    "p": -0.048,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.81
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      227,
+      136,
+      412
+     ],
+     "yolo": [
+      0.053125,
+      0.44375,
+      0.10625,
+      0.2569444444444444
+     ],
+     "full_projection_xyxy": [
+      -80,
+      216,
+      137,
+      422
+     ],
+     "vis_ratio": 1,
+     "visible_px": 2407,
+     "total_px": 2407,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 5.4429,
+      "theta": -37.97
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      92,
+      160,
+      222,
+      472
+     ],
+     "yolo": [
+      0.12265625,
+      0.4388888888888889,
+      0.1015625,
+      0.43333333333333335
+     ],
+     "full_projection_xyxy": [
+      92,
+      160,
+      222,
+      472
+     ],
+     "vis_ratio": 0.986,
+     "visible_px": 7315,
+     "total_px": 7416,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.8404,
+      "theta": -31.647
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      203,
+      0,
+      544,
+      720
+     ],
+     "yolo": [
+      0.291796875,
+      0.5,
+      0.26640625,
+      1
+     ],
+     "full_projection_xyxy": [
+      -414,
+      -582,
+      547,
+      1081
+     ],
+     "vis_ratio": 1,
+     "visible_px": 17505,
+     "total_px": 17505,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3281,
+      "theta": -21.33
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00069",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 321,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.658,
+    "y": 1.496,
+    "z": 0.46,
+    "h": 2.7473,
+    "p": -0.2524,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.54
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      551,
+      0,
+      1192,
+      720
+     ],
+     "yolo": [
+      0.680859375,
+      0.5,
+      0.50078125,
+      1
+     ],
+     "full_projection_xyxy": [
+      539,
+      -382,
+      2101,
+      895
+     ],
+     "vis_ratio": 1,
+     "visible_px": 24496,
+     "total_px": 24496,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1709,
+      "theta": 22.787
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00070",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 323,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.186,
+    "y": 1.558,
+    "z": -0.853,
+    "h": -3.413,
+    "p": -0.3892,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.01
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      122,
+      0,
+      329,
+      720
+     ],
+     "yolo": [
+      0.176171875,
+      0.5,
+      0.16171875,
+      1
+     ],
+     "full_projection_xyxy": [
+      -76,
+      -761,
+      2814,
+      861
+     ],
+     "vis_ratio": 1,
+     "visible_px": 33917,
+     "total_px": 33917,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.686,
+      "theta": 27.778
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00071",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 324,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.743,
+    "y": 1.229,
+    "z": -2.657,
+    "h": -2.8614,
+    "p": 0.1469,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 1.49
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      1053,
+      396,
+      1272,
+      575
+     ],
+     "yolo": [
+      0.908203125,
+      0.6743055555555556,
+      0.17109375,
+      0.24861111111111112
+     ],
+     "full_projection_xyxy": [
+      1053,
+      396,
+      1272,
+      575
+     ],
+     "vis_ratio": 1,
+     "visible_px": 4658,
+     "total_px": 4658,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.5509,
+      "theta": 34.386
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1150,
+      334,
+      1280,
+      667
+     ],
+     "yolo": [
+      0.94921875,
+      0.6951388888888889,
+      0.1015625,
+      0.4625
+     ],
+     "full_projection_xyxy": [
+      1147,
+      332,
+      1363,
+      664
+     ],
+     "vis_ratio": 0.65,
+     "visible_px": 4169,
+     "total_px": 6416,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.3436,
+      "theta": 39.276
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      643,
+      61,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.751171875,
+      0.5423611111111111,
+      0.49765625,
+      0.9152777777777777
+     ],
+     "full_projection_xyxy": [
+      642,
+      30,
+      2169,
+      1171
+     ],
+     "vis_ratio": 1,
+     "visible_px": 38249,
+     "total_px": 38249,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9348,
+      "theta": 39.896
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00072",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 328,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.114,
+    "y": 1.466,
+    "z": 2.63,
+    "h": -0.8422,
+    "p": -0.1197,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.78
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      212,
+      0,
+      425,
+      720
+     ],
+     "yolo": [
+      0.248828125,
+      0.5,
+      0.16640625,
+      1
+     ],
+     "full_projection_xyxy": [
+      211,
+      -228,
+      454,
+      1122
+     ],
+     "vis_ratio": 1,
+     "visible_px": 46032,
+     "total_px": 46032,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.3609,
+      "theta": -25.114
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00073",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 350,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 0.417,
+    "y": 1.18,
+    "z": -1.326,
+    "h": -3.2751,
+    "p": 0.0491,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.51
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      1063,
+      225,
+      1280,
+      571
+     ],
+     "yolo": [
+      0.915234375,
+      0.5527777777777778,
+      0.16953125,
+      0.48055555555555557
+     ],
+     "full_projection_xyxy": [
+      1062,
+      204,
+      1622,
+      594
+     ],
+     "vis_ratio": 1,
+     "visible_px": 8667,
+     "total_px": 8667,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 2.7119,
+      "theta": 41.416
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      453,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.676953125,
+      0.5,
+      0.64609375,
+      1
+     ],
+     "full_projection_xyxy": [
+      441,
+      -76,
+      1521,
+      895
+     ],
+     "vis_ratio": 1,
+     "visible_px": 24792,
+     "total_px": 24792,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0986,
+      "theta": 25.353
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00074",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 353,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.924,
+    "y": 0.999,
+    "z": -0.101,
+    "h": 0.817,
+    "p": 0.2365,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 1.71
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      61,
+      663,
+      720
+     ],
+     "yolo": [
+      0.258984375,
+      0.5423611111111111,
+      0.51796875,
+      0.9152777777777777
+     ],
+     "full_projection_xyxy": [
+      -714,
+      -28,
+      672,
+      1076
+     ],
+     "vis_ratio": 1,
+     "visible_px": 23818,
+     "total_px": 23818,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2652,
+      "theta": -26.808
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00075",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 360,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.306,
+    "y": 1.443,
+    "z": 0.323,
+    "h": -2.4975,
+    "p": -0.2407,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.7
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      585,
+      680
+     ],
+     "yolo": [
+      0.228515625,
+      0.4722222222222222,
+      0.45703125,
+      0.9444444444444444
+     ],
+     "full_projection_xyxy": [
+      -1086,
+      -378,
+      589,
+      825
+     ],
+     "vis_ratio": 1,
+     "visible_px": 23837,
+     "total_px": 23837,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1826,
+      "theta": -34.471
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00076",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 364,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.762,
+    "y": 1.097,
+    "z": -0.449,
+    "h": -2.447,
+    "p": 0.2606,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.78
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      709,
+      411,
+      973,
+      720
+     ],
+     "yolo": [
+      0.65703125,
+      0.7854166666666667,
+      0.20625,
+      0.42916666666666664
+     ],
+     "full_projection_xyxy": [
+      706,
+      410,
+      976,
+      723
+     ],
+     "vis_ratio": 1,
+     "visible_px": 9774,
+     "total_px": 9774,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.573,
+      "theta": 15.295
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1089,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.925390625,
+      0.5,
+      0.14921875,
+      1
+     ],
+     "full_projection_xyxy": [
+      1059,
+      -141,
+      1514,
+      1754
+     ],
+     "vis_ratio": 1,
+     "visible_px": 40967,
+     "total_px": 40967,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1853,
+      "theta": 37.247
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00077",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 368,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.344,
+    "y": 1.019,
+    "z": -0.172,
+    "h": -0.1419,
+    "p": 0.2802,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 1.64
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      24,
+      44,
+      822,
+      720
+     ],
+     "yolo": [
+      0.33046875,
+      0.5305555555555556,
+      0.6234375,
+      0.9388888888888889
+     ],
+     "full_projection_xyxy": [
+      -23,
+      31,
+      864,
+      1192
+     ],
+     "vis_ratio": 1,
+     "visible_px": 48551,
+     "total_px": 48551,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2318,
+      "theta": -21.608
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00078",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 369,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -2.951,
+    "y": 1.096,
+    "z": 1.22,
+    "h": 2.6472,
+    "p": -0.1549,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.6
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      350,
+      720
+     ],
+     "yolo": [
+      0.13671875,
+      0.5,
+      0.2734375,
+      1
+     ],
+     "full_projection_xyxy": [
+      -207,
+      -1222,
+      372,
+      845
+     ],
+     "vis_ratio": 1,
+     "visible_px": 52393,
+     "total_px": 52393,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9991,
+      "theta": -40.823
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00079",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 374,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.836,
+    "y": 1.408,
+    "z": -0.742,
+    "h": 2.7175,
+    "p": -0.257,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.29
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      993,
+      0,
+      1280,
+      446
+     ],
+     "yolo": [
+      0.887890625,
+      0.30972222222222223,
+      0.22421875,
+      0.6194444444444445
+     ],
+     "full_projection_xyxy": [
+      992,
+      -152,
+      2091,
+      534
+     ],
+     "vis_ratio": 1,
+     "visible_px": 10129,
+     "total_px": 10129,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.8657,
+      "theta": 43.638
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      952,
+      720
+     ],
+     "yolo": [
+      0.371875,
+      0.5,
+      0.74375,
+      1
+     ],
+     "full_projection_xyxy": [
+      -493,
+      -542,
+      1023,
+      834
+     ],
+     "vis_ratio": 1,
+     "visible_px": 40308,
+     "total_px": 40308,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8877,
+      "theta": -28.247
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00080",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 375,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.476,
+    "y": 1.287,
+    "z": -2.679,
+    "h": -2.8105,
+    "p": -0.3148,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 1.33
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      977,
+      11,
+      1208,
+      201
+     ],
+     "yolo": [
+      0.853515625,
+      0.14722222222222223,
+      0.18046875,
+      0.2638888888888889
+     ],
+     "full_projection_xyxy": [
+      977,
+      11,
+      1208,
+      201
+     ],
+     "vis_ratio": 0.983,
+     "visible_px": 4759,
+     "total_px": 4841,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 5.4679,
+      "theta": 30.587
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      1038,
+      0,
+      1274,
+      276
+     ],
+     "yolo": [
+      0.903125,
+      0.19166666666666668,
+      0.184375,
+      0.38333333333333336
+     ],
+     "full_projection_xyxy": [
+      1035,
+      -80,
+      1287,
+      273
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7445,
+     "total_px": 7445,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.2974,
+      "theta": 34.691
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      360,
+      0,
+      1280,
+      587
+     ],
+     "yolo": [
+      0.640625,
+      0.4076388888888889,
+      0.71875,
+      0.8152777777777778
+     ],
+     "full_projection_xyxy": [
+      273,
+      -656,
+      2044,
+      579
+     ],
+     "vis_ratio": 1,
+     "visible_px": 43283,
+     "total_px": 43283,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8906,
+      "theta": 27.117
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00081",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 381,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -2.574,
+    "y": 1.224,
+    "z": 0.813,
+    "h": 2.739,
+    "p": -0.0004,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.57
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      84,
+      0,
+      815,
+      720
+     ],
+     "yolo": [
+      0.351171875,
+      0.5,
+      0.57109375,
+      1
+     ],
+     "full_projection_xyxy": [
+      79,
+      -268,
+      831,
+      1036
+     ],
+     "vis_ratio": 1,
+     "visible_px": 51317,
+     "total_px": 51317,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1733,
+      "theta": -22.126
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00082",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 382,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.054,
+    "y": 1.24,
+    "z": -0.693,
+    "h": 2.571,
+    "p": -0.1702,
+    "water": "training",
+    "target": "gate_center",
+    "target_distance": 1.42
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      875,
+      720
+     ],
+     "yolo": [
+      0.341796875,
+      0.5,
+      0.68359375,
+      1
+     ],
+     "full_projection_xyxy": [
+      -219,
+      -581,
+      913,
+      804
+     ],
+     "vis_ratio": 1,
+     "visible_px": 48275,
+     "total_px": 48275,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.995,
+      "theta": -27.022
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00083",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 386,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.764,
+    "y": 0.979,
+    "z": -3.028,
+    "h": 3.2361,
+    "p": 0.245,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 1.63
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      945,
+      429,
+      1229,
+      632
+     ],
+     "yolo": [
+      0.84921875,
+      0.7368055555555556,
+      0.221875,
+      0.28194444444444444
+     ],
+     "full_projection_xyxy": [
+      945,
+      429,
+      1229,
+      632
+     ],
+     "vis_ratio": 1,
+     "visible_px": 6322,
+     "total_px": 6322,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 4.8931,
+      "theta": 29.997
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      805,
+      337,
+      1172,
+      701
+     ],
+     "yolo": [
+      0.772265625,
+      0.7208333333333333,
+      0.28671875,
+      0.5055555555555555
+     ],
+     "full_projection_xyxy": [
+      805,
+      337,
+      1172,
+      701
+     ],
+     "vis_ratio": 1,
+     "visible_px": 14950,
+     "total_px": 14950,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 2.9562,
+      "theta": 24.811
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      436,
+      720
+     ],
+     "yolo": [
+      0.1703125,
+      0.5,
+      0.340625,
+      1
+     ],
+     "full_projection_xyxy": [
+      -731,
+      -98,
+      455,
+      1156
+     ],
+     "vis_ratio": 1,
+     "visible_px": 31406,
+     "total_px": 31406,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9843,
+      "theta": -45.514
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00084",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 389,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -3.297,
+    "y": 1.486,
+    "z": 1.926,
+    "h": 1.1419,
+    "p": -0.1765,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 1.75
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      1034,
+      0,
+      1176,
+      720
+     ],
+     "yolo": [
+      0.86328125,
+      0.5,
+      0.1109375,
+      1
+     ],
+     "full_projection_xyxy": [
+      983,
+      -391,
+      1226,
+      1144
+     ],
+     "vis_ratio": 1,
+     "visible_px": 47415,
+     "total_px": 47415,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.264,
+      "theta": 32.13
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      530,
+      106,
+      634,
+      458
+     ],
+     "yolo": [
+      0.4546875,
+      0.39166666666666666,
+      0.08125,
+      0.4888888888888889
+     ],
+     "full_projection_xyxy": [
+      530,
+      106,
+      634,
+      458
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7722,
+     "total_px": 7722,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.4897,
+      "theta": -3.388
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      466,
+      171,
+      616,
+      334
+     ],
+     "yolo": [
+      0.42265625,
+      0.3506944444444444,
+      0.1171875,
+      0.2263888888888889
+     ],
+     "full_projection_xyxy": [
+      466,
+      171,
+      616,
+      334
+     ],
+     "vis_ratio": 0.941,
+     "visible_px": 2790,
+     "total_px": 2965,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.5096,
+      "theta": -6.86
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00085",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 390,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.109,
+    "y": 1.037,
+    "z": 1.142,
+    "h": 0.3647,
+    "p": -0.096,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 1.56
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      787,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.807421875,
+      0.5,
+      0.38515625,
+      1
+     ],
+     "full_projection_xyxy": [
+      768,
+      -1001,
+      1432,
+      833
+     ],
+     "vis_ratio": 1,
+     "visible_px": 51351,
+     "total_px": 51351,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0125,
+      "theta": 37.12
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1003,
+      106,
+      1280,
+      383
+     ],
+     "yolo": [
+      0.891796875,
+      0.33958333333333335,
+      0.21640625,
+      0.38472222222222224
+     ],
+     "full_projection_xyxy": [
+      1001,
+      106,
+      1350,
+      379
+     ],
+     "vis_ratio": 0.989,
+     "visible_px": 7433,
+     "total_px": 7513,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 3.5917,
+      "theta": 34.911
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00086",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 405,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.835,
+    "y": 1.363,
+    "z": -2.549,
+    "h": -2.5738,
+    "p": 0.0981,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 1.5
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      810,
+      381,
+      967,
+      541
+     ],
+     "yolo": [
+      0.694140625,
+      0.6402777777777777,
+      0.12265625,
+      0.2222222222222222
+     ],
+     "full_projection_xyxy": [
+      810,
+      381,
+      967,
+      541
+     ],
+     "vis_ratio": 0.983,
+     "visible_px": 3104,
+     "total_px": 3158,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.3628,
+      "theta": 18.214
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      894,
+      338,
+      1031,
+      627
+     ],
+     "yolo": [
+      0.751953125,
+      0.6701388888888888,
+      0.10703125,
+      0.4013888888888889
+     ],
+     "full_projection_xyxy": [
+      894,
+      338,
+      1031,
+      627
+     ],
+     "vis_ratio": 0.985,
+     "visible_px": 6489,
+     "total_px": 6591,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.9329,
+      "theta": 23.449
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      443,
+      80,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.673046875,
+      0.5555555555555556,
+      0.65390625,
+      0.8888888888888888
+     ],
+     "full_projection_xyxy": [
+      422,
+      70,
+      1492,
+      1236
+     ],
+     "vis_ratio": 1,
+     "visible_px": 45179,
+     "total_px": 45179,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0579,
+      "theta": 26.352
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00087",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 406,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.052,
+    "y": 1.434,
+    "z": 2.207,
+    "h": -1.0653,
+    "p": -0.0099,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.51
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      14,
+      0,
+      316,
+      720
+     ],
+     "yolo": [
+      0.12890625,
+      0.5,
+      0.2359375,
+      1
+     ],
+     "full_projection_xyxy": [
+      -38,
+      -524,
+      316,
+      2183
+     ],
+     "vis_ratio": 1,
+     "visible_px": 84379,
+     "total_px": 84379,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.0931,
+      "theta": -26.469
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00088",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 414,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.178,
+    "y": 1.171,
+    "z": 0.651,
+    "h": -0.7091,
+    "p": -0.1924,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 1.2
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      997,
+      720
+     ],
+     "yolo": [
+      0.389453125,
+      0.5,
+      0.77890625,
+      1
+     ],
+     "full_projection_xyxy": [
+      -335,
+      -1992,
+      1188,
+      1058
+     ],
+     "vis_ratio": 1,
+     "visible_px": 63730,
+     "total_px": 63730,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.7431,
+      "theta": -33.911
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00089",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 415,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.976,
+    "y": 1.331,
+    "z": -0.494,
+    "h": 0.063,
+    "p": 0.0398,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.33
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      526,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.70546875,
+      0.5,
+      0.5890625,
+      1
+     ],
+     "full_projection_xyxy": [
+      515,
+      -168,
+      2301,
+      1353
+     ],
+     "vis_ratio": 0.954,
+     "visible_px": 36645,
+     "total_px": 38413,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.8694,
+      "theta": 34.159
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00090",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 418,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.011,
+    "y": 1.518,
+    "z": 1.694,
+    "h": -2.1626,
+    "p": -0.4592,
+    "water": "training",
+    "target": "gate_left",
+    "target_distance": 1.57
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      695,
+      0,
+      1203,
+      720
+     ],
+     "yolo": [
+      0.74140625,
+      0.5,
+      0.396875,
+      1
+     ],
+     "full_projection_xyxy": [
+      685,
+      -1241,
+      1302,
+      769
+     ],
+     "vis_ratio": 1,
+     "visible_px": 52399,
+     "total_px": 52399,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1189,
+      "theta": 28.384
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00091",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 423,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.477,
+    "y": 1.068,
+    "z": 1.718,
+    "h": -0.1775,
+    "p": 0.122,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 1.67
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      680,
+      0,
+      1280,
+      720
+     ],
+     "yolo": [
+      0.765625,
+      0.5,
+      0.46875,
+      1
+     ],
+     "full_projection_xyxy": [
+      677,
+      -37,
+      1787,
+      875
+     ],
+     "vis_ratio": 1,
+     "visible_px": 29998,
+     "total_px": 29998,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1286,
+      "theta": 36.495
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00092",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 429,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.836,
+    "y": 0.992,
+    "z": -0.164,
+    "h": 0.1352,
+    "p": 0.0358,
+    "water": "clear",
+    "target": "gate_right",
+    "target_distance": 1.69
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      548,
+      0,
+      1280,
+      664
+     ],
+     "yolo": [
+      0.7140625,
+      0.46111111111111114,
+      0.571875,
+      0.9222222222222223
+     ],
+     "full_projection_xyxy": [
+      544,
+      -179,
+      1608,
+      696
+     ],
+     "vis_ratio": 0.986,
+     "visible_px": 31275,
+     "total_px": 31728,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2672,
+      "theta": 25.202
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00093",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 432,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.2,
+    "y": 1.009,
+    "z": 3.049,
+    "h": -1.2425,
+    "p": 0.1817,
+    "water": "clear",
+    "target": "gate_left",
+    "target_distance": 1.71
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      784,
+      0,
+      1065,
+      720
+     ],
+     "yolo": [
+      0.722265625,
+      0.5,
+      0.21953125,
+      1
+     ],
+     "full_projection_xyxy": [
+      781,
+      -396,
+      1878,
+      1389
+     ],
+     "vis_ratio": 1,
+     "visible_px": 15501,
+     "total_px": 15501,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.304,
+      "theta": 23.155
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00094",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 437,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.108,
+    "y": 1.42,
+    "z": -1.439,
+    "h": 3.3518,
+    "p": -0.1204,
+    "water": "overcast",
+    "target": "gate_center",
+    "target_distance": 1.6
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      620,
+      161,
+      982,
+      453
+     ],
+     "yolo": [
+      0.62578125,
+      0.4263888888888889,
+      0.2828125,
+      0.40555555555555556
+     ],
+     "full_projection_xyxy": [
+      620,
+      161,
+      982,
+      453
+     ],
+     "vis_ratio": 1,
+     "visible_px": 12051,
+     "total_px": 12051,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.3441,
+      "theta": 11.702
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      298,
+      0,
+      733,
+      720
+     ],
+     "yolo": [
+      0.402734375,
+      0.5,
+      0.33984375,
+      1
+     ],
+     "full_projection_xyxy": [
+      -559,
+      -177,
+      739,
+      942
+     ],
+     "vis_ratio": 1,
+     "visible_px": 28202,
+     "total_px": 28202,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2082,
+      "theta": -23.495
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00095",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 439,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 3.035,
+    "y": 1.525,
+    "z": -0.126,
+    "h": 0.1205,
+    "p": -0.1216,
+    "water": "training",
+    "target": "gate_right",
+    "target_distance": 1.57
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      0,
+      0,
+      791,
+      720
+     ],
+     "yolo": [
+      0.308984375,
+      0.5,
+      0.61796875,
+      1
+     ],
+     "full_projection_xyxy": [
+      -191,
+      -22,
+      791,
+      928
+     ],
+     "vis_ratio": 1,
+     "visible_px": 45313,
+     "total_px": 45313,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.1741,
+      "theta": -26.106
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00096",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 440,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -3.268,
+    "y": 1.41,
+    "z": 2.342,
+    "h": 0.8993,
+    "p": 0.0481,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 1.75
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      861,
+      0,
+      1257,
+      720
+     ],
+     "yolo": [
+      0.82734375,
+      0.5,
+      0.309375,
+      1
+     ],
+     "full_projection_xyxy": [
+      850,
+      -35,
+      1266,
+      1397
+     ],
+     "vis_ratio": 1,
+     "visible_px": 54136,
+     "total_px": 54136,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2259,
+      "theta": 33.165
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      646,
+      293,
+      768,
+      621
+     ],
+     "yolo": [
+      0.55234375,
+      0.6347222222222222,
+      0.0953125,
+      0.45555555555555555
+     ],
+     "full_projection_xyxy": [
+      646,
+      293,
+      768,
+      621
+     ],
+     "vis_ratio": 1,
+     "visible_px": 7141,
+     "total_px": 7141,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.658,
+      "theta": 5.824
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      626,
+      348,
+      771,
+      500
+     ],
+     "yolo": [
+      0.545703125,
+      0.5888888888888889,
+      0.11328125,
+      0.2111111111111111
+     ],
+     "full_projection_xyxy": [
+      626,
+      348,
+      771,
+      500
+     ],
+     "vis_ratio": 0.937,
+     "visible_px": 2351,
+     "total_px": 2508,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 6.7707,
+      "theta": 4.648
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00097",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 441,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -0.874,
+    "y": 1.563,
+    "z": -0.749,
+    "h": 2.6437,
+    "p": -0.3583,
+    "water": "clear",
+    "target": "gate_center",
+    "target_distance": 1.32
+   },
+   "labels": [
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      0,
+      0,
+      1004,
+      720
+     ],
+     "yolo": [
+      0.3921875,
+      0.5,
+      0.784375,
+      1
+     ],
+     "full_projection_xyxy": [
+      -337,
+      -487,
+      1097,
+      799
+     ],
+     "vis_ratio": 1,
+     "visible_px": 47765,
+     "total_px": 47765,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 0.9781,
+      "theta": -23.12
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00098",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 443,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": 1.05,
+    "y": 1.551,
+    "z": -1.276,
+    "h": 0.9943,
+    "p": -0.4649,
+    "water": "overcast",
+    "target": "gate_right",
+    "target_distance": 1.63
+   },
+   "labels": [
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      579,
+      0,
+      1214,
+      660
+     ],
+     "yolo": [
+      0.700390625,
+      0.4583333333333333,
+      0.49609375,
+      0.9166666666666666
+     ],
+     "full_projection_xyxy": [
+      528,
+      -768,
+      1314,
+      660
+     ],
+     "vis_ratio": 1,
+     "visible_px": 42993,
+     "total_px": 42993,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2111,
+      "theta": 24.547
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "train_v5_near_edge_b_00099",
+   "split": "train",
+   "session": "train_v5_near_edge_b",
+   "attempt": 449,
+   "kind": "positive",
+   "branch": "near_edge",
+   "pose": {
+    "x": -1.035,
+    "y": 1.162,
+    "z": 3.527,
+    "h": -0.0244,
+    "p": 0.0894,
+    "water": "overcast",
+    "target": "gate_left",
+    "target_distance": 1.61
+   },
+   "labels": [
+    {
+     "gate_index": 0,
+     "gate_name": "gate_left",
+     "bbox_xyxy": [
+      0,
+      0,
+      845,
+      720
+     ],
+     "yolo": [
+      0.330078125,
+      0.5,
+      0.66015625,
+      1
+     ],
+     "full_projection_xyxy": [
+      -106,
+      -14,
+      857,
+      907
+     ],
+     "vis_ratio": 1,
+     "visible_px": 41693,
+     "total_px": 41693,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 1.2164,
+      "theta": -21.437
+     }
+    },
+    {
+     "gate_index": 1,
+     "gate_name": "gate_center",
+     "bbox_xyxy": [
+      755,
+      259,
+      1125,
+      599
+     ],
+     "yolo": [
+      0.734375,
+      0.5958333333333333,
+      0.2890625,
+      0.4722222222222222
+     ],
+     "full_projection_xyxy": [
+      755,
+      259,
+      1125,
+      599
+     ],
+     "vis_ratio": 1,
+     "visible_px": 13911,
+     "total_px": 13911,
+     "clipped": false,
+     "full_bucket": true,
+     "gt": {
+      "depth": 3.0186,
+      "theta": 21.795
+     }
+    },
+    {
+     "gate_index": 2,
+     "gate_name": "gate_right",
+     "bbox_xyxy": [
+      1106,
+      326,
+      1280,
+      529
+     ],
+     "yolo": [
+      0.93203125,
+      0.59375,
+      0.1359375,
+      0.28194444444444444
+     ],
+     "full_projection_xyxy": [
+      1101,
+      320,
+      1424,
+      536
+     ],
+     "vis_ratio": 0.901,
+     "visible_px": 2806,
+     "total_px": 3116,
+     "clipped": true,
+     "full_bucket": false,
+     "gt": {
+      "depth": 4.7489,
+      "theta": 38.668
+     }
+    }
+   ],
+   "image_size": [
+    1280,
+    720
+   ]
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "weights": "runs/gate_yolo11n_v5_edge800_e40/weights/best.pt",
+ "imgsz": 800,
+ "conf": 0.35,
+ "iou_nms": 0.5,
+ "match_iou": 0.5,
+ "frames": 1728,
+ "fps": 24,
+ "all_gt": {
+  "gt": 4155,
+  "tp": 4111,
+  "fp": 9,
+  "fn": 44,
+  "precision": 0.99782,
+  "recall": 0.98941,
+  "f1": 0.9936,
+  "per_chapter": {
+   "01_clear": {
+    "gt": 1412,
+    "tp": 1404,
+    "fp": 0,
+    "fn": 8,
+    "fp_duplicate": 0,
+    "fp_background": 0,
+    "error_frames": 8,
+    "precision": 1.0,
+    "recall": 0.99433
+   },
+   "02_training": {
+    "gt": 1395,
+    "tp": 1385,
+    "fp": 0,
+    "fn": 10,
+    "fp_duplicate": 0,
+    "fp_background": 0,
+    "error_frames": 10,
+    "precision": 1.0,
+    "recall": 0.99283
+   },
+   "03_overcast": {
+    "gt": 1348,
+    "tp": 1322,
+    "fp": 9,
+    "fn": 26,
+    "fp_duplicate": 0,
+    "fp_background": 9,
+    "error_frames": 35,
+    "precision": 0.99324,
+    "recall": 0.98071
+   }
+  },
+  "per_gate": {
+   "gate_left": {
+    "gt": 965,
+    "tp": 938,
+    "fp": 0,
+    "fn": 27
+   },
+   "gate_center": {
+    "gt": 1462,
+    "tp": 1445,
+    "fp": 0,
+    "fn": 17
+   },
+   "gate_right": {
+    "gt": 1728,
+    "tp": 1728,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "fn_vis": {
+   ">=0.99": 44
+  },
+  "fn_clipped": {
+   "True": 44
+  },
+  "fp_kind": {
+   "background": 9
+  },
+  "fp_conf_min_max": [
+   0.3554,
+   0.6782
+  ],
+  "mean_matched_iou": 0.9732
+ },
+ "full_gt_only": {
+  "gt": 1328,
+  "tp": 1328,
+  "fp": 9,
+  "fn": 0,
+  "precision": 0.99327,
+  "recall": 1.0,
+  "f1": 0.99662,
+  "per_chapter": {
+   "01_clear": {
+    "gt": 428,
+    "tp": 428,
+    "fp": 0,
+    "fn": 0,
+    "fp_duplicate": 0,
+    "fp_background": 0,
+    "error_frames": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "02_training": {
+    "gt": 433,
+    "tp": 433,
+    "fp": 0,
+    "fn": 0,
+    "fp_duplicate": 0,
+    "fp_background": 0,
+    "error_frames": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "03_overcast": {
+    "gt": 467,
+    "tp": 467,
+    "fp": 9,
+    "fn": 0,
+    "fp_duplicate": 0,
+    "fp_background": 9,
+    "error_frames": 9,
+    "precision": 0.98109,
+    "recall": 1.0
+   }
+  },
+  "per_gate": {
+   "gate_left": {
+    "gt": 26,
+    "tp": 26,
+    "fp": 0,
+    "fn": 0
+   },
+   "gate_center": {
+    "gt": 1230,
+    "tp": 1230,
+    "fp": 0,
+    "fn": 0
+   },
+   "gate_right": {
+    "gt": 72,
+    "tp": 72,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "fn_vis": {},
+  "fn_clipped": {},
+  "fp_kind": {
+   "background": 9
+  },
+  "fp_conf_min_max": [
+   0.3554,
+   0.6782
+  ],
+  "mean_matched_iou": 0.9759
+ }
+}

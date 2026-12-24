@@ -1,0 +1,230 @@
+{
+ "weights": "final_digit_yolo/runs/round3_hard_n_640_e40/weights/best.pt",
+ "imgsz": 960,
+ "conf": 0.25,
+ "iou_nms": 0.7,
+ "match_iou": 0.5,
+ "gt_rule": "全部采集框（vis>=0.2、裁剪框宽高>=6px）；与 frames.json 逐帧一致",
+ "videos": {
+  "vid_r3_01": {
+   "water": "clear",
+   "seed": 711,
+   "frames": 837,
+   "gt": 1310,
+   "tp": 1280,
+   "fp": 19,
+   "fn": 30,
+   "misclassified": 10,
+   "missed": 20,
+   "fp_duplicate": 17,
+   "fp_background": 2,
+   "error_frames": 35,
+   "multi_digit_frames": 355,
+   "six_nine": {
+    "6->6": 127,
+    "6->missed": 3,
+    "9->9": 144,
+    "9->missed": 2
+   },
+   "precision": 0.98537,
+   "recall": 0.9771,
+   "f1": 0.98122
+  },
+  "vid_r3_02": {
+   "water": "green",
+   "seed": 722,
+   "frames": 837,
+   "gt": 1275,
+   "tp": 1208,
+   "fp": 20,
+   "fn": 67,
+   "misclassified": 23,
+   "missed": 44,
+   "fp_duplicate": 18,
+   "fp_background": 2,
+   "error_frames": 69,
+   "multi_digit_frames": 314,
+   "six_nine": {
+    "6->6": 122,
+    "6->8": 1,
+    "6->missed": 5,
+    "9->8": 1,
+    "9->9": 127,
+    "9->missed": 1
+   },
+   "precision": 0.98371,
+   "recall": 0.94745,
+   "f1": 0.96524
+  },
+  "vid_r3_03": {
+   "water": "overcast",
+   "seed": 733,
+   "frames": 837,
+   "gt": 1312,
+   "tp": 1273,
+   "fp": 12,
+   "fn": 39,
+   "misclassified": 12,
+   "missed": 27,
+   "fp_duplicate": 10,
+   "fp_background": 2,
+   "error_frames": 41,
+   "multi_digit_frames": 353,
+   "six_nine": {
+    "6->6": 130,
+    "9->5": 1,
+    "9->9": 121,
+    "9->missed": 3
+   },
+   "precision": 0.99066,
+   "recall": 0.97027,
+   "f1": 0.98036
+  },
+  "vid_r3_04": {
+   "water": "training",
+   "seed": 744,
+   "frames": 837,
+   "gt": 1273,
+   "tp": 1248,
+   "fp": 11,
+   "fn": 25,
+   "misclassified": 6,
+   "missed": 19,
+   "fp_duplicate": 7,
+   "fp_background": 4,
+   "error_frames": 24,
+   "multi_digit_frames": 315,
+   "six_nine": {
+    "6->6": 107,
+    "6->9": 1,
+    "6->missed": 1,
+    "9->9": 127,
+    "9->missed": 2
+   },
+   "precision": 0.99126,
+   "recall": 0.98036,
+   "f1": 0.98578
+  }
+ },
+ "total": {
+  "frames": 3348,
+  "gt": 5170,
+  "tp": 5009,
+  "fp": 62,
+  "fn": 161,
+  "precision": 0.98777,
+  "recall": 0.96886,
+  "f1": 0.97822
+ },
+ "per_class": {
+  "0": {
+   "gt": 534,
+   "tp": 513,
+   "fn": 21,
+   "fp": 2,
+   "misclassified": 2,
+   "missed": 19,
+   "fp_duplicate": 2,
+   "fp_background": 0
+  },
+  "1": {
+   "gt": 506,
+   "tp": 496,
+   "fn": 10,
+   "fp": 4,
+   "misclassified": 3,
+   "missed": 7,
+   "fp_duplicate": 3,
+   "fp_background": 1
+  },
+  "2": {
+   "gt": 558,
+   "tp": 541,
+   "fn": 17,
+   "fp": 1,
+   "misclassified": 1,
+   "missed": 16,
+   "fp_duplicate": 0,
+   "fp_background": 1
+  },
+  "3": {
+   "gt": 492,
+   "tp": 478,
+   "fn": 14,
+   "fp": 10,
+   "misclassified": 3,
+   "missed": 11,
+   "fp_duplicate": 10,
+   "fp_background": 0
+  },
+  "4": {
+   "gt": 546,
+   "tp": 540,
+   "fn": 6,
+   "fp": 6,
+   "misclassified": 0,
+   "missed": 6,
+   "fp_duplicate": 3,
+   "fp_background": 3
+  },
+  "5": {
+   "gt": 491,
+   "tp": 478,
+   "fn": 13,
+   "fp": 4,
+   "misclassified": 4,
+   "missed": 9,
+   "fp_duplicate": 4,
+   "fp_background": 0
+  },
+  "6": {
+   "gt": 497,
+   "tp": 486,
+   "fn": 11,
+   "fp": 12,
+   "misclassified": 2,
+   "missed": 9,
+   "fp_duplicate": 10,
+   "fp_background": 2
+  },
+  "7": {
+   "gt": 473,
+   "tp": 461,
+   "fn": 12,
+   "fp": 5,
+   "misclassified": 0,
+   "missed": 12,
+   "fp_duplicate": 2,
+   "fp_background": 3
+  },
+  "8": {
+   "gt": 544,
+   "tp": 497,
+   "fn": 47,
+   "fp": 8,
+   "misclassified": 34,
+   "missed": 13,
+   "fp_duplicate": 8,
+   "fp_background": 0
+  },
+  "9": {
+   "gt": 529,
+   "tp": 519,
+   "fn": 10,
+   "fp": 10,
+   "misclassified": 2,
+   "missed": 8,
+   "fp_duplicate": 10,
+   "fp_background": 0
+  }
+ },
+ "six_nine_total": {
+  "6->missed": 9,
+  "9->missed": 8,
+  "9->8": 1,
+  "6->8": 1,
+  "9->5": 1,
+  "6->9": 1
+ },
+ "error_events": 223
+}

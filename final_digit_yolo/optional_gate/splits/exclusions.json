@@ -1,0 +1,6704 @@
+{
+ "rules": {
+  "same_water": true,
+  "near_view": {
+   "position_lt_m": 0.8,
+   "view_angle_lt_rad": 0.3,
+   "gray_mae_le": 6.0
+  },
+  "near_pose_cross_split": {
+   "position_lt_m": 0.6,
+   "view_angle_lt_rad": 0.25,
+   "or_position_lt_m": 0.7,
+   "or_view_angle_lt_rad": 0.15,
+   "far_position_lt_m": 1.0,
+   "far_view_angle_lt_rad": 0.06
+  },
+  "near_pose_intra_split": {
+   "position_lt_m": 0.2,
+   "view_angle_lt_rad": 0.06,
+   "or_position_lt_m": 0.12,
+   "or_view_angle_lt_rad": 0.12
+  },
+  "intra_split": {
+   "position_lt_m": 0.25,
+   "view_angle_lt_rad": 0.2,
+   "gray_mae_le": 5.0
+  },
+  "keep_priority": [
+   "test",
+   "val",
+   "train"
+  ],
+  "gray_mae": "160x90, INTER_AREA, mean absolute difference"
+ },
+ "excluded": [
+  {
+   "name": "test_mix_00087",
+   "split": "test",
+   "session": "test_mix",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "train_roam_00014",
+     "other_split": "train",
+     "distance_m": 0.7854,
+     "view_angle_rad": 0.1947,
+     "gray_mae": 5.299,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "train_roam_00047",
+     "other_split": "train",
+     "distance_m": 0.6258,
+     "view_angle_rad": 0.1185,
+     "gray_mae": 3.879,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00111",
+     "other_split": "val",
+     "distance_m": 0.5074,
+     "view_angle_rad": 0.1864,
+     "gray_mae": 3.445,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00049",
+     "other_split": "test",
+     "distance_m": 0.0902,
+     "view_angle_rad": 0.197,
+     "gray_mae": 3.637,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00000",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00042",
+     "other_split": "val",
+     "distance_m": 0.8276,
+     "view_angle_rad": 0.0537,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00003",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00030",
+     "other_split": "val",
+     "distance_m": 0.4768,
+     "view_angle_rad": 0.124,
+     "gray_mae": 22.04,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00088",
+     "other_split": "test",
+     "distance_m": 0.4018,
+     "view_angle_rad": 0.1064,
+     "gray_mae": 22.32,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00005",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00114",
+     "other_split": "val",
+     "distance_m": 0.7654,
+     "view_angle_rad": 0.2637,
+     "gray_mae": 5.126,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00007",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00123",
+     "other_split": "val",
+     "distance_m": 0.8171,
+     "view_angle_rad": 0.0553,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00070",
+     "other_split": "val",
+     "distance_m": 0.5252,
+     "view_angle_rad": 0.0779,
+     "gray_mae": 10.293,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00011",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00074",
+     "other_split": "val",
+     "distance_m": 0.781,
+     "view_angle_rad": 0.2065,
+     "gray_mae": 5.003,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00002",
+     "other_split": "val",
+     "distance_m": 0.688,
+     "view_angle_rad": 0.1996,
+     "gray_mae": 4.42,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "test_mix_00038",
+     "other_split": "test",
+     "distance_m": 0.2158,
+     "view_angle_rad": 0.14,
+     "gray_mae": 6.243,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00023",
+     "other_split": "train",
+     "distance_m": 0.1585,
+     "view_angle_rad": 0.0696,
+     "gray_mae": 3.215,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00012",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00000",
+     "other_split": "val",
+     "distance_m": 0.6413,
+     "view_angle_rad": 0.1038,
+     "gray_mae": 23.451,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00013",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00040",
+     "other_split": "test",
+     "distance_m": 0.4057,
+     "view_angle_rad": 0.0197,
+     "gray_mae": 11.899,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00016",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00061",
+     "other_split": "val",
+     "distance_m": 0.3705,
+     "view_angle_rad": 0.1348,
+     "gray_mae": 16.27,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00021",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00072",
+     "other_split": "val",
+     "distance_m": 0.3785,
+     "view_angle_rad": 0.1213,
+     "gray_mae": 19.929,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00058",
+     "other_split": "test",
+     "distance_m": 0.1142,
+     "view_angle_rad": 0.13,
+     "gray_mae": 21.135,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00022",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00026",
+     "other_split": "test",
+     "distance_m": 0.4879,
+     "view_angle_rad": 0.1749,
+     "gray_mae": 13.649,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00004",
+     "other_split": "val",
+     "distance_m": 0.4422,
+     "view_angle_rad": 0.1165,
+     "gray_mae": 10.632,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00023",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00074",
+     "other_split": "val",
+     "distance_m": 0.7291,
+     "view_angle_rad": 0.1668,
+     "gray_mae": 5.29,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00002",
+     "other_split": "val",
+     "distance_m": 0.6316,
+     "view_angle_rad": 0.2129,
+     "gray_mae": 5.109,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "test_mix_00038",
+     "other_split": "test",
+     "distance_m": 0.154,
+     "view_angle_rad": 0.1515,
+     "gray_mae": 6.498,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00011",
+     "other_split": "train",
+     "distance_m": 0.1585,
+     "view_angle_rad": 0.0696,
+     "gray_mae": 3.215,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00025",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00010",
+     "other_split": "val",
+     "distance_m": 0.3303,
+     "view_angle_rad": 0.0713,
+     "gray_mae": 11.154,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00034",
+     "other_split": "val",
+     "distance_m": 0.3116,
+     "view_angle_rad": 0.1459,
+     "gray_mae": 10.87,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00026",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00074",
+     "other_split": "val",
+     "distance_m": 0.5664,
+     "view_angle_rad": 0.2799,
+     "gray_mae": 5.097,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00029",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00023",
+     "other_split": "val",
+     "distance_m": 0.7981,
+     "view_angle_rad": 0.1536,
+     "gray_mae": 5.369,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00030",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00003",
+     "other_split": "val",
+     "distance_m": 0.9693,
+     "view_angle_rad": 0.0571,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00032",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00062",
+     "other_split": "val",
+     "distance_m": 0.7554,
+     "view_angle_rad": 0.2008,
+     "gray_mae": 5.675,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00033",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00060",
+     "other_split": "val",
+     "distance_m": 0.4573,
+     "view_angle_rad": 0.2001,
+     "gray_mae": 22.343,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00034",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00010",
+     "other_split": "val",
+     "distance_m": 0.2015,
+     "view_angle_rad": 0.1162,
+     "gray_mae": 14.193,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00037",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00123",
+     "other_split": "val",
+     "distance_m": 0.4571,
+     "view_angle_rad": 0.14,
+     "gray_mae": 18.84,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00038",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00002",
+     "other_split": "val",
+     "distance_m": 0.7973,
+     "view_angle_rad": 0.0877,
+     "gray_mae": 3.649,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00041",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00114",
+     "other_split": "val",
+     "distance_m": 0.4377,
+     "view_angle_rad": 0.0599,
+     "gray_mae": 5.985,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00044",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00002",
+     "other_split": "val",
+     "distance_m": 0.977,
+     "view_angle_rad": 0.0356,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00118",
+     "other_split": "val",
+     "distance_m": 0.5644,
+     "view_angle_rad": 0.2248,
+     "gray_mae": 3.532,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00045",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00126",
+     "other_split": "test",
+     "distance_m": 0.4035,
+     "view_angle_rad": 0.0273,
+     "gray_mae": 21.686,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00063",
+     "other_split": "val",
+     "distance_m": 0.3215,
+     "view_angle_rad": 0.1587,
+     "gray_mae": 25.686,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00048",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00082",
+     "other_split": "test",
+     "distance_m": 0.9034,
+     "view_angle_rad": 0.047,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00073",
+     "other_split": "test",
+     "distance_m": 0.5352,
+     "view_angle_rad": 0.2043,
+     "gray_mae": 20.907,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00129",
+     "other_split": "test",
+     "distance_m": 0.4217,
+     "view_angle_rad": 0.0717,
+     "gray_mae": 13.855,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00050",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00128",
+     "other_split": "test",
+     "distance_m": 0.776,
+     "view_angle_rad": 0.2416,
+     "gray_mae": 5.013,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00051",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00126",
+     "other_split": "test",
+     "distance_m": 0.4197,
+     "view_angle_rad": 0.0893,
+     "gray_mae": 22.134,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00053",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00014",
+     "other_split": "val",
+     "distance_m": 0.3893,
+     "view_angle_rad": 0.0487,
+     "gray_mae": 3.504,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00054",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00051",
+     "other_split": "val",
+     "distance_m": 0.5231,
+     "view_angle_rad": 0.1033,
+     "gray_mae": 21.091,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00056",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00044",
+     "other_split": "val",
+     "distance_m": 0.5531,
+     "view_angle_rad": 0.1553,
+     "gray_mae": 5.25,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00023",
+     "other_split": "val",
+     "distance_m": 0.2701,
+     "view_angle_rad": 0.144,
+     "gray_mae": 4.873,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00059",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00041",
+     "other_split": "test",
+     "distance_m": 0.795,
+     "view_angle_rad": 0.1505,
+     "gray_mae": 3.923,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00063",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00060",
+     "other_split": "val",
+     "distance_m": 0.3998,
+     "view_angle_rad": 0.0891,
+     "gray_mae": 17.202,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00068",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00050",
+     "other_split": "val",
+     "distance_m": 0.2871,
+     "view_angle_rad": 0.1625,
+     "gray_mae": 4.579,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00071",
+     "other_split": "val",
+     "distance_m": 0.235,
+     "view_angle_rad": 0.0916,
+     "gray_mae": 4.101,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00069",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00054",
+     "other_split": "val",
+     "distance_m": 0.585,
+     "view_angle_rad": 0.1194,
+     "gray_mae": 15.81,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00072",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00109",
+     "other_split": "test",
+     "distance_m": 0.4651,
+     "view_angle_rad": 0.1724,
+     "gray_mae": 17.856,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00074",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00062",
+     "other_split": "val",
+     "distance_m": 0.7983,
+     "view_angle_rad": 0.1294,
+     "gray_mae": 5.258,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00146",
+     "other_split": "train",
+     "distance_m": 0.189,
+     "view_angle_rad": 0.0884,
+     "gray_mae": 4.302,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00075",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00012",
+     "other_split": "val",
+     "distance_m": 0.2935,
+     "view_angle_rad": 0.0319,
+     "gray_mae": 14.946,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00077",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00044",
+     "other_split": "val",
+     "distance_m": 0.7179,
+     "view_angle_rad": 0.2332,
+     "gray_mae": 5.757,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00023",
+     "other_split": "val",
+     "distance_m": 0.6352,
+     "view_angle_rad": 0.1622,
+     "gray_mae": 5.195,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00078",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00019",
+     "other_split": "test",
+     "distance_m": 0.7917,
+     "view_angle_rad": 0.0405,
+     "gray_mae": 20.118,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00024",
+     "other_split": "val",
+     "distance_m": 0.5439,
+     "view_angle_rad": 0.063,
+     "gray_mae": 15.679,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00075",
+     "other_split": "val",
+     "distance_m": 0.3975,
+     "view_angle_rad": 0.169,
+     "gray_mae": 17.751,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00080",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00074",
+     "other_split": "val",
+     "distance_m": 0.5999,
+     "view_angle_rad": 0.1332,
+     "gray_mae": 5.136,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00081",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00039",
+     "other_split": "test",
+     "distance_m": 0.5725,
+     "view_angle_rad": 0.0501,
+     "gray_mae": 17.56,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00086",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00041",
+     "other_split": "val",
+     "distance_m": 0.7961,
+     "view_angle_rad": 0.1424,
+     "gray_mae": 4.772,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00092",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00128",
+     "other_split": "test",
+     "distance_m": 0.5272,
+     "view_angle_rad": 0.1886,
+     "gray_mae": 5.65,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00095",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00041",
+     "other_split": "test",
+     "distance_m": 0.758,
+     "view_angle_rad": 0.1599,
+     "gray_mae": 5.161,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "test_mix_00125",
+     "other_split": "test",
+     "distance_m": 0.6689,
+     "view_angle_rad": 0.1573,
+     "gray_mae": 3.852,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00097",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00048",
+     "other_split": "test",
+     "distance_m": 0.5563,
+     "view_angle_rad": 0.1891,
+     "gray_mae": 13.424,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00098",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00038",
+     "other_split": "test",
+     "distance_m": 0.6173,
+     "view_angle_rad": 0.1322,
+     "gray_mae": 6.511,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00100",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00043",
+     "other_split": "val",
+     "distance_m": 0.5494,
+     "view_angle_rad": 0.2078,
+     "gray_mae": 12.242,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00101",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00128",
+     "other_split": "test",
+     "distance_m": 0.7086,
+     "view_angle_rad": 0.0999,
+     "gray_mae": 5.123,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00104",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00053",
+     "other_split": "val",
+     "distance_m": 0.1907,
+     "view_angle_rad": 0.0974,
+     "gray_mae": 5.329,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00125",
+     "other_split": "train",
+     "distance_m": 0.2339,
+     "view_angle_rad": 0.0386,
+     "gray_mae": 2.597,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00109",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00040",
+     "other_split": "test",
+     "distance_m": 0.4152,
+     "view_angle_rad": 0.2336,
+     "gray_mae": 13.509,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00110",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00002",
+     "other_split": "val",
+     "distance_m": 0.9099,
+     "view_angle_rad": 0.0312,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00152",
+     "other_split": "train",
+     "distance_m": 0.2093,
+     "view_angle_rad": 0.1251,
+     "gray_mae": 3.393,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00113",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00023",
+     "other_split": "val",
+     "distance_m": 0.5271,
+     "view_angle_rad": 0.1054,
+     "gray_mae": 5.274,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00114",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00042",
+     "other_split": "test",
+     "distance_m": 0.559,
+     "view_angle_rad": 0.1909,
+     "gray_mae": 20.11,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00019",
+     "other_split": "test",
+     "distance_m": 0.4849,
+     "view_angle_rad": 0.1305,
+     "gray_mae": 19.053,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00116",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00002",
+     "other_split": "val",
+     "distance_m": 0.4834,
+     "view_angle_rad": 0.1331,
+     "gray_mae": 3.032,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00118",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00000",
+     "other_split": "test",
+     "distance_m": 0.2456,
+     "view_angle_rad": 0.1863,
+     "gray_mae": 14.211,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00120",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00000",
+     "other_split": "val",
+     "distance_m": 0.8033,
+     "view_angle_rad": 0.0121,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00125",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00053",
+     "other_split": "val",
+     "distance_m": 0.1386,
+     "view_angle_rad": 0.0694,
+     "gray_mae": 5.083,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00104",
+     "other_split": "train",
+     "distance_m": 0.2339,
+     "view_angle_rad": 0.0386,
+     "gray_mae": 2.597,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00126",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00072",
+     "other_split": "val",
+     "distance_m": 0.5361,
+     "view_angle_rad": 0.0513,
+     "gray_mae": 18.456,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00058",
+     "other_split": "test",
+     "distance_m": 0.3658,
+     "view_angle_rad": 0.0697,
+     "gray_mae": 19.718,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00127",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00040",
+     "other_split": "test",
+     "distance_m": 0.2447,
+     "view_angle_rad": 0.1346,
+     "gray_mae": 13.226,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00128",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00128",
+     "other_split": "test",
+     "distance_m": 0.7885,
+     "view_angle_rad": 0.1725,
+     "gray_mae": 5.142,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "test_mix_00125",
+     "other_split": "test",
+     "distance_m": 0.5412,
+     "view_angle_rad": 0.2165,
+     "gray_mae": 4.992,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00130",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00110",
+     "other_split": "test",
+     "distance_m": 0.4755,
+     "view_angle_rad": 0.0359,
+     "gray_mae": 11.178,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00134",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.0848,
+     "view_angle_rad": 0.2497,
+     "gray_mae": 4.01,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00239",
+     "other_split": "train",
+     "distance_m": 0.1472,
+     "view_angle_rad": 0.0617,
+     "gray_mae": 3.697,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00245",
+     "other_split": "train",
+     "distance_m": 0.1406,
+     "view_angle_rad": 0.1128,
+     "gray_mae": 4.472,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00135",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00088",
+     "other_split": "test",
+     "distance_m": 0.4324,
+     "view_angle_rad": 0.2285,
+     "gray_mae": 29.141,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00137",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00125",
+     "other_split": "test",
+     "distance_m": 0.7041,
+     "view_angle_rad": 0.1678,
+     "gray_mae": 3.175,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00139",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_a_00055",
+     "other_split": "train",
+     "distance_m": 0.1533,
+     "view_angle_rad": 0.0546,
+     "gray_mae": 11.587,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00140",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00056",
+     "other_split": "val",
+     "distance_m": 0.5022,
+     "view_angle_rad": 0.1864,
+     "gray_mae": 5.259,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00142",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00043",
+     "other_split": "val",
+     "distance_m": 0.345,
+     "view_angle_rad": 0.1106,
+     "gray_mae": 10.443,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00146",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00128",
+     "other_split": "test",
+     "distance_m": 0.3795,
+     "view_angle_rad": 0.2354,
+     "gray_mae": 4.93,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00074",
+     "other_split": "train",
+     "distance_m": 0.189,
+     "view_angle_rad": 0.0884,
+     "gray_mae": 4.302,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00149",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.5607,
+     "view_angle_rad": 0.1696,
+     "gray_mae": 4.715,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00251",
+     "other_split": "train",
+     "distance_m": 0.0578,
+     "view_angle_rad": 0.108,
+     "gray_mae": 4.822,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00150",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00051",
+     "other_split": "val",
+     "distance_m": 0.5775,
+     "view_angle_rad": 0.1373,
+     "gray_mae": 18.456,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00165",
+     "other_split": "train",
+     "distance_m": 0.0763,
+     "view_angle_rad": 0.1062,
+     "gray_mae": 16.45,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00151",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00061",
+     "other_split": "val",
+     "distance_m": 0.5493,
+     "view_angle_rad": 0.153,
+     "gray_mae": 9.884,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00152",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.7076,
+     "view_angle_rad": 0.1845,
+     "gray_mae": 5.093,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00110",
+     "other_split": "train",
+     "distance_m": 0.2093,
+     "view_angle_rad": 0.1251,
+     "gray_mae": 3.393,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00153",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00039",
+     "other_split": "test",
+     "distance_m": 0.4905,
+     "view_angle_rad": 0.0997,
+     "gray_mae": 18.844,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00156",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00000",
+     "other_split": "val",
+     "distance_m": 0.5659,
+     "view_angle_rad": 0.0269,
+     "gray_mae": 18.227,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00158",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00002",
+     "other_split": "val",
+     "distance_m": 0.7025,
+     "view_angle_rad": 0.0947,
+     "gray_mae": 3.653,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00159",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00024",
+     "other_split": "val",
+     "distance_m": 0.5144,
+     "view_angle_rad": 0.0999,
+     "gray_mae": 15.867,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00161",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.6264,
+     "view_angle_rad": 0.1629,
+     "gray_mae": 5.222,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00023",
+     "other_split": "val",
+     "distance_m": 0.3202,
+     "view_angle_rad": 0.1695,
+     "gray_mae": 4.868,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00164",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00053",
+     "other_split": "val",
+     "distance_m": 0.057,
+     "view_angle_rad": 0.1838,
+     "gray_mae": 7.286,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00165",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00051",
+     "other_split": "val",
+     "distance_m": 0.5185,
+     "view_angle_rad": 0.0754,
+     "gray_mae": 18.548,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00150",
+     "other_split": "train",
+     "distance_m": 0.0763,
+     "view_angle_rad": 0.1062,
+     "gray_mae": 16.45,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00167",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00053",
+     "other_split": "val",
+     "distance_m": 0.3927,
+     "view_angle_rad": 0.14,
+     "gray_mae": 4.877,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00170",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00062",
+     "other_split": "val",
+     "distance_m": 0.7162,
+     "view_angle_rad": 0.2546,
+     "gray_mae": 4.687,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00056",
+     "other_split": "val",
+     "distance_m": 0.678,
+     "view_angle_rad": 0.1462,
+     "gray_mae": 6.004,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00173",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00056",
+     "other_split": "val",
+     "distance_m": 0.584,
+     "view_angle_rad": 0.2734,
+     "gray_mae": 5.391,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00178",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00061",
+     "other_split": "val",
+     "distance_m": 0.5778,
+     "view_angle_rad": 0.2484,
+     "gray_mae": 18.444,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00180",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00063",
+     "other_split": "val",
+     "distance_m": 0.488,
+     "view_angle_rad": 0.1732,
+     "gray_mae": 21.893,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00126",
+     "other_split": "test",
+     "distance_m": 0.1729,
+     "view_angle_rad": 0.0015,
+     "gray_mae": 15.192,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00181",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00040",
+     "other_split": "val",
+     "distance_m": 0.4851,
+     "view_angle_rad": 0.2042,
+     "gray_mae": 16.432,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00186",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00030",
+     "other_split": "val",
+     "distance_m": 0.7065,
+     "view_angle_rad": 0.0599,
+     "gray_mae": 20.284,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00088",
+     "other_split": "test",
+     "distance_m": 0.5696,
+     "view_angle_rad": 0.2084,
+     "gray_mae": 26.456,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00031",
+     "other_split": "test",
+     "distance_m": 0.4623,
+     "view_angle_rad": 0.2246,
+     "gray_mae": 23.314,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00188",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00053",
+     "other_split": "val",
+     "distance_m": 0.5275,
+     "view_angle_rad": 0.1949,
+     "gray_mae": 4.749,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00189",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00003",
+     "other_split": "val",
+     "distance_m": 0.603,
+     "view_angle_rad": 0.1299,
+     "gray_mae": 19.831,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00039",
+     "other_split": "test",
+     "distance_m": 0.5606,
+     "view_angle_rad": 0.1144,
+     "gray_mae": 18.147,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00190",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00064",
+     "other_split": "val",
+     "distance_m": 0.987,
+     "view_angle_rad": 0.031,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00192",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00088",
+     "other_split": "test",
+     "distance_m": 0.5632,
+     "view_angle_rad": 0.0889,
+     "gray_mae": 21.361,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00030",
+     "other_split": "val",
+     "distance_m": 0.2583,
+     "view_angle_rad": 0.1543,
+     "gray_mae": 23.468,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00194",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00014",
+     "other_split": "val",
+     "distance_m": 0.5623,
+     "view_angle_rad": 0.1425,
+     "gray_mae": 4.008,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00197",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00044",
+     "other_split": "val",
+     "distance_m": 0.5666,
+     "view_angle_rad": 0.2091,
+     "gray_mae": 6.344,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.1666,
+     "view_angle_rad": 0.2062,
+     "gray_mae": 4.802,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00199",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00040",
+     "other_split": "test",
+     "distance_m": 0.4743,
+     "view_angle_rad": 0.1922,
+     "gray_mae": 14.673,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00200",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00053",
+     "other_split": "val",
+     "distance_m": 0.3802,
+     "view_angle_rad": 0.136,
+     "gray_mae": 3.826,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00203",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00071",
+     "other_split": "val",
+     "distance_m": 0.6831,
+     "view_angle_rad": 0.2,
+     "gray_mae": 5.252,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00204",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00033",
+     "other_split": "val",
+     "distance_m": 0.3572,
+     "view_angle_rad": 0.1606,
+     "gray_mae": 24.37,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00206",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00062",
+     "other_split": "val",
+     "distance_m": 0.7677,
+     "view_angle_rad": 0.2459,
+     "gray_mae": 5.702,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00212",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.6315,
+     "view_angle_rad": 0.191,
+     "gray_mae": 5.209,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00214",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00040",
+     "other_split": "val",
+     "distance_m": 0.5935,
+     "view_angle_rad": 0.2138,
+     "gray_mae": 17.597,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00215",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00071",
+     "other_split": "val",
+     "distance_m": 0.5597,
+     "view_angle_rad": 0.1397,
+     "gray_mae": 5.066,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00128",
+     "other_split": "test",
+     "distance_m": 0.4057,
+     "view_angle_rad": 0.1482,
+     "gray_mae": 4.324,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00050",
+     "other_split": "val",
+     "distance_m": 0.3755,
+     "view_angle_rad": 0.2065,
+     "gray_mae": 6.422,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00218",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00114",
+     "other_split": "val",
+     "distance_m": 0.3839,
+     "view_angle_rad": 0.1963,
+     "gray_mae": 4.958,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00220",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00064",
+     "other_split": "val",
+     "distance_m": 0.5753,
+     "view_angle_rad": 0.2389,
+     "gray_mae": 14.396,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00221",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.4124,
+     "view_angle_rad": 0.2441,
+     "gray_mae": 5.436,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00229",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00061",
+     "other_split": "val",
+     "distance_m": 0.9495,
+     "view_angle_rad": 0.0492,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00230",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_a_00089",
+     "other_split": "train",
+     "distance_m": 0.0931,
+     "view_angle_rad": 0.0498,
+     "gray_mae": 4.32,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00231",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00073",
+     "other_split": "test",
+     "distance_m": 0.6202,
+     "view_angle_rad": 0.0665,
+     "gray_mae": 19.23,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00232",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00073",
+     "other_split": "val",
+     "distance_m": 0.6247,
+     "view_angle_rad": 0.1179,
+     "gray_mae": 22.398,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00040",
+     "other_split": "test",
+     "distance_m": 0.5792,
+     "view_angle_rad": 0.1312,
+     "gray_mae": 12.241,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00235",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00127",
+     "other_split": "test",
+     "distance_m": 0.4815,
+     "view_angle_rad": 0.2093,
+     "gray_mae": 18.662,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_b_00159",
+     "other_split": "train",
+     "distance_m": 0.1091,
+     "view_angle_rad": 0.0671,
+     "gray_mae": 14.843,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00236",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00114",
+     "other_split": "val",
+     "distance_m": 0.7244,
+     "view_angle_rad": 0.0705,
+     "gray_mae": 4.289,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00014",
+     "other_split": "val",
+     "distance_m": 0.4068,
+     "view_angle_rad": 0.1299,
+     "gray_mae": 4.453,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00237",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00021",
+     "other_split": "val",
+     "distance_m": 0.3162,
+     "view_angle_rad": 0.1798,
+     "gray_mae": 24.296,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00239",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00023",
+     "other_split": "val",
+     "distance_m": 0.5653,
+     "view_angle_rad": 0.2894,
+     "gray_mae": 4.742,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00044",
+     "other_split": "val",
+     "distance_m": 0.2903,
+     "view_angle_rad": 0.2845,
+     "gray_mae": 5.256,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.1271,
+     "view_angle_rad": 0.2098,
+     "gray_mae": 4.09,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00245",
+     "other_split": "train",
+     "distance_m": 0.1992,
+     "view_angle_rad": 0.1495,
+     "gray_mae": 4.875,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00134",
+     "other_split": "train",
+     "distance_m": 0.1472,
+     "view_angle_rad": 0.0617,
+     "gray_mae": 3.697,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00240",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_a_00216",
+     "other_split": "train",
+     "distance_m": 0.104,
+     "view_angle_rad": 0.0859,
+     "gray_mae": 18.975,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00241",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00043",
+     "other_split": "val",
+     "distance_m": 0.4309,
+     "view_angle_rad": 0.2375,
+     "gray_mae": 14.184,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00242",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00105",
+     "other_split": "val",
+     "distance_m": 0.2606,
+     "view_angle_rad": 0.0171,
+     "gray_mae": 6.437,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00243",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00042",
+     "other_split": "val",
+     "distance_m": 0.7333,
+     "view_angle_rad": 0.0545,
+     "gray_mae": 19.807,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00245",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.2166,
+     "view_angle_rad": 0.2375,
+     "gray_mae": 4.778,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00239",
+     "other_split": "train",
+     "distance_m": 0.1992,
+     "view_angle_rad": 0.1495,
+     "gray_mae": 4.875,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00134",
+     "other_split": "train",
+     "distance_m": 0.1406,
+     "view_angle_rad": 0.1128,
+     "gray_mae": 4.472,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00246",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00073",
+     "other_split": "test",
+     "distance_m": 0.6714,
+     "view_angle_rad": 0.0908,
+     "gray_mae": 18.504,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00247",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00026",
+     "other_split": "test",
+     "distance_m": 0.3452,
+     "view_angle_rad": 0.1613,
+     "gray_mae": 13.837,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00249",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00075",
+     "other_split": "val",
+     "distance_m": 0.6897,
+     "view_angle_rad": 0.0702,
+     "gray_mae": 16.814,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00042",
+     "other_split": "test",
+     "distance_m": 0.4188,
+     "view_angle_rad": 0.2142,
+     "gray_mae": 22.255,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00019",
+     "other_split": "test",
+     "distance_m": 0.4122,
+     "view_angle_rad": 0.0751,
+     "gray_mae": 21.685,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00251",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00011",
+     "other_split": "val",
+     "distance_m": 0.5302,
+     "view_angle_rad": 0.1666,
+     "gray_mae": 4.654,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00149",
+     "other_split": "train",
+     "distance_m": 0.0578,
+     "view_angle_rad": 0.108,
+     "gray_mae": 4.822,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00252",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00000",
+     "other_split": "val",
+     "distance_m": 0.4345,
+     "view_angle_rad": 0.0635,
+     "gray_mae": 21.317,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00256",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00003",
+     "other_split": "test",
+     "distance_m": 0.566,
+     "view_angle_rad": 0.1306,
+     "gray_mae": 14.08,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_a_00258",
+   "split": "train",
+   "session": "train_aimed_a",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00063",
+     "other_split": "val",
+     "distance_m": 0.6493,
+     "view_angle_rad": 0.126,
+     "gray_mae": 23.737,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00007",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00057",
+     "other_split": "test",
+     "distance_m": 0.6114,
+     "view_angle_rad": 0.2348,
+     "gray_mae": 4.814,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00009",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00081",
+     "other_split": "val",
+     "distance_m": 0.6177,
+     "view_angle_rad": 0.0626,
+     "gray_mae": 11.025,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00010",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00079",
+     "other_split": "val",
+     "distance_m": 0.8168,
+     "view_angle_rad": 0.0497,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_b_00043",
+     "other_split": "train",
+     "distance_m": 0.1306,
+     "view_angle_rad": 0.095,
+     "gray_mae": 3.522,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00012",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00000",
+     "other_split": "test",
+     "distance_m": 0.5246,
+     "view_angle_rad": 0.205,
+     "gray_mae": 13.457,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00013",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00021",
+     "other_split": "test",
+     "distance_m": 0.7452,
+     "view_angle_rad": 0.1684,
+     "gray_mae": 3.982,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "test_mix_00060",
+     "other_split": "test",
+     "distance_m": 0.6811,
+     "view_angle_rad": 0.2724,
+     "gray_mae": 4.677,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "test_mix_00033",
+     "other_split": "test",
+     "distance_m": 0.5145,
+     "view_angle_rad": 0.2341,
+     "gray_mae": 4.19,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00015",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00083",
+     "other_split": "test",
+     "distance_m": 0.4763,
+     "view_angle_rad": 0.1958,
+     "gray_mae": 13.593,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00016",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00118",
+     "other_split": "val",
+     "distance_m": 0.6838,
+     "view_angle_rad": 0.0579,
+     "gray_mae": 3.521,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00079",
+     "other_split": "val",
+     "distance_m": 0.652,
+     "view_angle_rad": 0.2003,
+     "gray_mae": 3.02,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00002",
+     "other_split": "val",
+     "distance_m": 0.4915,
+     "view_angle_rad": 0.2377,
+     "gray_mae": 4.116,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00018",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00090",
+     "other_split": "val",
+     "distance_m": 0.5027,
+     "view_angle_rad": 0.1753,
+     "gray_mae": 14.754,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00022",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00082",
+     "other_split": "val",
+     "distance_m": 0.3215,
+     "view_angle_rad": 0.0902,
+     "gray_mae": 3.92,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00023",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.2774,
+     "view_angle_rad": 0.2145,
+     "gray_mae": 21.095,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00119",
+     "other_split": "val",
+     "distance_m": 0.0882,
+     "view_angle_rad": 0.098,
+     "gray_mae": 20.301,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_b_00080",
+     "other_split": "train",
+     "distance_m": 0.1946,
+     "view_angle_rad": 0.0598,
+     "gray_mae": 18.136,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00024",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00026",
+     "other_split": "test",
+     "distance_m": 0.576,
+     "view_angle_rad": 0.1639,
+     "gray_mae": 14.766,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00048",
+     "other_split": "test",
+     "distance_m": 0.5321,
+     "view_angle_rad": 0.065,
+     "gray_mae": 12.609,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00025",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00120",
+     "other_split": "test",
+     "distance_m": 0.5485,
+     "view_angle_rad": 0.2329,
+     "gray_mae": 4.368,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00027",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00013",
+     "other_split": "val",
+     "distance_m": 0.9925,
+     "view_angle_rad": 0.0411,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00028",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00105",
+     "other_split": "val",
+     "distance_m": 0.2816,
+     "view_angle_rad": 0.2089,
+     "gray_mae": 5.683,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00031",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00091",
+     "other_split": "val",
+     "distance_m": 0.3776,
+     "view_angle_rad": 0.1625,
+     "gray_mae": 5.505,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00082",
+     "other_split": "val",
+     "distance_m": 0.2867,
+     "view_angle_rad": 0.0164,
+     "gray_mae": 3.707,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00033",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00007",
+     "other_split": "val",
+     "distance_m": 0.4268,
+     "view_angle_rad": 0.0267,
+     "gray_mae": 14.011,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00035",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00047",
+     "other_split": "test",
+     "distance_m": 0.4981,
+     "view_angle_rad": 0.1252,
+     "gray_mae": 22.817,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00036",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00000",
+     "other_split": "test",
+     "distance_m": 0.1822,
+     "view_angle_rad": 0.1243,
+     "gray_mae": 12.822,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00039",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00000",
+     "other_split": "test",
+     "distance_m": 0.5989,
+     "view_angle_rad": 0.2082,
+     "gray_mae": 12.479,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00040",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00082",
+     "other_split": "val",
+     "distance_m": 0.4024,
+     "view_angle_rad": 0.1554,
+     "gray_mae": 4.094,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00043",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00079",
+     "other_split": "val",
+     "distance_m": 0.8577,
+     "view_angle_rad": 0.0547,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_b_00010",
+     "other_split": "train",
+     "distance_m": 0.1306,
+     "view_angle_rad": 0.095,
+     "gray_mae": 3.522,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00048",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00051",
+     "other_split": "test",
+     "distance_m": 0.3385,
+     "view_angle_rad": 0.2485,
+     "gray_mae": 14.952,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00049",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00079",
+     "other_split": "val",
+     "distance_m": 0.7677,
+     "view_angle_rad": 0.0631,
+     "gray_mae": 3.31,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00118",
+     "other_split": "val",
+     "distance_m": 0.4812,
+     "view_angle_rad": 0.2291,
+     "gray_mae": 4.215,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00051",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00107",
+     "other_split": "test",
+     "distance_m": 0.4747,
+     "view_angle_rad": 0.1206,
+     "gray_mae": 15.834,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00052",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00105",
+     "other_split": "val",
+     "distance_m": 0.5783,
+     "view_angle_rad": 0.1911,
+     "gray_mae": 5.942,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00053",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00045",
+     "other_split": "test",
+     "distance_m": 0.4247,
+     "view_angle_rad": 0.2413,
+     "gray_mae": 19.309,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00092",
+     "other_split": "val",
+     "distance_m": 0.3554,
+     "view_angle_rad": 0.1209,
+     "gray_mae": 24.081,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00055",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00030",
+     "other_split": "test",
+     "distance_m": 0.7509,
+     "view_angle_rad": 0.1822,
+     "gray_mae": 4.211,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00056",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.6546,
+     "view_angle_rad": 0.0069,
+     "gray_mae": 15.395,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00058",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00082",
+     "other_split": "val",
+     "distance_m": 0.5161,
+     "view_angle_rad": 0.0797,
+     "gray_mae": 3.279,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00059",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.5741,
+     "view_angle_rad": 0.0807,
+     "gray_mae": 16.585,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00062",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00089",
+     "other_split": "val",
+     "distance_m": 0.5102,
+     "view_angle_rad": 0.1348,
+     "gray_mae": 22.038,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00064",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00001",
+     "other_split": "test",
+     "distance_m": 0.6085,
+     "view_angle_rad": 0.0882,
+     "gray_mae": 4.0,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00070",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00082",
+     "other_split": "val",
+     "distance_m": 0.5845,
+     "view_angle_rad": 0.043,
+     "gray_mae": 4.44,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00075",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00013",
+     "other_split": "val",
+     "distance_m": 0.16,
+     "view_angle_rad": 0.1533,
+     "gray_mae": 12.23,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00076",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00001",
+     "other_split": "test",
+     "distance_m": 0.361,
+     "view_angle_rad": 0.1123,
+     "gray_mae": 4.003,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00078",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00048",
+     "other_split": "test",
+     "distance_m": 0.5071,
+     "view_angle_rad": 0.1153,
+     "gray_mae": 16.402,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00079",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00033",
+     "other_split": "test",
+     "distance_m": 0.8349,
+     "view_angle_rad": 0.0531,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00080",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.3361,
+     "view_angle_rad": 0.155,
+     "gray_mae": 19.846,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00119",
+     "other_split": "val",
+     "distance_m": 0.2591,
+     "view_angle_rad": 0.1535,
+     "gray_mae": 22.302,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_b_00023",
+     "other_split": "train",
+     "distance_m": 0.1946,
+     "view_angle_rad": 0.0598,
+     "gray_mae": 18.136,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00082",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00102",
+     "other_split": "val",
+     "distance_m": 0.5331,
+     "view_angle_rad": 0.252,
+     "gray_mae": 4.026,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00084",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00003",
+     "other_split": "test",
+     "distance_m": 0.4632,
+     "view_angle_rad": 0.2017,
+     "gray_mae": 10.631,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00087",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00000",
+     "other_split": "test",
+     "distance_m": 0.6577,
+     "view_angle_rad": 0.144,
+     "gray_mae": 14.867,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00091",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00041",
+     "other_split": "test",
+     "distance_m": 0.7684,
+     "view_angle_rad": 0.1506,
+     "gray_mae": 5.306,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00093",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00117",
+     "other_split": "val",
+     "distance_m": 0.5089,
+     "view_angle_rad": 0.1244,
+     "gray_mae": 12.422,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00012",
+     "other_split": "test",
+     "distance_m": 0.3285,
+     "view_angle_rad": 0.2463,
+     "gray_mae": 13.792,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00095",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.931,
+     "view_angle_rad": 0.0451,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00097",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00082",
+     "other_split": "val",
+     "distance_m": 0.2527,
+     "view_angle_rad": 0.1811,
+     "gray_mae": 4.602,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00100",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00010",
+     "other_split": "test",
+     "distance_m": 0.34,
+     "view_angle_rad": 0.1974,
+     "gray_mae": 5.956,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00101",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.5464,
+     "view_angle_rad": 0.2174,
+     "gray_mae": 18.595,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00106",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00004",
+     "other_split": "test",
+     "distance_m": 0.2218,
+     "view_angle_rad": 0.1704,
+     "gray_mae": 4.508,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00113",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00119",
+     "other_split": "val",
+     "distance_m": 0.2387,
+     "view_angle_rad": 0.0714,
+     "gray_mae": 21.092,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00124",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00082",
+     "other_split": "val",
+     "distance_m": 0.7742,
+     "view_angle_rad": 0.1258,
+     "gray_mae": 4.302,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00129",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00120",
+     "other_split": "val",
+     "distance_m": 0.5438,
+     "view_angle_rad": 0.1583,
+     "gray_mae": 15.006,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00130",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00120",
+     "other_split": "test",
+     "distance_m": 0.5277,
+     "view_angle_rad": 0.1661,
+     "gray_mae": 3.801,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00134",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00045",
+     "other_split": "test",
+     "distance_m": 0.4608,
+     "view_angle_rad": 0.0383,
+     "gray_mae": 18.928,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00135",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00090",
+     "other_split": "val",
+     "distance_m": 0.3987,
+     "view_angle_rad": 0.173,
+     "gray_mae": 15.201,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00136",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00129",
+     "other_split": "val",
+     "distance_m": 0.545,
+     "view_angle_rad": 0.1161,
+     "gray_mae": 3.872,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00138",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00127",
+     "other_split": "test",
+     "distance_m": 0.5646,
+     "view_angle_rad": 0.1731,
+     "gray_mae": 13.1,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00001",
+     "other_split": "val",
+     "distance_m": 0.2471,
+     "view_angle_rad": 0.053,
+     "gray_mae": 11.655,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00149",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.4357,
+     "view_angle_rad": 0.1626,
+     "gray_mae": 22.308,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00150",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00081",
+     "other_split": "val",
+     "distance_m": 0.3851,
+     "view_angle_rad": 0.1281,
+     "gray_mae": 12.924,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00152",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00080",
+     "other_split": "val",
+     "distance_m": 0.5981,
+     "view_angle_rad": 0.1837,
+     "gray_mae": 21.886,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00154",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00090",
+     "other_split": "test",
+     "distance_m": 0.7614,
+     "view_angle_rad": 0.2515,
+     "gray_mae": 3.433,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "test_mix_00102",
+     "other_split": "test",
+     "distance_m": 0.5656,
+     "view_angle_rad": 0.0865,
+     "gray_mae": 3.537,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00155",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_b_00074",
+     "other_split": "train",
+     "distance_m": 0.1912,
+     "view_angle_rad": 0.0599,
+     "gray_mae": 16.416,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00158",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.5435,
+     "view_angle_rad": 0.1082,
+     "gray_mae": 19.249,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00159",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00127",
+     "other_split": "test",
+     "distance_m": 0.5693,
+     "view_angle_rad": 0.143,
+     "gray_mae": 15.674,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00235",
+     "other_split": "train",
+     "distance_m": 0.1091,
+     "view_angle_rad": 0.0671,
+     "gray_mae": 14.843,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00163",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00001",
+     "other_split": "test",
+     "distance_m": 0.3768,
+     "view_angle_rad": 0.1773,
+     "gray_mae": 3.853,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_b_00205",
+     "other_split": "train",
+     "distance_m": 0.2206,
+     "view_angle_rad": 0.1819,
+     "gray_mae": 4.943,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00164",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00011",
+     "other_split": "test",
+     "distance_m": 0.6382,
+     "view_angle_rad": 0.1255,
+     "gray_mae": 25.658,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00165",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_b_00105",
+     "other_split": "train",
+     "distance_m": 0.1009,
+     "view_angle_rad": 0.102,
+     "gray_mae": 13.852,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00169",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00004",
+     "other_split": "test",
+     "distance_m": 0.3579,
+     "view_angle_rad": 0.0904,
+     "gray_mae": 3.787,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00170",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.5661,
+     "view_angle_rad": 0.1666,
+     "gray_mae": 23.804,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00172",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00105",
+     "other_split": "val",
+     "distance_m": 0.4707,
+     "view_angle_rad": 0.1032,
+     "gray_mae": 6.67,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_b_00232",
+     "other_split": "train",
+     "distance_m": 0.2176,
+     "view_angle_rad": 0.1496,
+     "gray_mae": 4.901,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00174",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00000",
+     "other_split": "test",
+     "distance_m": 0.5938,
+     "view_angle_rad": 0.1972,
+     "gray_mae": 11.098,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00176",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00116",
+     "other_split": "val",
+     "distance_m": 0.416,
+     "view_angle_rad": 0.2211,
+     "gray_mae": 27.878,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00180",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00000",
+     "other_split": "test",
+     "distance_m": 0.2617,
+     "view_angle_rad": 0.1341,
+     "gray_mae": 12.151,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00182",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00080",
+     "other_split": "val",
+     "distance_m": 0.4611,
+     "view_angle_rad": 0.244,
+     "gray_mae": 25.865,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00184",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00001",
+     "other_split": "test",
+     "distance_m": 0.3253,
+     "view_angle_rad": 0.106,
+     "gray_mae": 6.015,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00187",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00105",
+     "other_split": "val",
+     "distance_m": 0.556,
+     "view_angle_rad": 0.1659,
+     "gray_mae": 7.445,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_b_00037",
+     "other_split": "train",
+     "distance_m": 0.2253,
+     "view_angle_rad": 0.0926,
+     "gray_mae": 3.751,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00190",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00002",
+     "other_split": "val",
+     "distance_m": 0.7043,
+     "view_angle_rad": 0.2189,
+     "gray_mae": 3.77,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "val_mix_00079",
+     "other_split": "val",
+     "distance_m": 0.669,
+     "view_angle_rad": 0.2147,
+     "gray_mae": 4.947,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00191",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00047",
+     "other_split": "test",
+     "distance_m": 0.3812,
+     "view_angle_rad": 0.197,
+     "gray_mae": 25.998,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00196",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00004",
+     "other_split": "test",
+     "distance_m": 0.6755,
+     "view_angle_rad": 0.2099,
+     "gray_mae": 4.12,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00200",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00116",
+     "other_split": "val",
+     "distance_m": 0.2435,
+     "view_angle_rad": 0.0276,
+     "gray_mae": 16.883,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00201",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00090",
+     "other_split": "val",
+     "distance_m": 0.9728,
+     "view_angle_rad": 0.0186,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00203",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00119",
+     "other_split": "val",
+     "distance_m": 0.5341,
+     "view_angle_rad": 0.1558,
+     "gray_mae": 24.288,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00204",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00093",
+     "other_split": "val",
+     "distance_m": 0.4877,
+     "view_angle_rad": 0.0653,
+     "gray_mae": 9.781,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00208",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_b_00205",
+     "other_split": "train",
+     "distance_m": 0.2471,
+     "view_angle_rad": 0.0657,
+     "gray_mae": 3.568,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00209",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00116",
+     "other_split": "val",
+     "distance_m": 0.4388,
+     "view_angle_rad": 0.1721,
+     "gray_mae": 24.048,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00217",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00082",
+     "other_split": "val",
+     "distance_m": 0.519,
+     "view_angle_rad": 0.1914,
+     "gray_mae": 4.324,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00218",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00045",
+     "other_split": "test",
+     "distance_m": 0.4868,
+     "view_angle_rad": 0.1208,
+     "gray_mae": 20.028,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00221",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00092",
+     "other_split": "val",
+     "distance_m": 0.2373,
+     "view_angle_rad": 0.1911,
+     "gray_mae": 28.819,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00224",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00116",
+     "other_split": "val",
+     "distance_m": 0.5699,
+     "view_angle_rad": 0.0854,
+     "gray_mae": 23.599,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00228",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00000",
+     "other_split": "test",
+     "distance_m": 0.5009,
+     "view_angle_rad": 0.1722,
+     "gray_mae": 15.29,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00230",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00089",
+     "other_split": "val",
+     "distance_m": 0.2713,
+     "view_angle_rad": 0.1517,
+     "gray_mae": 20.042,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00232",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00105",
+     "other_split": "val",
+     "distance_m": 0.5413,
+     "view_angle_rad": 0.1867,
+     "gray_mae": 6.926,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_b_00172",
+     "other_split": "train",
+     "distance_m": 0.2176,
+     "view_angle_rad": 0.1496,
+     "gray_mae": 4.901,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00234",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00000",
+     "other_split": "test",
+     "distance_m": 0.4744,
+     "view_angle_rad": 0.1328,
+     "gray_mae": 12.96,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_aimed_b_00239",
+   "split": "train",
+   "session": "train_aimed_b",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00083",
+     "other_split": "val",
+     "distance_m": 0.3951,
+     "view_angle_rad": 0.153,
+     "gray_mae": 20.446,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00018",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00087",
+     "other_split": "val",
+     "distance_m": 0.5809,
+     "view_angle_rad": 0.1941,
+     "gray_mae": 18.807,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00022",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00075",
+     "other_split": "test",
+     "distance_m": 0.7583,
+     "view_angle_rad": 0.2437,
+     "gray_mae": 5.998,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00027",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00105",
+     "other_split": "test",
+     "distance_m": 0.275,
+     "view_angle_rad": 0.1821,
+     "gray_mae": 6.177,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00029",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00037",
+     "other_split": "test",
+     "distance_m": 0.5329,
+     "view_angle_rad": 0.1869,
+     "gray_mae": 22.355,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00069",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00027",
+     "other_split": "test",
+     "distance_m": 0.6991,
+     "view_angle_rad": 0.2171,
+     "gray_mae": 5.18,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00080",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00074",
+     "other_split": "test",
+     "distance_m": 0.647,
+     "view_angle_rad": 0.0785,
+     "gray_mae": 17.492,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00081",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00048",
+     "other_split": "val",
+     "distance_m": 0.4091,
+     "view_angle_rad": 0.245,
+     "gray_mae": 31.327,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00090",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00049",
+     "other_split": "val",
+     "distance_m": 0.5616,
+     "view_angle_rad": 0.2457,
+     "gray_mae": 18.726,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00104",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00028",
+     "other_split": "val",
+     "distance_m": 0.5585,
+     "view_angle_rad": 0.0869,
+     "gray_mae": 14.095,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00119",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00124",
+     "other_split": "val",
+     "distance_m": 0.9901,
+     "view_angle_rad": 0.0304,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00127",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00095",
+     "other_split": "test",
+     "distance_m": 0.2686,
+     "view_angle_rad": 0.2061,
+     "gray_mae": 20.596,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00135",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00106",
+     "other_split": "val",
+     "distance_m": 0.6349,
+     "view_angle_rad": 0.0997,
+     "gray_mae": 23.537,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00137",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00075",
+     "other_split": "test",
+     "distance_m": 0.7351,
+     "view_angle_rad": 0.0851,
+     "gray_mae": 3.79,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00141",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00047",
+     "other_split": "val",
+     "distance_m": 0.7393,
+     "view_angle_rad": 0.245,
+     "gray_mae": 5.115,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_hard_bg_00145",
+   "split": "train",
+   "session": "train_hard_bg",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00075",
+     "other_split": "test",
+     "distance_m": 0.3673,
+     "view_angle_rad": 0.0626,
+     "gray_mae": 3.574,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00004",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00040",
+     "other_split": "test",
+     "distance_m": 0.5683,
+     "view_angle_rad": 0.0971,
+     "gray_mae": 14.488,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00073",
+     "other_split": "val",
+     "distance_m": 0.2903,
+     "view_angle_rad": 0.0841,
+     "gray_mae": 25.822,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00014",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00087",
+     "other_split": "test",
+     "distance_m": 0.7854,
+     "view_angle_rad": 0.1947,
+     "gray_mae": 5.299,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00019",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00003",
+     "other_split": "test",
+     "distance_m": 0.3723,
+     "view_angle_rad": 0.041,
+     "gray_mae": 10.92,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00107",
+     "other_split": "test",
+     "distance_m": 0.3219,
+     "view_angle_rad": 0.1003,
+     "gray_mae": 10.855,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00031",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00119",
+     "other_split": "test",
+     "distance_m": 0.5634,
+     "view_angle_rad": 0.1666,
+     "gray_mae": 13.657,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00029",
+     "other_split": "test",
+     "distance_m": 0.3972,
+     "view_angle_rad": 0.0678,
+     "gray_mae": 10.855,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00034",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00051",
+     "other_split": "test",
+     "distance_m": 0.6693,
+     "view_angle_rad": 0.0421,
+     "gray_mae": 11.45,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00006",
+     "other_split": "test",
+     "distance_m": 0.5568,
+     "view_angle_rad": 0.1232,
+     "gray_mae": 8.865,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00038",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00099",
+     "other_split": "test",
+     "distance_m": 0.4559,
+     "view_angle_rad": 0.271,
+     "gray_mae": 4.222,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00042",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00103",
+     "other_split": "val",
+     "distance_m": 0.395,
+     "view_angle_rad": 0.0785,
+     "gray_mae": 20.748,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00047",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00049",
+     "other_split": "test",
+     "distance_m": 0.7057,
+     "view_angle_rad": 0.1315,
+     "gray_mae": 3.502,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "test_mix_00063",
+     "other_split": "test",
+     "distance_m": 0.627,
+     "view_angle_rad": 0.0743,
+     "gray_mae": 3.815,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00087",
+     "other_split": "test",
+     "distance_m": 0.6258,
+     "view_angle_rad": 0.1185,
+     "gray_mae": 3.879,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00111",
+     "other_split": "val",
+     "distance_m": 0.4159,
+     "view_angle_rad": 0.1143,
+     "gray_mae": 3.468,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00054",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00061",
+     "other_split": "test",
+     "distance_m": 0.3366,
+     "view_angle_rad": 0.1937,
+     "gray_mae": 21.837,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00057",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00091",
+     "other_split": "test",
+     "distance_m": 0.3188,
+     "view_angle_rad": 0.0851,
+     "gray_mae": 18.027,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00075",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00082",
+     "other_split": "test",
+     "distance_m": 0.4571,
+     "view_angle_rad": 0.0919,
+     "gray_mae": 20.025,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00077",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00126",
+     "other_split": "val",
+     "distance_m": 0.6965,
+     "view_angle_rad": 0.0676,
+     "gray_mae": 4.608,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00057",
+     "other_split": "test",
+     "distance_m": 0.3756,
+     "view_angle_rad": 0.16,
+     "gray_mae": 3.564,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00080",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00053",
+     "other_split": "val",
+     "distance_m": 0.5453,
+     "view_angle_rad": 0.0922,
+     "gray_mae": 4.447,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00081",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00109",
+     "other_split": "test",
+     "distance_m": 0.9484,
+     "view_angle_rad": 0.0466,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00093",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00057",
+     "other_split": "val",
+     "distance_m": 0.1132,
+     "view_angle_rad": 0.1811,
+     "gray_mae": 27.83,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00118",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00048",
+     "other_split": "test",
+     "distance_m": 0.4088,
+     "view_angle_rad": 0.0416,
+     "gray_mae": 12.52,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00124",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00001",
+     "other_split": "val",
+     "distance_m": 0.8488,
+     "view_angle_rad": 0.0253,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00127",
+     "other_split": "test",
+     "distance_m": 0.5539,
+     "view_angle_rad": 0.15,
+     "gray_mae": 13.607,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00003",
+     "other_split": "test",
+     "distance_m": 0.5326,
+     "view_angle_rad": 0.1616,
+     "gray_mae": 14.547,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00107",
+     "other_split": "test",
+     "distance_m": 0.4259,
+     "view_angle_rad": 0.0906,
+     "gray_mae": 13.921,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00131",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00108",
+     "other_split": "test",
+     "distance_m": 0.7494,
+     "view_angle_rad": 0.2264,
+     "gray_mae": 3.784,
+     "reasons": [
+      "near_view"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00147",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00019",
+     "other_split": "test",
+     "distance_m": 0.6774,
+     "view_angle_rad": 0.127,
+     "gray_mae": 19.728,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00075",
+     "other_split": "val",
+     "distance_m": 0.3939,
+     "view_angle_rad": 0.0123,
+     "gray_mae": 17.93,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00051",
+     "other_split": "val",
+     "distance_m": 0.1888,
+     "view_angle_rad": 0.2163,
+     "gray_mae": 21.106,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00153",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00121",
+     "other_split": "test",
+     "distance_m": 0.5345,
+     "view_angle_rad": 0.1272,
+     "gray_mae": 19.293,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "train_roam_00157",
+   "split": "train",
+   "session": "train_roam",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "val_mix_00104",
+     "other_split": "val",
+     "distance_m": 0.9817,
+     "view_angle_rad": 0.0346,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00004",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00012",
+     "other_split": "test",
+     "distance_m": 0.5732,
+     "view_angle_rad": 0.2153,
+     "gray_mae": 12.821,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00022",
+     "other_split": "train",
+     "distance_m": 0.4422,
+     "view_angle_rad": 0.1165,
+     "gray_mae": 10.632,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00169",
+     "other_split": "train",
+     "distance_m": 0.3972,
+     "view_angle_rad": 0.0801,
+     "gray_mae": 14.242,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00154",
+     "other_split": "train",
+     "distance_m": 0.1633,
+     "view_angle_rad": 0.1725,
+     "gray_mae": 12.505,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00024",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_a_00078",
+     "other_split": "train",
+     "distance_m": 0.5439,
+     "view_angle_rad": 0.063,
+     "gray_mae": 15.679,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00159",
+     "other_split": "train",
+     "distance_m": 0.5144,
+     "view_angle_rad": 0.0999,
+     "gray_mae": 15.867,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00042",
+     "other_split": "test",
+     "distance_m": 0.3978,
+     "view_angle_rad": 0.2183,
+     "gray_mae": 19.93,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00099",
+     "other_split": "train",
+     "distance_m": 0.2551,
+     "view_angle_rad": 0.1922,
+     "gray_mae": 19.771,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00030",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_a_00186",
+     "other_split": "train",
+     "distance_m": 0.7065,
+     "view_angle_rad": 0.0599,
+     "gray_mae": 20.284,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00088",
+     "other_split": "test",
+     "distance_m": 0.6775,
+     "view_angle_rad": 0.1491,
+     "gray_mae": 21.925,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00003",
+     "other_split": "train",
+     "distance_m": 0.4768,
+     "view_angle_rad": 0.124,
+     "gray_mae": 22.04,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00192",
+     "other_split": "train",
+     "distance_m": 0.2583,
+     "view_angle_rad": 0.1543,
+     "gray_mae": 23.468,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00050",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "intra_duplicate",
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00128",
+     "other_split": "test",
+     "distance_m": 0.758,
+     "view_angle_rad": 0.2979,
+     "gray_mae": 5.007,
+     "reasons": [
+      "near_view"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00215",
+     "other_split": "train",
+     "distance_m": 0.3755,
+     "view_angle_rad": 0.2065,
+     "gray_mae": 6.422,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00068",
+     "other_split": "train",
+     "distance_m": 0.2871,
+     "view_angle_rad": 0.1625,
+     "gray_mae": 4.579,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "val_mix_00071",
+     "other_split": "val",
+     "distance_m": 0.2492,
+     "view_angle_rad": 0.0795,
+     "gray_mae": 4.599,
+     "reasons": [
+      "intra_duplicate"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00052",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00012",
+     "other_split": "test",
+     "distance_m": 0.9048,
+     "view_angle_rad": 0.0523,
+     "gray_mae": 999.0,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00064",
+     "other_split": "train",
+     "distance_m": 0.1957,
+     "view_angle_rad": 0.0992,
+     "gray_mae": 11.272,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00063",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_a_00258",
+     "other_split": "train",
+     "distance_m": 0.6493,
+     "view_angle_rad": 0.126,
+     "gray_mae": 23.737,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00180",
+     "other_split": "train",
+     "distance_m": 0.488,
+     "view_angle_rad": 0.1732,
+     "gray_mae": 21.893,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00126",
+     "other_split": "test",
+     "distance_m": 0.4314,
+     "view_angle_rad": 0.1724,
+     "gray_mae": 22.116,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00090",
+     "other_split": "train",
+     "distance_m": 0.334,
+     "view_angle_rad": 0.165,
+     "gray_mae": 27.841,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00045",
+     "other_split": "train",
+     "distance_m": 0.3215,
+     "view_angle_rad": 0.1587,
+     "gray_mae": 25.686,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00072",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_a_00126",
+     "other_split": "train",
+     "distance_m": 0.5361,
+     "view_angle_rad": 0.0513,
+     "gray_mae": 18.456,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00058",
+     "other_split": "test",
+     "distance_m": 0.4228,
+     "view_angle_rad": 0.026,
+     "gray_mae": 17.243,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00021",
+     "other_split": "train",
+     "distance_m": 0.3785,
+     "view_angle_rad": 0.1213,
+     "gray_mae": 19.929,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00073",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00040",
+     "other_split": "test",
+     "distance_m": 0.7825,
+     "view_angle_rad": 0.0132,
+     "gray_mae": 20.414,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00232",
+     "other_split": "train",
+     "distance_m": 0.6247,
+     "view_angle_rad": 0.1179,
+     "gray_mae": 22.398,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_roam_00004",
+     "other_split": "train",
+     "distance_m": 0.2903,
+     "view_angle_rad": 0.0841,
+     "gray_mae": 25.822,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00075",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "train_aimed_a_00249",
+     "other_split": "train",
+     "distance_m": 0.6897,
+     "view_angle_rad": 0.0702,
+     "gray_mae": 16.814,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00042",
+     "other_split": "test",
+     "distance_m": 0.6302,
+     "view_angle_rad": 0.1494,
+     "gray_mae": 21.976,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_aimed_a_00078",
+     "other_split": "train",
+     "distance_m": 0.3975,
+     "view_angle_rad": 0.169,
+     "gray_mae": 17.751,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_roam_00147",
+     "other_split": "train",
+     "distance_m": 0.3939,
+     "view_angle_rad": 0.0123,
+     "gray_mae": 17.93,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00110",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00116",
+     "other_split": "test",
+     "distance_m": 0.6819,
+     "view_angle_rad": 0.1441,
+     "gray_mae": 14.436,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00111",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose",
+    "near_view"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00049",
+     "other_split": "test",
+     "distance_m": 0.5867,
+     "view_angle_rad": 0.018,
+     "gray_mae": 3.243,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00087",
+     "other_split": "test",
+     "distance_m": 0.5074,
+     "view_angle_rad": 0.1864,
+     "gray_mae": 3.445,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    },
+    {
+     "other": "train_roam_00047",
+     "other_split": "train",
+     "distance_m": 0.4159,
+     "view_angle_rad": 0.1143,
+     "gray_mae": 3.468,
+     "reasons": [
+      "near_view",
+      "near_pose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "val_mix_00128",
+   "split": "val",
+   "session": "val_mix",
+   "reasons": [
+    "near_pose"
+   ],
+   "matched": [
+    {
+     "other": "test_mix_00023",
+     "other_split": "test",
+     "distance_m": 0.5245,
+     "view_angle_rad": 0.2344,
+     "gray_mae": 17.231,
+     "reasons": [
+      "near_pose"
+     ]
+    },
+    {
+     "other": "test_mix_00080",
+     "other_split": "test",
+     "distance_m": 0.4313,
+     "view_angle_rad": 0.1666,
+     "gray_mae": 11.699,
+     "reasons": [
+      "near_pose"
+     ]
+    }
+   ]
+  }
+ ]
+}

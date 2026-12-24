@@ -1,0 +1,16 @@
+# Python 3.12；torch/torchvision 请优先用 cu128 索引安装（见 README 9.3）
+torch==2.9.1+cu128
+torchvision==0.24.1+cu128
+ultralytics==8.3.253
+numpy==1.26.4
+opencv-python==4.10.0.84
+Pillow==11.0.0
+matplotlib==3.9.2
+polars==2.2.0
+pandas==2.2.3
+PyYAML==6.0.2
+psutil==6.1.0
+tqdm==4.67.1
+scipy==1.14.1
+seaborn==0.13.2
+ultralytics-thop==2.2.6

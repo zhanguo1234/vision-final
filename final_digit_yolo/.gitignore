@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.cache
+.venv*/
+_work/
+node_modules/
+*.log
+# v2/v3 门框训练评估的原始日志作为指标溯源证据保留
+!optional_gate/reports/legacy_runs/*.log
+
+# 105MB 的本地合并版超过 GitHub 单文件限制；5 个分段与原始视频均已入库
+videos/inference_final/all_five_full.mp4

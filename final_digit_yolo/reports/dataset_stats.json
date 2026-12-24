@@ -1,0 +1,2770 @@
+{
+ "totals": {
+  "images": 910,
+  "boxes": 1257
+ },
+ "splits": {
+  "train": {
+   "images": 538,
+   "boxes": 741,
+   "multi_digit_frames": 185,
+   "per_class": {
+    "0": 75,
+    "1": 79,
+    "2": 77,
+    "3": 67,
+    "4": 81,
+    "5": 68,
+    "6": 79,
+    "7": 68,
+    "8": 74,
+    "9": 73
+   },
+   "sessions": {
+    "tr_a": 71,
+    "tr_b": 86,
+    "tr_c": 37,
+    "tr_d": 20,
+    "tr_e": 40,
+    "tr_f": 20,
+    "tr_g": 29,
+    "tr_h": 18,
+    "tr_i": 41,
+    "tr_j": 47,
+    "tr_k": 67,
+    "tr_l": 62
+   }
+  },
+  "val": {
+   "images": 190,
+   "boxes": 267,
+   "multi_digit_frames": 66,
+   "per_class": {
+    "0": 25,
+    "1": 26,
+    "2": 30,
+    "3": 25,
+    "4": 23,
+    "5": 28,
+    "6": 26,
+    "7": 31,
+    "8": 26,
+    "9": 27
+   },
+   "sessions": {
+    "val_a": 96,
+    "val_b": 94
+   }
+  },
+  "test": {
+   "images": 182,
+   "boxes": 249,
+   "multi_digit_frames": 60,
+   "per_class": {
+    "0": 28,
+    "1": 25,
+    "2": 26,
+    "3": 25,
+    "4": 26,
+    "5": 20,
+    "6": 25,
+    "7": 25,
+    "8": 24,
+    "9": 25
+   },
+   "sessions": {
+    "test_a": 91,
+    "test_b": 91
+   }
+  }
+ },
+ "sessions": {
+  "tr_a": {
+   "split": "train",
+   "water": "training",
+   "order": [
+    3,
+    7,
+    1,
+    6,
+    0,
+    8,
+    4,
+    9,
+    2,
+    5
+   ],
+   "images": 71,
+   "boxes": 91,
+   "per_class": {
+    "0": 8,
+    "1": 12,
+    "2": 9,
+    "3": 4,
+    "4": 10,
+    "5": 10,
+    "6": 13,
+    "7": 6,
+    "8": 10,
+    "9": 9
+   }
+  },
+  "tr_b": {
+   "split": "train",
+   "water": "clear",
+   "order": [
+    0,
+    4,
+    8,
+    2,
+    6,
+    1,
+    9,
+    5,
+    3,
+    7
+   ],
+   "images": 86,
+   "boxes": 120,
+   "per_class": {
+    "0": 8,
+    "1": 15,
+    "2": 15,
+    "3": 12,
+    "4": 10,
+    "5": 9,
+    "6": 16,
+    "7": 9,
+    "8": 13,
+    "9": 13
+   }
+  },
+  "tr_c": {
+   "split": "train",
+   "water": "green",
+   "order": [
+    9,
+    2,
+    5,
+    0,
+    7,
+    3,
+    6,
+    1,
+    8,
+    4
+   ],
+   "images": 37,
+   "boxes": 48,
+   "per_class": {
+    "0": 3,
+    "1": 5,
+    "2": 4,
+    "3": 2,
+    "4": 5,
+    "5": 6,
+    "6": 5,
+    "7": 4,
+    "8": 7,
+    "9": 7
+   }
+  },
+  "tr_d": {
+   "split": "train",
+   "water": "overcast",
+   "order": [
+    6,
+    1,
+    9,
+    3,
+    5,
+    8,
+    0,
+    4,
+    7,
+    2
+   ],
+   "images": 20,
+   "boxes": 39,
+   "per_class": {
+    "0": 7,
+    "1": 0,
+    "2": 4,
+    "3": 5,
+    "4": 6,
+    "5": 3,
+    "6": 1,
+    "7": 6,
+    "8": 5,
+    "9": 2
+   }
+  },
+  "val_a": {
+   "split": "val",
+   "water": "training",
+   "order": [
+    4,
+    9,
+    2,
+    7,
+    1,
+    5,
+    8,
+    0,
+    6,
+    3
+   ],
+   "images": 96,
+   "boxes": 137,
+   "per_class": {
+    "0": 14,
+    "1": 16,
+    "2": 16,
+    "3": 11,
+    "4": 9,
+    "5": 15,
+    "6": 12,
+    "7": 16,
+    "8": 14,
+    "9": 14
+   }
+  },
+  "val_b": {
+   "split": "val",
+   "water": "green",
+   "order": [
+    1,
+    6,
+    3,
+    9,
+    0,
+    7,
+    2,
+    5,
+    4,
+    8
+   ],
+   "images": 94,
+   "boxes": 130,
+   "per_class": {
+    "0": 11,
+    "1": 10,
+    "2": 14,
+    "3": 14,
+    "4": 14,
+    "5": 13,
+    "6": 14,
+    "7": 15,
+    "8": 12,
+    "9": 13
+   }
+  },
+  "test_a": {
+   "split": "test",
+   "water": "clear",
+   "order": [
+    8,
+    3,
+    6,
+    0,
+    9,
+    4,
+    1,
+    7,
+    2,
+    5
+   ],
+   "images": 91,
+   "boxes": 124,
+   "per_class": {
+    "0": 13,
+    "1": 14,
+    "2": 12,
+    "3": 14,
+    "4": 13,
+    "5": 10,
+    "6": 13,
+    "7": 14,
+    "8": 9,
+    "9": 12
+   }
+  },
+  "test_b": {
+   "split": "test",
+   "water": "overcast",
+   "order": [
+    5,
+    0,
+    8,
+    2,
+    4,
+    9,
+    7,
+    3,
+    6,
+    1
+   ],
+   "images": 91,
+   "boxes": 125,
+   "per_class": {
+    "0": 15,
+    "1": 11,
+    "2": 14,
+    "3": 11,
+    "4": 13,
+    "5": 10,
+    "6": 12,
+    "7": 11,
+    "8": 15,
+    "9": 13
+   }
+  },
+  "tr_e": {
+   "split": "train",
+   "water": "green",
+   "order": [
+    2,
+    6,
+    9,
+    4,
+    0,
+    8,
+    5,
+    1,
+    7,
+    3
+   ],
+   "images": 40,
+   "boxes": 55,
+   "per_class": {
+    "0": 6,
+    "1": 9,
+    "2": 5,
+    "3": 3,
+    "4": 6,
+    "5": 6,
+    "6": 1,
+    "7": 7,
+    "8": 5,
+    "9": 7
+   }
+  },
+  "tr_f": {
+   "split": "train",
+   "water": "overcast",
+   "order": [
+    9,
+    5,
+    1,
+    7,
+    8,
+    2,
+    4,
+    6,
+    3,
+    0
+   ],
+   "images": 20,
+   "boxes": 33,
+   "per_class": {
+    "0": 3,
+    "1": 5,
+    "2": 4,
+    "3": 4,
+    "4": 5,
+    "5": 2,
+    "6": 3,
+    "7": 5,
+    "8": 1,
+    "9": 1
+   }
+  },
+  "tr_g": {
+   "split": "train",
+   "water": "green",
+   "order": [
+    4,
+    8,
+    0,
+    6,
+    3,
+    9,
+    1,
+    5,
+    2,
+    7
+   ],
+   "images": 29,
+   "boxes": 42,
+   "per_class": {
+    "0": 7,
+    "1": 1,
+    "2": 6,
+    "3": 5,
+    "4": 2,
+    "5": 4,
+    "6": 5,
+    "7": 5,
+    "8": 3,
+    "9": 4
+   }
+  },
+  "tr_h": {
+   "split": "train",
+   "water": "overcast",
+   "order": [
+    0,
+    3,
+    7,
+    2,
+    6,
+    1,
+    8,
+    4,
+    9,
+    5
+   ],
+   "images": 18,
+   "boxes": 33,
+   "per_class": {
+    "0": 2,
+    "1": 2,
+    "2": 3,
+    "3": 1,
+    "4": 6,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 5,
+    "9": 5
+   }
+  },
+  "tr_i": {
+   "split": "train",
+   "water": "overcast",
+   "order": [
+    8,
+    2,
+    6,
+    0,
+    9,
+    4,
+    7,
+    1,
+    5,
+    3
+   ],
+   "images": 41,
+   "boxes": 54,
+   "per_class": {
+    "0": 4,
+    "1": 5,
+    "2": 5,
+    "3": 7,
+    "4": 6,
+    "5": 9,
+    "6": 8,
+    "7": 3,
+    "8": 1,
+    "9": 6
+   }
+  },
+  "tr_j": {
+   "split": "train",
+   "water": "overcast",
+   "order": [
+    3,
+    7,
+    0,
+    5,
+    1,
+    9,
+    6,
+    2,
+    8,
+    4
+   ],
+   "images": 47,
+   "boxes": 70,
+   "per_class": {
+    "0": 8,
+    "1": 9,
+    "2": 4,
+    "3": 7,
+    "4": 7,
+    "5": 7,
+    "6": 8,
+    "7": 5,
+    "8": 8,
+    "9": 7
+   }
+  },
+  "tr_k": {
+   "split": "train",
+   "water": "green",
+   "order": [
+    6,
+    0,
+    4,
+    8,
+    2,
+    7,
+    9,
+    3,
+    1,
+    5
+   ],
+   "images": 67,
+   "boxes": 82,
+   "per_class": {
+    "0": 11,
+    "1": 9,
+    "2": 7,
+    "3": 8,
+    "4": 9,
+    "5": 5,
+    "6": 8,
+    "7": 8,
+    "8": 7,
+    "9": 10
+   }
+  },
+  "tr_l": {
+   "split": "train",
+   "water": "green",
+   "order": [
+    5,
+    9,
+    1,
+    3,
+    8,
+    6,
+    0,
+    4,
+    2,
+    7
+   ],
+   "images": 62,
+   "boxes": 74,
+   "per_class": {
+    "0": 8,
+    "1": 7,
+    "2": 11,
+    "3": 9,
+    "4": 9,
+    "5": 4,
+    "6": 8,
+    "7": 7,
+    "8": 9,
+    "9": 2
+   }
+  }
+ },
+ "box_size_px": {
+  "0": {
+   "count": 128,
+   "w_min_median_max": [
+    12.7,
+    31.7,
+    100.6
+   ],
+   "h_min_median_max": [
+    17.4,
+    43.7,
+    120.7
+   ]
+  },
+  "1": {
+   "count": 130,
+   "w_min_median_max": [
+    10.3,
+    25.2,
+    67.5
+   ],
+   "h_min_median_max": [
+    15.2,
+    42.7,
+    114.7
+   ]
+  },
+  "2": {
+   "count": 133,
+   "w_min_median_max": [
+    12.2,
+    31.5,
+    84.1
+   ],
+   "h_min_median_max": [
+    18.3,
+    40.6,
+    100.5
+   ]
+  },
+  "3": {
+   "count": 117,
+   "w_min_median_max": [
+    12.9,
+    32.3,
+    84.7
+   ],
+   "h_min_median_max": [
+    17.4,
+    42.8,
+    118.6
+   ]
+  },
+  "4": {
+   "count": 130,
+   "w_min_median_max": [
+    15.3,
+    33.9,
+    99.8
+   ],
+   "h_min_median_max": [
+    18.2,
+    43.6,
+    109.7
+   ]
+  },
+  "5": {
+   "count": 116,
+   "w_min_median_max": [
+    14.4,
+    33.8,
+    75.1
+   ],
+   "h_min_median_max": [
+    17.3,
+    44.5,
+    95.7
+   ]
+  },
+  "6": {
+   "count": 130,
+   "w_min_median_max": [
+    14.9,
+    33.3,
+    105.2
+   ],
+   "h_min_median_max": [
+    20.2,
+    48.7,
+    112.0
+   ]
+  },
+  "7": {
+   "count": 124,
+   "w_min_median_max": [
+    10.9,
+    31.7,
+    100.5
+   ],
+   "h_min_median_max": [
+    16.9,
+    41.5,
+    100.4
+   ]
+  },
+  "8": {
+   "count": 124,
+   "w_min_median_max": [
+    12.3,
+    31.5,
+    79.7
+   ],
+   "h_min_median_max": [
+    17.4,
+    42.6,
+    109.5
+   ]
+  },
+  "9": {
+   "count": 125,
+   "w_min_median_max": [
+    11.8,
+    32.2,
+    94.0
+   ],
+   "h_min_median_max": [
+    18.1,
+    50.0,
+    116.1
+   ]
+  }
+ },
+ "duplicates": {
+  "sha256": [],
+  "near_dhash_le4": [
+   {
+    "a": [
+     "train",
+     "tr_a_0004"
+    ],
+    "b": [
+     "val",
+     "val_b_0004"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0004"
+    ],
+    "b": [
+     "test",
+     "test_b_0032"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0017"
+    ],
+    "b": [
+     "train",
+     "tr_b_0024"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0018"
+    ],
+    "b": [
+     "train",
+     "tr_c_0059"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0020"
+    ],
+    "b": [
+     "train",
+     "tr_f_0027"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0031"
+    ],
+    "b": [
+     "train",
+     "tr_c_0044"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0065"
+    ],
+    "b": [
+     "train",
+     "tr_e_0010"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0075"
+    ],
+    "b": [
+     "train",
+     "tr_e_0073"
+    ],
+    "hamming": 1
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0075"
+    ],
+    "b": [
+     "train",
+     "tr_g_0076"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0075"
+    ],
+    "b": [
+     "test",
+     "test_a_0075"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0083"
+    ],
+    "b": [
+     "train",
+     "tr_f_0083"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0090"
+    ],
+    "b": [
+     "train",
+     "tr_f_0085"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0090"
+    ],
+    "b": [
+     "train",
+     "tr_g_0086"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0090"
+    ],
+    "b": [
+     "train",
+     "tr_k_0077"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0090"
+    ],
+    "b": [
+     "val",
+     "val_b_0089"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_a_0094"
+    ],
+    "b": [
+     "train",
+     "tr_b_0097"
+    ],
+    "hamming": 1
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0025"
+    ],
+    "b": [
+     "train",
+     "tr_e_0052"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0034"
+    ],
+    "b": [
+     "val",
+     "val_a_0068"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0034"
+    ],
+    "b": [
+     "val",
+     "val_b_0048"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0079"
+    ],
+    "b": [
+     "train",
+     "tr_d_0080"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0079"
+    ],
+    "b": [
+     "train",
+     "tr_f_0079"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0081"
+    ],
+    "b": [
+     "val",
+     "val_b_0079"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0084"
+    ],
+    "b": [
+     "train",
+     "tr_d_0086"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0086"
+    ],
+    "b": [
+     "train",
+     "tr_f_0085"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0086"
+    ],
+    "b": [
+     "train",
+     "tr_g_0086"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0086"
+    ],
+    "b": [
+     "train",
+     "tr_j_0076"
+    ],
+    "hamming": 0
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0086"
+    ],
+    "b": [
+     "train",
+     "tr_k_0077"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0086"
+    ],
+    "b": [
+     "train",
+     "tr_l_0072"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0086"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0088"
+    ],
+    "b": [
+     "train",
+     "tr_h_0086"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0088"
+    ],
+    "b": [
+     "train",
+     "tr_j_0077"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0088"
+    ],
+    "b": [
+     "train",
+     "tr_l_0074"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0089"
+    ],
+    "b": [
+     "val",
+     "val_a_0087"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0092"
+    ],
+    "b": [
+     "val",
+     "val_a_0091"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0092"
+    ],
+    "b": [
+     "val",
+     "val_b_0088"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_b_0092"
+    ],
+    "b": [
+     "test",
+     "test_b_0087"
+    ],
+    "hamming": 1
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0024"
+    ],
+    "b": [
+     "test",
+     "test_a_0003"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0024"
+    ],
+    "b": [
+     "test",
+     "test_b_0066"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0031"
+    ],
+    "b": [
+     "train",
+     "tr_e_0025"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0031"
+    ],
+    "b": [
+     "train",
+     "tr_g_0053"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0034"
+    ],
+    "b": [
+     "test",
+     "test_b_0014"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0037"
+    ],
+    "b": [
+     "val",
+     "val_a_0017"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0054"
+    ],
+    "b": [
+     "train",
+     "tr_g_0027"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0067"
+    ],
+    "b": [
+     "train",
+     "tr_e_0019"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0067"
+    ],
+    "b": [
+     "train",
+     "tr_f_0067"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_c_0082"
+    ],
+    "b": [
+     "train",
+     "tr_g_0082"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0021"
+    ],
+    "b": [
+     "train",
+     "tr_j_0084"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0041"
+    ],
+    "b": [
+     "train",
+     "tr_i_0076"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0045"
+    ],
+    "b": [
+     "test",
+     "test_a_0060"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0076"
+    ],
+    "b": [
+     "train",
+     "tr_h_0076"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0089"
+    ],
+    "b": [
+     "train",
+     "tr_k_0077"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0089"
+    ],
+    "b": [
+     "val",
+     "val_a_0087"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0089"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0093"
+    ],
+    "b": [
+     "train",
+     "tr_f_0088"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0093"
+    ],
+    "b": [
+     "test",
+     "test_a_0087"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_d_0098"
+    ],
+    "b": [
+     "train",
+     "tr_e_0095"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0028"
+    ],
+    "b": [
+     "val",
+     "val_b_0092"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0073"
+    ],
+    "b": [
+     "test",
+     "test_a_0075"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0073"
+    ],
+    "b": [
+     "test",
+     "test_b_0076"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0074"
+    ],
+    "b": [
+     "train",
+     "tr_h_0076"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0086"
+    ],
+    "b": [
+     "train",
+     "tr_f_0085"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0086"
+    ],
+    "b": [
+     "train",
+     "tr_g_0086"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0086"
+    ],
+    "b": [
+     "train",
+     "tr_g_0090"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0086"
+    ],
+    "b": [
+     "train",
+     "tr_h_0086"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0086"
+    ],
+    "b": [
+     "train",
+     "tr_j_0077"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0086"
+    ],
+    "b": [
+     "train",
+     "tr_k_0077"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0086"
+    ],
+    "b": [
+     "train",
+     "tr_k_0080"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0086"
+    ],
+    "b": [
+     "train",
+     "tr_l_0074"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0086"
+    ],
+    "b": [
+     "val",
+     "val_a_0086"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0088"
+    ],
+    "b": [
+     "train",
+     "tr_g_0090"
+    ],
+    "hamming": 1
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0088"
+    ],
+    "b": [
+     "train",
+     "tr_k_0077"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0088"
+    ],
+    "b": [
+     "train",
+     "tr_k_0080"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0088"
+    ],
+    "b": [
+     "val",
+     "val_b_0089"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0088"
+    ],
+    "b": [
+     "test",
+     "test_a_0085"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0094"
+    ],
+    "b": [
+     "train",
+     "tr_f_0094"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_e_0095"
+    ],
+    "b": [
+     "train",
+     "tr_f_0095"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0074"
+    ],
+    "b": [
+     "val",
+     "val_b_0075"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0079"
+    ],
+    "b": [
+     "train",
+     "tr_j_0069"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0082"
+    ],
+    "b": [
+     "train",
+     "tr_j_0073"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0082"
+    ],
+    "b": [
+     "val",
+     "val_a_0083"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0082"
+    ],
+    "b": [
+     "val",
+     "val_b_0081"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0082"
+    ],
+    "b": [
+     "test",
+     "test_a_0083"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "train",
+     "tr_g_0086"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "train",
+     "tr_j_0076"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "train",
+     "tr_k_0077"
+    ],
+    "hamming": 1
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "train",
+     "tr_l_0072"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "val",
+     "val_b_0083"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "val",
+     "val_b_0088"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "val",
+     "val_b_0089"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "test",
+     "test_a_0084"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "test",
+     "test_a_0088"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "test",
+     "test_b_0083"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0085"
+    ],
+    "b": [
+     "test",
+     "test_b_0091"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0088"
+    ],
+    "b": [
+     "test",
+     "test_a_0087"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_f_0091"
+    ],
+    "b": [
+     "test",
+     "test_a_0088"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0076"
+    ],
+    "b": [
+     "val",
+     "val_b_0069"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0086"
+    ],
+    "b": [
+     "train",
+     "tr_i_0076"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0086"
+    ],
+    "b": [
+     "train",
+     "tr_j_0076"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0086"
+    ],
+    "b": [
+     "train",
+     "tr_k_0077"
+    ],
+    "hamming": 1
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0086"
+    ],
+    "b": [
+     "train",
+     "tr_l_0072"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0086"
+    ],
+    "b": [
+     "val",
+     "val_b_0083"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0086"
+    ],
+    "b": [
+     "val",
+     "val_b_0089"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0086"
+    ],
+    "b": [
+     "test",
+     "test_a_0084"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0086"
+    ],
+    "b": [
+     "test",
+     "test_a_0088"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0086"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 1
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0090"
+    ],
+    "b": [
+     "train",
+     "tr_k_0080"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0090"
+    ],
+    "b": [
+     "train",
+     "tr_l_0074"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_g_0090"
+    ],
+    "b": [
+     "test",
+     "test_a_0085"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_h_0086"
+    ],
+    "b": [
+     "train",
+     "tr_j_0077"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_h_0086"
+    ],
+    "b": [
+     "train",
+     "tr_l_0074"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_h_0086"
+    ],
+    "b": [
+     "test",
+     "test_b_0083"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_h_0088"
+    ],
+    "b": [
+     "val",
+     "val_b_0087"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_h_0088"
+    ],
+    "b": [
+     "test",
+     "test_a_0087"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_h_0094"
+    ],
+    "b": [
+     "val",
+     "val_a_0096"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_i_0076"
+    ],
+    "b": [
+     "train",
+     "tr_l_0072"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_i_0076"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_i_0077"
+    ],
+    "b": [
+     "train",
+     "tr_j_0080"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_i_0078"
+    ],
+    "b": [
+     "val",
+     "val_a_0090"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_j_0073"
+    ],
+    "b": [
+     "test",
+     "test_a_0083"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_j_0076"
+    ],
+    "b": [
+     "train",
+     "tr_k_0077"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_j_0076"
+    ],
+    "b": [
+     "train",
+     "tr_l_0072"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_j_0076"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0024"
+    ],
+    "b": [
+     "test",
+     "test_a_0052"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "train",
+     "tr_l_0072"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "val",
+     "val_a_0092"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "val",
+     "val_b_0007"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "val",
+     "val_b_0083"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "val",
+     "val_b_0087"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "val",
+     "val_b_0089"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "test",
+     "test_a_0084"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "test",
+     "test_a_0088"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "test",
+     "test_b_0083"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "test",
+     "test_b_0084"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0077"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0080"
+    ],
+    "b": [
+     "train",
+     "tr_l_0074"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "train",
+     "tr_k_0080"
+    ],
+    "b": [
+     "val",
+     "val_b_0089"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "train",
+     "tr_l_0003"
+    ],
+    "b": [
+     "test",
+     "test_a_0010"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_l_0003"
+    ],
+    "b": [
+     "test",
+     "test_b_0052"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_l_0015"
+    ],
+    "b": [
+     "val",
+     "val_a_0045"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_l_0033"
+    ],
+    "b": [
+     "test",
+     "test_b_0036"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "train",
+     "tr_l_0072"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 1
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0005"
+    ],
+    "b": [
+     "test",
+     "test_a_0054"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0070"
+    ],
+    "b": [
+     "val",
+     "val_b_0070"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0081"
+    ],
+    "b": [
+     "val",
+     "val_b_0079"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0083"
+    ],
+    "b": [
+     "val",
+     "val_b_0081"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0088"
+    ],
+    "b": [
+     "val",
+     "val_b_0085"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0088"
+    ],
+    "b": [
+     "test",
+     "test_b_0085"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0089"
+    ],
+    "b": [
+     "val",
+     "val_b_0086"
+    ],
+    "hamming": 1
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0089"
+    ],
+    "b": [
+     "test",
+     "test_a_0086"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0089"
+    ],
+    "b": [
+     "test",
+     "test_b_0084"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0089"
+    ],
+    "b": [
+     "test",
+     "test_b_0086"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0091"
+    ],
+    "b": [
+     "val",
+     "val_b_0088"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0091"
+    ],
+    "b": [
+     "test",
+     "test_b_0087"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0092"
+    ],
+    "b": [
+     "val",
+     "val_b_0083"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0092"
+    ],
+    "b": [
+     "test",
+     "test_a_0088"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_a_0092"
+    ],
+    "b": [
+     "test",
+     "test_b_0083"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0007"
+    ],
+    "b": [
+     "val",
+     "val_b_0083"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0007"
+    ],
+    "b": [
+     "test",
+     "test_a_0088"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0031"
+    ],
+    "b": [
+     "test",
+     "test_a_0017"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0032"
+    ],
+    "b": [
+     "test",
+     "test_a_0018"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0079"
+    ],
+    "b": [
+     "test",
+     "test_b_0080"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0081"
+    ],
+    "b": [
+     "test",
+     "test_a_0083"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0083"
+    ],
+    "b": [
+     "val",
+     "val_b_0087"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0083"
+    ],
+    "b": [
+     "val",
+     "val_b_0089"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0083"
+    ],
+    "b": [
+     "test",
+     "test_a_0084"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0083"
+    ],
+    "b": [
+     "test",
+     "test_a_0088"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0083"
+    ],
+    "b": [
+     "test",
+     "test_b_0083"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0083"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0084"
+    ],
+    "b": [
+     "test",
+     "test_b_0084"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0085"
+    ],
+    "b": [
+     "test",
+     "test_b_0085"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0086"
+    ],
+    "b": [
+     "test",
+     "test_a_0085"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0086"
+    ],
+    "b": [
+     "test",
+     "test_a_0086"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0086"
+    ],
+    "b": [
+     "test",
+     "test_b_0086"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0087"
+    ],
+    "b": [
+     "test",
+     "test_a_0087"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0088"
+    ],
+    "b": [
+     "val",
+     "val_b_0092"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0088"
+    ],
+    "b": [
+     "test",
+     "test_b_0087"
+    ],
+    "hamming": 2
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0089"
+    ],
+    "b": [
+     "test",
+     "test_a_0088"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0089"
+    ],
+    "b": [
+     "test",
+     "test_b_0084"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "val",
+     "val_b_0089"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "test",
+     "test_a_0038"
+    ],
+    "b": [
+     "test",
+     "test_b_0010"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "test",
+     "test_a_0052"
+    ],
+    "b": [
+     "test",
+     "test_b_0024"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "test",
+     "test_a_0075"
+    ],
+    "b": [
+     "test",
+     "test_b_0076"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "test",
+     "test_a_0084"
+    ],
+    "b": [
+     "test",
+     "test_a_0088"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "test",
+     "test_a_0084"
+    ],
+    "b": [
+     "test",
+     "test_b_0083"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "test",
+     "test_a_0086"
+    ],
+    "b": [
+     "test",
+     "test_b_0086"
+    ],
+    "hamming": 3
+   },
+   {
+    "a": [
+     "test",
+     "test_a_0088"
+    ],
+    "b": [
+     "test",
+     "test_b_0083"
+    ],
+    "hamming": 4
+   },
+   {
+    "a": [
+     "test",
+     "test_a_0088"
+    ],
+    "b": [
+     "test",
+     "test_b_0088"
+    ],
+    "hamming": 4
+   }
+  ],
+  "sha256_count": 0,
+  "near_count": 188
+ }
+}

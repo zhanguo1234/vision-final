@@ -1,0 +1,1258 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="面向大学生机器人视觉组的相机标定交互式学习与实验台">
+<title>Camera Calibration Lab｜相机标定学习与实验台</title>
+<style>
+:root{
+  --navy:#14243d;--navy2:#1b3150;--ink:#18243a;--muted:#65738a;
+  --line:#e4eaf2;--paper:#f4f7fb;--white:#fff;--blue:#2f74d0;
+  --cyan:#16a6a1;--cyan-soft:#e7f7f5;--blue-soft:#eaf2ff;
+  --amber:#c88727;--amber-soft:#fff5e5;--red:#c65c5c;--green:#25836d;
+  --shadow:0 10px 30px rgba(24,42,69,.07);--radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.app{display:grid;grid-template-columns:252px minmax(520px,1fr) 286px;height:100vh;overflow:hidden}
+.sidebar{background:var(--navy);color:#eaf1fb;display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.brand{padding:24px 20px 20px;border-bottom:1px solid rgba(255,255,255,.1)}
+.brand-row{display:flex;align-items:center;gap:11px}
+.brand-mark{width:36px;height:36px;border:2px solid #65d3ce;border-radius:50%;position:relative;display:grid;place-items:center}
+.brand-mark:before{content:"";width:12px;height:12px;border:2px solid #65d3ce;border-radius:50%}
+.brand-mark:after{content:"";position:absolute;width:5px;height:5px;background:#65d3ce;border-radius:50%;right:1px;bottom:3px}
+.brand-name{font-size:16px;font-weight:800;letter-spacing:1.2px}
+.brand-sub{font-size:14px;color:#a8b8ce;margin-top:4px}
+.sidebar-scroll{overflow:auto;padding:15px 12px 24px;flex:1}
+.nav-label{font-size:14px;letter-spacing:1.5px;color:#8296b2;padding:15px 10px 7px;font-weight:800}
+.nav-item{display:flex;align-items:center;gap:11px;width:100%;border:0;background:transparent;color:#b9c7da;text-align:left;padding:10px 11px;border-radius:10px;margin:2px 0;font-size:14px;transition:.18s}
+.nav-item:hover{background:rgba(255,255,255,.07);color:#fff}
+.nav-item.active{background:#23496d;color:#fff;box-shadow:inset 3px 0 #55d0c7}
+.nav-icon{width:18px;text-align:center;font-size:16px;flex:none}
+.nav-num{margin-left:auto;color:#8da3c1;font-size:14px}
+.sidebar-bottom{padding:13px 16px;border-top:1px solid rgba(255,255,255,.1);font-size:14px;color:#91a4bf;line-height:1.6}
+.center{overflow:auto;min-width:0;scrollbar-gutter:stable}
+.topbar{height:62px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 26px;position:sticky;top:0;z-index:5}
+.crumb{font-size:14px;color:var(--muted)}
+.crumb strong{color:var(--ink)}
+.top-actions{display:flex;align-items:center;gap:8px}
+.btn{border:1px solid var(--line);background:#fff;color:#31415a;border-radius:9px;padding:8px 11px;font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:#a9bfd9;background:#f8fbff}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.teal{background:var(--cyan);border-color:var(--cyan);color:#fff}
+.btn.ghost-dark{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#eaf1fb}
+.page{max-width:1120px;margin:0 auto;padding:28px 28px 80px}
+.hero{background:linear-gradient(120deg,#172b49,#244d6e);color:#fff;border-radius:20px;padding:28px 30px;position:relative;overflow:hidden;box-shadow:var(--shadow);margin-bottom:22px}
+.hero:after{content:"";position:absolute;width:250px;height:250px;border:1px solid rgba(120,230,220,.22);border-radius:50%;right:-60px;top:-95px;box-shadow:0 0 0 24px rgba(120,230,220,.04),0 0 0 52px rgba(120,230,220,.035)}
+.eyebrow{font-size:14px;letter-spacing:1.8px;color:#8ce0d8;font-weight:800}
+.hero h1{font-size:28px;margin:10px 0 9px;letter-spacing:.2px}
+.hero p{font-size:14px;line-height:1.85;color:#c8d7e8;max-width:720px;margin:0}
+.hero-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font-size:14px;border:1px solid rgba(255,255,255,.22);padding:5px 9px;border-radius:30px;color:#dceaf6;background:rgba(255,255,255,.06)}
+.section{scroll-margin-top:82px;margin:0 0 26px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:28px 0 14px}
+.kicker{font-size:14px;letter-spacing:1.4px;color:var(--cyan);font-weight:900}
+.section h2{font-size:22px;margin:5px 0 0;letter-spacing:.1px}
+.section-intro{font-size:14px;color:var(--muted);line-height:1.8;margin:8px 0 0;max-width:820px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin-bottom:14px}
+.card-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;font-size:15px;font-weight:800}
+.card-title small{font-size:14px;color:var(--muted);font-weight:500}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{padding:13px;border:1px solid var(--line);border-radius:12px;background:#fbfcfe}
+.stat strong{font-size:22px;display:block;color:#203a5c}
+.stat span{font-size:14px;color:var(--muted)}
+.note{border-left:3px solid var(--cyan);background:var(--cyan-soft);padding:11px 13px;border-radius:0 10px 10px 0;font-size:14px;line-height:1.8;color:#315c5a;margin:12px 0}
+.warn{border-left-color:var(--amber);background:var(--amber-soft);color:#77551f}
+.danger{border-left-color:var(--red);background:#fff0f0;color:#844747}
+.formula{background:#f4f7fc;border:1px solid #e6edf6;border-radius:11px;padding:13px 15px;font-family:"Times New Roman",serif;font-size:18px;line-height:1.8;color:#233d5d;overflow:auto}
+.formula small{font-family:Inter,"Microsoft YaHei",sans-serif;font-size:14px;color:var(--muted);display:block;margin-top:4px}
+.diagram{width:100%;display:block;border:1px solid var(--line);border-radius:12px;background:#fbfdff}
+.control-row{display:grid;grid-template-columns:1fr 58px;align-items:center;gap:12px;margin:10px 0}
+.control-row label{font-size:14px;color:#4c5b70}
+.control-row output{font-size:14px;text-align:right;font-variant-numeric:tabular-nums;color:#203a5c;font-weight:800}
+input[type=range]{width:100%;accent-color:var(--cyan);margin-top:7px}
+input[type=text],input[type=number],input[type=date],select,textarea{width:100%;border:1px solid #dce4ee;border-radius:9px;padding:9px 10px;background:#fff;color:var(--ink);font-size:14px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#62bdb8;box-shadow:0 0 0 3px rgba(22,166,161,.1)}
+textarea{min-height:72px;resize:vertical}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:14px;font-weight:700;color:#5a6980}
+.field small{font-size:14px;color:#8a96a8}
+.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.field-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.two-pane{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr);gap:14px;align-items:start}
+.step-list{counter-reset:steps;list-style:none;padding:0;margin:0}
+.step-list li{counter-increment:steps;position:relative;padding:0 0 15px 34px;font-size:14px;line-height:1.8;color:#526176}
+.step-list li:before{content:counter(steps);position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-size:14px;font-weight:800}
+.code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:14px;background:#14243d;color:#d9ecff;border-radius:9px;padding:12px;line-height:1.8;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.tag{display:inline-flex;align-items:center;border-radius:20px;padding:4px 8px;font-size:14px;font-weight:800;background:#edf3fb;color:#47617f}
+.tag.teal{background:#e4f6f3;color:#247c74}
+.tag.amber{background:#fff3dd;color:#96641a}
+.tag.red{background:#fff0f0;color:#a34c4c}
+.inline-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.mini{font-size:14px;color:var(--muted);line-height:1.7}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:11px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:680px}
+th,td{padding:10px 11px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:#f6f8fb;color:#66748a;font-weight:800}
+td{color:#34445b}
+tr:last-child td{border-bottom:0}
+.empty{text-align:center;color:#8a96a8;padding:24px;font-size:14px}
+details{border:1px solid var(--line);border-radius:11px;padding:12px 14px;background:#fff;margin:8px 0}
+summary{cursor:pointer;font-size:14px;font-weight:800;color:#33445d}
+details p,details li{font-size:14px;line-height:1.8;color:#5d6c80}
+.check-list{list-style:none;margin:0;padding:0}
+.check-list li{padding:9px 0;border-bottom:1px solid #edf0f5;display:flex;gap:9px;align-items:flex-start;font-size:14px;line-height:1.6;color:#506078}
+.check-list li:last-child{border-bottom:0}
+.check-list input{margin-top:2px;accent-color:var(--cyan)}
+.progress-track{height:6px;background:#e9eef5;border-radius:20px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),#5aa8df);border-radius:20px;transition:width .25s}
+.quiz-q{padding:14px;border:1px solid var(--line);border-radius:12px;margin:10px 0;background:#fff}
+.quiz-q h4{font-size:14px;line-height:1.7;margin:0 0 10px}
+.option{display:flex;gap:8px;align-items:flex-start;padding:7px 8px;border-radius:8px;font-size:14px;color:#4e5e73;cursor:pointer}
+.option:hover{background:#f6f9fc}
+.option input{accent-color:var(--blue);margin-top:1px}
+.feedback{display:none;margin-top:8px;padding:9px 10px;border-radius:8px;font-size:14px;line-height:1.7}
+.feedback.show{display:block}
+.feedback.good{background:#e9f7f1;color:#276c55}
+.feedback.bad{background:#fff1ed;color:#934d3e}
+.rightbar{background:#fff;border-left:1px solid var(--line);overflow:auto;padding:21px 16px 30px}
+.right-title{font-size:14px;font-weight:900;letter-spacing:.5px;margin:2px 0 12px}
+.right-block{border-bottom:1px solid var(--line);padding:0 0 16px;margin-bottom:16px}
+.right-block:last-child{border-bottom:0}
+.right-label{font-size:14px;color:#8290a3;letter-spacing:1.2px;font-weight:900;margin-bottom:8px}
+.right-formula{font-family:"Times New Roman",serif;font-size:15px;line-height:1.7;color:#294b70;background:#f5f8fc;padding:10px;border-radius:9px}
+.right-tip{font-size:14px;line-height:1.8;color:#53647a}
+.right-link{display:block;border:0;background:none;padding:6px 0;text-align:left;color:#4f6b8b;font-size:14px}
+.right-link:hover{color:var(--cyan)}
+.right-progress{font-size:14px;color:#53647a;display:flex;justify-content:space-between;margin:8px 0}
+.collapsed-left{grid-template-columns:72px minmax(520px,1fr) 286px}
+.collapsed-left .brand{padding:20px 17px}
+.collapsed-left .brand-name,.collapsed-left .brand-sub,.collapsed-left .nav-label,.collapsed-left .nav-text,.collapsed-left .nav-num,.collapsed-left .sidebar-bottom{display:none}
+.collapsed-left .nav-item{justify-content:center;padding:12px 4px}
+.collapsed-left .nav-icon{font-size:19px}
+.presentation{grid-template-columns:minmax(0,1fr)}
+.presentation .sidebar,.presentation .rightbar,.presentation .topbar{display:none}
+.presentation .center{height:100vh}
+.presentation .page{max-width:1120px;padding-top:36px}
+.presentation .hero{padding:38px}
+.presentation .hero h1{font-size:34px}
+
+.pipeline{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr auto 1fr auto 1fr;align-items:stretch;gap:5px;margin:12px 0}
+.pipeline-step{background:#f4f8fc;border:1px solid #e0e8f1;border-radius:11px;padding:12px 8px;min-width:0}
+.pipeline-step b{display:block;font-size:14px;color:#244a70;margin-bottom:7px}
+.pipeline-step span{display:block;font-size:14px;color:#60728a;line-height:1.7;overflow-wrap:anywhere}
+.pipeline-arrow{color:#2b9c98;font-size:18px;font-weight:900;align-self:center}
+@media(max-width:900px){.pipeline{grid-template-columns:1fr 1fr}.pipeline-arrow{display:none}}
+
+.mobile-menu-open .sidebar{display:flex}
+
+.matrix-equation{display:flex;align-items:center;justify-content:center;gap:13px;flex-wrap:wrap;margin:14px 0;background:#f4f7fc;border:1px solid #e5ebf2;border-radius:12px;padding:18px 10px;color:#253d59}
+.m-grid{display:grid;position:relative;align-items:center;justify-items:center;gap:3px 12px;padding:7px 13px;font:20px/1.4 "Cambria Math","Times New Roman",serif}
+.m-grid::before,.m-grid::after{content:"";position:absolute;top:0;bottom:0;width:6px;border:2px solid #637993}
+.m-grid::before{left:0;border-right:0}.m-grid::after{right:0;border-left:0}
+.m-col{grid-template-columns:1fr;min-width:45px}.m-three{grid-template-columns:repeat(3,minmax(24px,1fr))}
+.m-eq,.m-times,.m-label{font:700 19px/1.2 "Cambria Math","Times New Roman",serif}
+.m-label{color:#168c88}
+
+.presentation-exit{display:none}
+.presentation .presentation-exit{display:inline-flex;position:fixed;right:18px;top:18px;z-index:20}
+@media(max-width:1180px){.app{grid-template-columns:220px minmax(460px,1fr)}.rightbar{display:none}.collapsed-left{grid-template-columns:68px minmax(460px,1fr)}}
+@media(max-width:760px){
+.app{grid-template-columns:1fr}
+.sidebar{display:none}
+.app.mobile-menu-open .sidebar{display:flex;position:fixed;left:0;top:0;bottom:0;width:min(82vw,280px);z-index:30;box-shadow:8px 0 35px rgba(10,24,45,.28)}.center{height:100vh}.page{padding:18px 14px 60px}.topbar{padding:0 14px}.grid-2,.two-pane,.field-grid,.field-grid.three{grid-template-columns:1fr}.hero{padding:22px}.hero h1{font-size:24px}.top-actions .btn span{display:none}}
+/* Keep inline mathematics in the normal text flow. */
+.check-list li{display:block;line-height:1.9}
+.check-list li>span:first-child{margin-right:9px}
+.check-list sub,.check-list sup{font-size:.75em}
+body{font-size:16px;line-height:1.7}
+.card-title{font-size:19px;flex-wrap:wrap}
+.formula{font-size:21px}
+.page{max-width:1280px}
+.two-pane{grid-template-columns:minmax(0,1fr)}
+td,th{white-space:normal;min-width:100px;vertical-align:top}
+.control-row{grid-template-columns:1fr 90px}
+@media(max-width:760px){.grid-3{grid-template-columns:1fr}.matrix-equation{gap:8px}.card{padding:16px}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-row"><div class="brand-mark"></div><div><div class="brand-name">CAMERA CALIBRATION LAB</div><div class="brand-sub">机器人视觉组 · 学习与实验</div></div></div>
+    </div>
+    <div class="sidebar-scroll">
+      <div class="nav-label">START HERE</div>
+      <button class="nav-item active" data-target="overview"><span class="nav-icon">⌂</span><span class="nav-text">学习总览</span><span class="nav-num">00</span></button>
+      <div class="nav-label">FOUNDATIONS</div>
+      <button class="nav-item" data-target="imaging"><span class="nav-icon">◉</span><span class="nav-text">01 相机成像原理</span><span class="nav-num">01</span></button>
+      <button class="nav-item" data-target="intrinsics"><span class="nav-icon">⌗</span><span class="nav-text">02 内参与外参</span><span class="nav-num">02</span></button>
+      <button class="nav-item" data-target="distortion"><span class="nav-icon">◎</span><span class="nav-text">03 镜头畸变</span><span class="nav-num">03</span></button>
+      <div class="nav-label">CALIBRATION WORKFLOW</div>
+      <button class="nav-item" data-target="corners"><span class="nav-icon">▦</span><span class="nav-text">04 棋盘格与角点</span><span class="nav-num">04</span></button>
+      <button class="nav-item" data-target="mono"><span class="nav-icon">▣</span><span class="nav-text">05 单目标定</span><span class="nav-num">05</span></button>
+      <button class="nav-item" data-target="stereo"><span class="nav-icon">◫</span><span class="nav-text">06 双目标定</span><span class="nav-num">06</span></button>
+      <button class="nav-item" data-target="rectify"><span class="nav-icon">↔</span><span class="nav-text">07 图像校正</span><span class="nav-num">07</span></button>
+      <div class="nav-label">FIELD NOTES</div>
+      <button class="nav-item" data-target="workflow"><span class="nav-icon">⌘</span><span class="nav-text">08 PC 实验流程</span><span class="nav-num">08</span></button>
+      <button class="nav-item" data-target="troubleshoot"><span class="nav-icon">⚑</span><span class="nav-text">09 故障排查手册</span><span class="nav-num">09</span></button>
+      <button class="nav-item" data-target="records"><span class="nav-icon">▤</span><span class="nav-text">10 实验记录台</span><span class="nav-num">10</span></button>
+      <button class="nav-item" data-target="practice"><span class="nav-icon">✓</span><span class="nav-text">11 知识检查</span><span class="nav-num">11</span></button>
+    </div>
+    <div class="sidebar-bottom">本地保存 · 不依赖在线账号<br>建议使用桌面版 Chrome / Edge / Firefox</div>
+  </aside>
+
+  <main class="center" id="mainScroll">
+    <header class="topbar">
+      <div class="crumb">机器人视觉组 / <strong id="crumbTitle">学习总览</strong></div>
+      <div class="top-actions">
+        <button class="btn" id="collapseBtn" title="折叠左侧目录">☰ <span>目录</span></button>
+        <button class="btn" id="resetProgressBtn" title="清空本机学习进度">↺ <span>重置进度</span></button>
+        <button class="btn primary" id="presentBtn">⛶ <span>演示模式</span></button>
+      </div>
+    </header>
+
+    <button class="btn presentation-exit" id="exitPresentBtn">退出演示模式 ×</button>
+
+    <div class="page">
+      <section class="hero section" id="overview">
+        <div class="eyebrow">ROBOT VISION · CALIBRATION COURSE</div>
+        <h1>Camera Calibration Lab</h1>
+        <p>从针孔模型出发，理解内参、外参与畸变；通过棋盘格完成单目与双目标定；最后用极线校正验证几何关系。本平台集成课程讲义、交互仿真、PC 实验流程与实验记录功能。</p>
+        <div class="hero-meta"><span class="pill">PC 优先：Windows / Linux</span><span class="pill">理论 + 可调参数仿真</span><span class="pill">进度保存在当前浏览器</span><span class="pill">真实实验数据独立记录</span></div>
+      </section>
+
+      <section class="section" id="overview-body">
+        <div class="section-head"><div><div class="kicker">COURSE MAP</div><h2>课程目标与内容结构</h2><p class="section-intro">标定不仅是调用算法获得参数矩阵。课程重点在于理解参数的物理含义、数据采集条件、误差来源与几何验证方法。</p></div></div>
+        <div class="grid-3">
+          <div class="stat"><strong>01–03</strong><span>成像、内外参、畸变：建立几何模型</span></div>
+          <div class="stat"><strong>04–07</strong><span>角点、单目、双目、校正：跑通标定链路</span></div>
+          <div class="stat"><strong>08–11</strong><span>PC 实验、排错、记录与知识检查：形成可复用流程</span></div>
+        </div>
+        <div class="card">
+          <div class="card-title">学习进度 <small id="progressText">0 / 11 个章节已完成</small></div>
+          <div class="progress-track"><div class="progress-fill" id="mainProgress"></div></div>
+          <div class="right-progress"><span>章节完成率</span><strong id="progressPercent">0%</strong></div>
+          <div class="mini">每个章节末尾点击“标记为已学习”，练习题答对后也会计入练习进度。进度保存在当前浏览器，不会自动跨设备同步。</div>
+        </div>
+        <div class="card">
+          <div class="card-title">推荐学习顺序 <small>建议先理解，再动手</small></div>
+          <ol class="step-list">
+            <li><b>几何模型：</b>建立针孔投影与坐标变换基础，明确 K、D、R、T 的物理含义。</li>
+            <li><b>数据采集：</b>掌握棋盘格角点检测、亚像素优化与姿态覆盖原则，保证采集数据具有充分几何约束。</li>
+            <li><b>单目标定：</b>分别估计左右相机内参与畸变参数，并检查重投影误差及参数合理性。</li>
+            <li><b>双目标定：</b>建立左右角点对应关系，估计 R、T 与基线，并完成极线校正。</li>
+            <li><b>结果验证：</b>检查校正前后对应点的纵坐标残差，并使用已知距离开展独立测距验证。</li>
+          </ol>
+        </div>
+        <div class="note warn"><b>数据原则：</b>交互演示中的滑块数值是可调的教学参数，不是相机实测值。实验记录默认留空；历史案例会单独标注来源，不能直接当作新设备的标定结果。</div>
+        <div class="inline-actions"><button class="btn primary" data-jump="imaging">从成像原理开始 →</button><button class="btn" data-jump="workflow">直接进入 PC 实验流程</button></div>
+      </section>
+
+      <section class="section" id="imaging">
+        <div class="section-head"><div><div class="kicker">01 · FOUNDATIONS</div><h2>相机成像原理：三维空间到像素坐标的投影</h2><p class="section-intro">暂不考虑镜头畸变，将相机近似为理想针孔模型。空间点沿着光线穿过光心，在成像平面上形成投影。</p></div><span class="tag teal">交互仿真</span></div>
+        <div class="two-pane">
+          <div class="card">
+            <div class="card-title">针孔成像几何 <small>空间点 P → 成像平面上的投影 p</small></div>
+            <canvas id="pinholeCanvas" class="diagram" width="660" height="330"></canvas>
+            <div class="grid-2" style="margin-top:10px">
+              <div class="stat"><strong id="imageXOut">4.90 mm</strong><span>投影点的物理偏移量 x′ = fX/Z</span></div>
+              <div class="stat"><strong id="imageRatioOut">0.175</strong><span>物点横向偏移与深度之比 X/Z</span></div>
+            </div>
+            <div class="mini" style="margin-top:7px">光路按共线关系绘制；由于焦距与物距量级差异很大，示意图采用压缩的可视化尺度，数值结果仍按公式计算。</div>
+            <div class="control-row"><label>等效焦距 f（mm）<input id="focal" type="range" min="12" max="50" value="28" step="1"></label><output id="focalOut">28 mm</output></div>
+            <div class="control-row"><label>物点深度 Z（m）<input id="depth" type="range" min="0.5" max="5" value="2" step="0.1"></label><output id="depthOut">2.0 m</output></div>
+            <div class="control-row"><label>物点横向坐标 X（m）<input id="pointX" type="range" min="-0.8" max="0.8" value="0.35" step="0.05"></label><output id="pointXOut">0.35 m</output></div>
+          </div>
+          <div>
+            <div class="card">
+              <div class="card-title">从物理投影到像素坐标</div>
+              <div class="formula">x′ = f · X / Z<br>
+                u = f<sub>x</sub> · X / Z + c<sub>x</sub><br>
+                v = f<sub>y</sub> · Y / Z + c<sub>y</sub>
+                <small>x′ 是成像平面上的物理长度（mm）；u、v 是像素坐标（px）。上述公式均以无畸变的虚拟成像平面为约定。</small></div>
+              <p class="mini">物点深度 Z 增加，投影偏移量减小；焦距 f 增加，投影偏移量增大。图示输出 x′ 的单位为 mm。转换到实际数字图像时，需要使用以 px 为单位的像素焦距 f<sub>x</sub>、f<sub>y</sub> 与主点 (c<sub>x</sub>, c<sub>y</sub>)。</p>
+            </div>
+            <div class="card">
+              <div class="card-title">本节核心知识点</div>
+              <ul class="check-list">
+                <li><span>•</span>针孔投影建立三维空间点与二维像素点之间的几何映射关系。</li>
+                <li><span>•</span>物体深度增加时，投影尺度按照深度的倒数关系缩小。</li>
+                <li><span>•</span>主点 (c<sub>x</sub>, c<sub>y</sub>) 是光轴与成像平面的交点在像素坐标系中的位置，通常接近图像中心。</li>
+                <li><span>•</span>焦距增大与物体距离减小均会增大投影尺度，但二者对应不同的物理量。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <button class="btn teal mark-done" data-section="imaging">标记章节完成</button>
+      </section>
+
+      <section class="section" id="intrinsics">
+        <div class="section-head"><div><div class="kicker">02 · CAMERA MODEL</div><h2>内参与外参：K、D、R、T 的组成与作用</h2><p class="section-intro">内参描述相机自身的成像几何；外参描述相机坐标系与世界坐标系之间的刚体变换；畸变参数描述真实镜头偏离理想针孔模型的程度。</p></div></div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">内参矩阵 K</div>
+            <div class="formula">K = [ f<sub>x</sub>　0　c<sub>x</sub> ]<br>　　[ 0　f<sub>y</sub>　c<sub>y</sub> ]<br>　　[ 0　0　1 ]</div>
+            <ul class="check-list">
+              <li><span>•</span><span><b>f<sub>x</sub>、f<sub>y</sub></b>：以像素为单位的等效焦距，横纵方向可不同。</span></li>
+              <li><span>•</span><span><b>c<sub>x</sub>、c<sub>y</sub></b>：主点坐标，通常靠近图像中心，但不必严格相等。</span></li>
+              <li><span>•</span><span><b>K</b>：把归一化成像坐标映射到像素坐标。</span></li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-title">外参变换 [R | T]</div>
+            <div class="formula">X<sub>c</sub> = R · X<sub>w</sub> + T<small>世界坐标 → 相机坐标；具体方向取决于你定义的坐标变换约定。</small></div>
+            <ul class="check-list">
+              <li><span>•</span><span><b>R</b>：3×3 旋转矩阵，描述坐标系方向关系。</span></li>
+              <li><span>•</span><span><b>T</b>：3×1 平移向量，描述坐标系原点关系。</span></li>
+              <li><span>•</span><span><b>双目基线 B</b>：在左右相机外参约定下，常用 B = ||T|| 表示两光心间距。</span></li>
+            </ul>
+          </div>
+        </div>
+
+
+        <div class="card" id="intrinsics-derivation">
+          <div class="card-title">内参矩阵的形式与推导 <small>理想针孔模型 · 忽略畸变 · 无斜交假设</small></div>
+          <ol class="step-list">
+            <li><b>先得到归一化坐标。</b>三维点在相机坐标系中的位置为 (X<sub>c</sub>, Y<sub>c</sub>, Z<sub>c</sub>)，由针孔投影得到 x = X<sub>c</sub>/Z<sub>c</sub>、y = Y<sub>c</sub>/Z<sub>c</sub>。其中 x、y 为无量纲坐标。</li>
+            <li><b>再映射到像素位置。</b>沿水平方向，将 x 乘以像素焦距 f<sub>x</sub>，再加主点横坐标 c<sub>x</sub>：u = f<sub>x</sub>x + c<sub>x</sub>。纵向同理：v = f<sub>y</sub>y + c<sub>y</sub>。</li>
+            <li><b>将两个公式合为一次矩阵乘法。</b>在二维坐标 (x, y) 后补充一个值为 1 的辅助分量，写成 (x, y, 1)。像素坐标同样写为 (u, v, 1)。这种表示称为二维齐次坐标。</li>
+          </ol>
+          <div class="matrix-equation" aria-label="二维齐次坐标 [u v 1] 的转置等于内参矩阵 K 乘以 [x y 1] 的转置">
+            <div class="m-grid m-col"><span>u</span><span>v</span><span>1</span></div>
+            <span class="m-eq">=</span>
+            
+            <div class="m-grid m-three"><span>f<sub>x</sub></span><span>0</span><span>c<sub>x</sub></span><span>0</span><span>f<sub>y</sub></span><span>c<sub>y</sub></span><span>0</span><span>0</span><span>1</span></div>
+            <span class="m-times">×</span>
+            <div class="m-grid m-col"><span>x</span><span>y</span><span>1</span></div>
+          </div>
+          <div class="note"><b>含义：</b>第一行计算 u = f<sub>x</sub>x + 0·y + c<sub>x</sub>；第二行计算 v = 0·x + f<sub>y</sub>y + c<sub>y</sub>；第三行计算 1 = 0·x + 0·y + 1。中间的 3×3 矩阵即为 K。第一行和第二行分别完成横纵方向缩放及主点偏移；第三行保留齐次坐标的辅助分量。</div>
+          <p class="mini"><b>形式说明：</b>两个非对角线的 0 对应横、纵像素轴不发生斜交耦合的常用假设；更一般的模型可以在第一行第二列包含斜交系数 s。最后一行 [0, 0, 1] 是齐次坐标的规范表示，不是第三个需要估计的焦距。这里补充的“1”也不是空间点的深度 Z。</p>
+        </div>
+        <div class="card" id="intrinsics-glossary">
+          <div class="card-title">先认识符号：从空间点到像素坐标</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>符号</th><th>名称</th><th>含义</th><th>单位 / 形式</th></tr></thead>
+              <tbody>
+                <tr><td><b>O</b></td><td>光心</td><td>理想相机的投影中心</td><td>空间点</td></tr>
+                <tr><td><b>X<sub>w</sub></b></td><td>世界坐标</td><td>角点在棋盘格等世界坐标系中的位置</td><td>三维向量</td></tr>
+                <tr><td><b>X<sub>c</sub></b></td><td>相机坐标</td><td>同一角点相对相机光心的位置</td><td>三维向量</td></tr>
+                <tr><td><b>R</b></td><td>Rotation · 旋转矩阵</td><td>坐标系之间的方向变换</td><td>3×3 矩阵</td></tr>
+                <tr><td><b>T</b></td><td>Translation · 平移向量</td><td>坐标系之间的平移关系</td><td>3×1 向量；mm / m</td></tr>
+                <tr><td><b>u、v</b></td><td>像素坐标</td><td>图像中的水平列号和竖直行号</td><td>像素 px</td></tr>
+                <tr><td><b>f<sub>x</sub>、f<sub>y</sub></b></td><td>像素焦距</td><td>横向与纵向像素坐标的投影比例系数</td><td>像素 px</td></tr>
+                <tr><td><b>c<sub>x</sub>、c<sub>y</sub></b></td><td>主点坐标</td><td>光轴在图像平面上对应的像素位置</td><td>像素 px</td></tr>
+                <tr><td><b>K</b></td><td>相机内参矩阵</td><td>汇总像素焦距与主点的投影映射</td><td>3×3 矩阵</td></tr>
+                <tr><td><b>D</b></td><td>畸变系数向量</td><td>描述真实镜头相对理想针孔投影的偏差</td><td>模型系数</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note"><b>计算流程：</b>世界中的同一个点 → 用 R、T 转换坐标 → 相机坐标系中的位置 → 用 fx、fy 将空间投影换算为像素偏移 → 加上主点坐标 cx、cy → 得到图像位置 (u,v)。D 用于真实镜头的畸变映射。</div>
+        </div>
+        <div class="card">
+          <div class="card-title">第 02 章计算示例 <small>教学假设值，不是设备标定数据</small></div>
+          <div class="formula">u = f<sub>x</sub> × (X<sub>c</sub> / Z<sub>c</sub>) + c<sub>x</sub><br>
+          设 f<sub>x</sub> = 800 px，c<sub>x</sub> = 640 px，X<sub>c</sub> = 0.20 m，Z<sub>c</sub> = 2.00 m<br>
+          则 u = 800 × (0.20 / 2.00) + 640 = <b>720 px</b>
+          <small>该示例暂不考虑镜头畸变；Xc/Zc 是位置比值，不带单位。</small></div>
+        </div>
+        <div class="card">
+          <div class="card-title">从世界点到像素点：完整链路</div>
+          <div class="code">世界坐标 Xw
+   │
+   ├─ 外参变换：Xc = R · Xw + T
+   │
+   ├─ 归一化：x = Xc / Zc，y = Yc / Zc
+   │
+   ├─ 畸变模型： (x, y) → (xd, yd)
+   │
+   └─ 内参映射： (xd, yd) → 像素 (u, v)</div>
+          <div class="note warn">不要混淆：K 是相机内参；R、T 是两个坐标系之间的外参；D 是镜头畸变系数。单目标定求每张标定图对应的外参，同时估计共享的内参和畸变参数。</div>
+        </div>
+        <button class="btn teal mark-done" data-section="intrinsics">标记章节完成</button>
+      </section>
+
+      <section class="section" id="distortion">
+        <div class="section-head"><div><div class="kicker">03 · LENS DISTORTION</div><h2>镜头畸变：理想针孔模型与实际镜头的几何偏差</h2><p class="section-intro">常见模型包含径向畸变与切向畸变。调节系数，观察网格从理想坐标到畸变坐标的变化。</p></div><span class="tag teal">参数实时变化</span></div>
+        <div class="two-pane">
+          <div class="card">
+            <div class="card-title">畸变网格 <small>灰色：理想网格；青色：畸变后</small></div>
+            <canvas id="distortionCanvas" class="diagram" width="620" height="420"></canvas>
+            <div class="inline-actions"><button class="btn" id="distReset">重置参数</button><span class="mini">Brown–Conrady 教学演示。k₃ 固定为 0；各滑块均非实测值。</span></div>
+          </div>
+          <div class="card">
+            <div class="card-title">调整畸变系数</div>
+            <div class="control-row"><label>径向 k₁<input id="k1" type="range" min="-0.35" max="0.35" value="-0.18" step="0.01"></label><output id="k1Out">-0.18</output></div>
+            <div class="control-row"><label>径向 k₂<input id="k2" type="range" min="-0.2" max="0.2" value="0.04" step="0.01"></label><output id="k2Out">0.04</output></div>
+            <div class="control-row"><label>切向 p₁<input id="p1" type="range" min="-0.08" max="0.08" value="0" step="0.005"></label><output id="p1Out">0.000</output></div>
+            <div class="control-row"><label>切向 p₂<input id="p2" type="range" min="-0.08" max="0.08" value="0" step="0.005"></label><output id="p2Out">0.000</output></div>
+            <div class="formula">本次演示取 k₃ = 0<br>r² = x² + y²<br>x<sub>d</sub> = x(1+k₁r²+k₂r⁴+k₃r⁶)+2p₁xy+p₂(r²+2x²)<br>y<sub>d</sub> = y(1+k₁r²+k₂r⁴+k₃r⁶)+p₁(r²+2y²)+2p₂xy</div>
+            <p class="mini">径向畸变通常表现为桶形或枕形趋势；切向畸变常与镜头和成像平面不完全对中有关。参数正负与具体坐标约定、模型实现有关，畸变系数的符号应结合坐标约定、模型定义与实际图像共同分析。</p>
+          </div>
+        </div>
+        <div class="card">
+<div class="card-title">畸变参数的含义与计算</div>
+<p>先把相机坐标归一化：x = Xc/Zc，y = Yc/Zc。r 是该点到光轴的归一化距离，所有畸变系数均作用在这个无量纲坐标上，不能把像素坐标直接代入。</p>
+<ul><li><b>k₁、k₂、k₃（径向项）：</b>分别乘 r²、r⁴、r⁶，改变点离中心的距离。高次项在图像外围影响更明显。仅保留 k₁ 时，负值使点向中心收缩，正值使点向外扩张；多项共同作用时需看总径向因子。</li>
+<li><b>p₁、p₂（切向项）：</b>描述镜头与传感器不完全对中或倾斜引起的非对称偏移；两项同时影响横纵坐标，不能简单理解成各控制一条坐标轴。</li>
+<li><b>D 的顺序：</b>OpenCV 常见五参数模型为 (k₁, k₂, p₁, p₂, k₃)，不是把三个 k 连续排列。本页滑块固定 k₃ = 0。鱼眼模型及扩展模型的参数定义不同，不能混用。</li></ul>
+<div class="formula">例：x = 0.5，y = 0，k₁ = −0.2，其余系数为 0<br>r² = 0.25，径向因子 = 0.95，xd = 0.475，yd = 0<br>若 fx = 800 px，cx = 640 px，则 u 从 1040 px 变为 1020 px，向主点偏移 20 px。</div>
+<p>畸变公式表示“理想点 → 原始图像中的畸变点”。去畸变需要求逆或建立重映射；不能直接把 D 取负。校正后应配合输出图像使用的新内参，检查边缘直线及有效视野。</p>
+</div><button class="btn teal mark-done" data-section="distortion">标记章节完成</button>
+      </section>
+
+      <section class="section" id="corners">
+        <div class="section-head"><div><div class="kicker">04 · CALIBRATION TARGET</div><h2>棋盘格与角点：标定数据对应关系</h2><p class="section-intro">棋盘格提供已知的平面几何点。算法检测图像中的角点，再把它们与棋盘坐标系中的对象点对应起来。</p></div><span class="tag teal">可交互角点编号</span></div>
+        <div class="two-pane">
+          <div class="card">
+            <div class="card-title">棋盘格角点示意 <small>默认 8 × 8 个内角点</small></div>
+            <canvas id="chessCanvas" class="diagram" width="620" height="420"></canvas>
+            <div class="control-row"><label>棋盘旋转角度<input id="boardAngle" type="range" min="-35" max="35" value="12" step="1"></label><output id="boardAngleOut">12°</output></div>
+            <div class="control-row"><label>棋盘显示比例<input id="boardScale" type="range" min="0.65" max="1.15" value="1" step="0.05"></label><output id="boardScaleOut">1.00×</output></div>
+            <label class="option"><input id="reverseCorners" type="checkbox"> <span>反转角点编号方向（模拟左右目顺序不一致）</span></label>
+          </div>
+          <div>
+            <div class="card">
+              <div class="card-title">对象点与图像点</div>
+              <div class="formula">对象点：P<sub>ij</sub> = (i·s, j·s, 0)<br>图像点：p<sub>ij</sub> = (u<sub>ij</sub>, v<sub>ij</sub>)<small>s 为棋盘格方格边长；内角点数量由棋盘规格决定。</small></div>
+              <p class="mini">例如 8×8 个内角点对应 9×9 个方格。棋盘格必须平整，方格边长要准确；采集时改变位置、距离、倾角和旋转角度，避免重复拍摄近乎相同的姿态。</p>
+            </div>
+            <div class="card">
+              <div class="card-title">采集质量检查</div>
+              <ul class="check-list">
+                <li><span>•</span>角点尽量覆盖画面中心、边缘和四角。</li>
+                <li><span>•</span>包含不同距离、俯仰、偏航和旋转姿态。</li>
+                <li><span>•</span>避免运动模糊、强反光、过曝和严重遮挡。</li>
+                <li><span>•</span>双目图像必须来自同步采集的同一时刻。</li>
+                <li><span>•</span>左右目角点索引必须对应同一个物理角点。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="note danger"><b>高频陷阱：</b>左右图都检测到全部角点，不代表 corner[i] 一定是同一个物理角点。双目标定尤其要检查角点顺序，否则单目 RMS 可能正常，而 Stereo RMS 却异常偏大。</div>
+        <div class="card">
+<div class="card-title">为什么使用标定板？</div>
+<p>标定要找出“已知空间点”与“检测到的像素点”之间的映射。普通场景里物体的真实尺寸和三维坐标通常未知，无法直接判断图像偏移来自焦距、姿态还是畸变。标定板提供尺寸可测、排列已知、便于重复检测的参考点。</p>
+<p>棋盘黑白交界处的内角点在两个方向上都有明显灰度变化，便于精确定位。设方格边长为 s，以板面为 Z = 0，可写出每个角点的坐标 (i·s, j·s, 0)。将这些坐标与逐张检测的像素位置配对，就能建立求解约束。</p>
+<div class="card-title">平面标定的原理</div>
+<ol class="step-list"><li>忽略畸变时，平面点与图像点满足单应关系：λ[u,v,1]ᵀ = H[Xw,Yw,1]ᵀ，其中 H = K[r₁ r₂ T]。</li>
+<li>旋转矩阵的前两列相互正交且长度相等。不同倾角下的单应矩阵提供对共享内参 K 的独立约束；一般平面方法至少需要三个非退化视角，实际需更多清晰且覆盖充分的图像。</li>
+<li>由初始内参估计每张图的姿态，再联合优化 K、D 和各张外参，使所有预测角点与检测角点的像素距离平方和最小。</li>
+<li>使用未参与拟合的图像检查重投影、直线和已知尺寸，确认结果能用于新的场景。</li></ol>
+<p>只平移正对相机的板、反复拍同一姿态，会让约束不足或不稳定。倾斜姿态帮助区分焦距和姿态，边缘角点帮助估计畸变。准确的方格边长赋予平移与双目基线真实尺度；尺寸填错时 RMS 仍可能很小。</p>
+<p>标定板应平整、刚性固定，并核实打印缩放。棋盘格不是唯一选择，也可用圆点板或 ChArUco 等已知几何目标；关键是可靠的几何与点对应关系。</p>
+</div><button class="btn teal mark-done" data-section="corners">标记章节完成</button>
+      </section>
+
+      <section class="section" id="mono">
+        <div class="section-head"><div><div class="kicker">05 · MONOCULAR CALIBRATION</div><h2>单目标定：从多张棋盘格图像估计 K 与 D</h2><p class="section-intro">单目标定使用多张不同姿态的棋盘格图像。每张图像有自己的外参，所有图像共享同一组相机内参和畸变参数。</p></div></div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">采集姿态覆盖模拟 <small>只展示覆盖情况，不生成虚构 RMS</small></div>
+            <canvas id="poseCanvas" class="diagram" width="560" height="350"></canvas>
+            <div class="control-row"><label>样本张数（教学滑块）<input id="poseCount" type="range" min="4" max="40" value="16" step="1"></label><output id="poseCountOut">16 张</output></div>
+            <div class="control-row"><label>姿态多样性<input id="poseVariety" type="range" min="1" max="5" value="3" step="1"></label><output id="poseVarietyOut">3 / 5</output></div>
+            <p class="mini" id="poseStatus">覆盖度：中等。建议增加边缘位置与倾斜姿态。</p>
+          </div>
+          <div class="card">
+            <div class="card-title">OpenCV 单目标定流程</div>
+            <ol class="step-list">
+              <li>准备平整棋盘格，记录内角点数量与方格边长。</li>
+              <li>采集多张不同位置、尺度和倾角的图像。</li>
+              <li>灰度化并检测角点，使用 cornerSubPix 做亚像素优化。</li>
+              <li>构造对象点与图像点，调用 calibrateCamera。</li>
+              <li>检查 RMS、K、D，并用 undistort 观察校正效果。</li>
+            </ol>
+            <div class="code">ret, K, D, rvecs, tvecs = cv2.calibrateCamera(
+    object_points,
+    image_points,
+    image_size,
+    None,
+    None
+)
+undistorted = cv2.undistort(image, K, D)</div>
+            <div class="note">RMS 是重投影误差的均方根，单位通常为像素。它衡量模型重投影点与检测角点的差异，但不能单独证明标定结果可用。</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">单目结果验收清单</div>
+          <div class="grid-2">
+            <ul class="check-list">
+              <li><span>□</span>图像尺寸一致，棋盘规格与方格尺寸无误。</li>
+              <li><span>□</span>角点覆盖充分，不是大量相似视角。</li>
+              <li><span>□</span>重投影误差已记录，并检查异常图片。</li>
+            </ul>
+            <ul class="check-list">
+              <li><span>□</span>fx、fy、cx、cy 与图像尺寸相互合理。</li>
+              <li><span>□</span>畸变校正前后直线/边缘变化符合预期。</li>
+              <li><span>□</span>保存 K、D、图像尺寸和标定板规格。</li>
+            </ul>
+          </div>
+        </div>
+        <button class="btn teal mark-done" data-section="mono">标记章节完成</button>
+      </section>
+
+      <section class="section" id="stereo">
+        <div class="section-head"><div><div class="kicker">06 · STEREO CALIBRATION</div><h2>双目标定：估计左右相机之间的 R 与 T</h2><p class="section-intro">左右相机分别完成单目标定后，利用同步图像中的对应角点，估计两相机坐标系之间的相对旋转和平移。</p></div><span class="tag teal">双目针孔模型演示</span></div>
+        <div class="two-pane">
+          <div class="card">
+            <div class="card-title">左右相机与像点关系 <small>简化针孔投影演示，并非实际标定算法</small></div>
+            <canvas id="stereoCanvas" class="diagram" width="650" height="390"></canvas>
+            <div class="control-row"><label>基线 B（mm）<input id="baseline" type="range" min="30" max="120" value="75" step="1"></label><output id="baselineOut">75 mm</output></div>
+            <div class="control-row"><label>相对偏航（°）<input id="stYaw" type="range" min="-8" max="8" value="3" step="0.5"></label><output id="stYawOut">3.0°</output></div>
+            <div class="control-row"><label>示意垂直错位（px）<input id="stVertical" type="range" min="-35" max="35" value="12" step="1"></label><output id="stVerticalOut">12 px</output></div>
+          </div>
+          <div class="card">
+            <div class="card-title">双目标定步骤</div>
+            <ol class="step-list">
+              <li>确保左右图尺寸相同、同步、没有左右帧错配。</li>
+              <li>左右目分别检测棋盘格角点并做亚像素优化。</li>
+              <li>检查左右角点顺序，确保同一索引对应同一物理角点。</li>
+              <li>调用 stereoCalibrate 估计 R、T。</li>
+              <li>用 T 的长度检查基线，并与实际镜头中心距交叉验证。</li>
+            </ol>
+            <div class="code">retval, K1, D1, K2, D2, R, T, E, F = cv2.stereoCalibrate(
+    object_points, image_points_left, image_points_right,
+    K1, D1, K2, D2, image_size,
+    flags=cv2.CALIB_FIX_INTRINSIC
+)</div>
+            <div class="formula">B = ||T||<small>基线是两个相机光心之间的距离；T 的正负方向取决于左右相机坐标变换约定。</small></div>
+          </div>
+        </div>
+        <div class="note warn"><b>Stereo RMS 不是唯一验收指标：</b>还要检查基线是否与机械尺寸一致、R/T 是否合理、左右图对应角点是否同序，以及极线校正后对应点是否落在同一水平线上。</div>
+        <button class="btn teal mark-done" data-section="stereo">标记章节完成</button>
+      </section>
+
+      <section class="section" id="rectify">
+        <div class="section-head"><div><div class="kicker">07 · RECTIFICATION</div><h2>图像校正：让对应点落在同一条水平线上</h2><p class="section-intro">双目校正使用 K、D、R、T 计算左右图像的校正变换，把对应极线尽量变为水平且互相平行的直线。</p></div></div>
+        <div class="card">
+          <div class="card-title">校正前 / 校正后示意 <small>可调残差演示，不等同于使用 K、D、R、T 计算结果</small></div>
+          <canvas id="rectifyCanvas" class="diagram" width="900" height="420"></canvas>
+          <div class="control-row"><label>设定的校正前纵向差（px）<input id="rectOffset" type="range" min="0" max="45" value="18" step="1"></label><output id="rectOffsetOut">18 px</output></div>
+          <div class="control-row"><label>设定的校正后纵向残差（px）<input id="rectResidual" type="range" min="0" max="8" value="1" step="0.5"></label><output id="rectResidualOut">1 px</output></div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">校正的目的</div>
+            <div class="formula">校正前：y<sub>L</sub> ≠ y<sub>R</sub><br>校正后：y′<sub>L</sub> ≈ y′<sub>R</sub></div>
+            <p class="mini">同一个空间点在左右图像中被映射到近似相同的行，匹配搜索就能从二维搜索简化为沿同一行的一维搜索。</p>
+          </div>
+          <div class="card">
+            <div class="card-title">OpenCV 校正流程 <small>函数链路示意；完整可执行版本见下载脚本</small></div>
+            <div class="code">R1, R2, P1, P2, Q, roi1, roi2 = cv2.stereoRectify(
+    K1, D1, K2, D2, image_size, R, T
+)
+map1x, map1y = cv2.initUndistortRectifyMap(...)
+left_rect = cv2.remap(left, map1x, map1y, cv2.INTER_LINEAR)</div>
+            <p class="mini">校正后进一步开展 StereoSGBM 等视差匹配。注意视差单位、无效值和左右遮挡；不能把校正图看起来“更平”直接等同于测距已经准确。</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">校正后的视差与深度恢复 <small>交互参数为教学演示值</small></div>
+          <canvas id="depthCanvas" class="diagram" width="900" height="340"></canvas>
+          <div class="field-grid three" style="margin-top:12px">
+            <div class="field">
+              <label>校正后焦距 f（px）</label>
+              <input id="depthF" type="range" min="500" max="1000" value="770.7" step="0.1">
+              <small id="depthFOut">770.7 px</small>
+            </div>
+            <div class="field">
+              <label>双目基线 B（mm）</label>
+              <input id="depthB" type="range" min="30" max="120" value="60.856" step="0.1">
+              <small id="depthBOut">60.9 mm</small>
+            </div>
+            <div class="field">
+              <label>视差 d（px）</label>
+              <input id="depthDisp" type="range" min="5" max="150" value="94" step="1">
+              <small id="depthDispOut">94 px</small>
+            </div>
+          </div>
+          <div class="grid-2" style="margin-top:12px">
+            <div class="stat"><strong id="depthResult">499 mm</strong><span>由 Z = fB / d 计算的轴向深度</span></div>
+            <div class="stat"><strong id="depthResultM">0.499 m</strong><span>换算为米后的深度</span></div>
+          </div>
+          <div class="formula" style="margin-top:12px">Z = f · B / d
+            <small>f：校正后投影焦距（px）；B：基线（mm）；d：视差（px）；Z：相机光轴方向深度（mm）。</small>
+          </div>
+          <p class="mini">示意初值参考历史 SPCA2100 案例中的校正焦距约 770.7 px、基线约 60.856 mm；视差 94 px 为公式演示输入，不是该案例的独立实测记录。实际计算应使用本次标定生成的 P1、P2、Q 与视差图。</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">轴向深度 Z 与空间距离 Range</div>
+            <canvas id="rangeCanvas" class="diagram" width="560" height="310"></canvas>
+            <div class="formula">Z：目标点在相机光轴方向的坐标<br>Range = √(X² + Y² + Z²)<small>目标偏离光轴越明显，Range 与 Z 的差异越大。</small></div>
+          </div>
+          <div class="card">
+            <div class="card-title">视差到三维坐标的 OpenCV 处理</div>
+            <div class="code">disp = stereo.compute(left_rect, right_rect)
+disp = disp.astype(np.float32) / 16.0
+
+points_3d = cv2.reprojectImageTo3D(
+    disp, Q
+)
+# points_3d[y, x] -> X, Y, Z</div>
+            <p class="mini">StereoSGBM 输出通常采用带 4 位小数精度的定点表示，参与几何计算前需除以 16.0。Q 矩阵将校正图像坐标与视差映射为三维坐标。</p>
+            <div class="note warn">视差匹配依赖局部纹理。纯色墙面、透明表面、强反光、重复纹理与遮挡区域容易产生无效视差或错误匹配。测距结果应进行有效值筛选，并结合局部中位数提高稳定性。</div>
+          </div>
+        </div>
+        <div class="note">测距验证应覆盖多个已知距离。历史案例中 0.5 m、0.8 m、1.0 m 的轴向深度结果分别为 0.493 m、0.791 m、0.980 m；1.5 m 与 2.0 m 仍保留为待测项，不以推算值替代实测值。</div>
+
+        <button class="btn teal mark-done" data-section="rectify">标记章节完成</button>
+      </section>
+
+      <section class="section" id="workflow">
+        <div class="section-head"><div><div class="kicker">08 · PC PRACTICE</div><h2>PC 实验流程：Windows / Linux 都能完成</h2><p class="section-intro">核心实验在 Windows / Linux PC 上完成。使用 USB 单目或双目摄像头，在电脑端完成图像采集、角点检测、单目标定、双目标定与校正验证。</p></div></div>
+
+        <div class="card">
+          <div class="card-title">双目视觉数据处理链路 <small>以横向拼接式 USB 双目设备为例</small></div>
+          <div class="pipeline">
+            <div class="pipeline-step"><b>01 · 设备输出</b><span>SPCA2100<br>2560 × 720<br>MJPEG / 30 FPS</span></div>
+            <div class="pipeline-arrow">→</div>
+            <div class="pipeline-step"><b>02 · 左右拆分</b><span>左目 1280 × 720<br>右目 1280 × 720<br>x = 1280 分割</span></div>
+            <div class="pipeline-arrow">→</div>
+            <div class="pipeline-step"><b>03 · 参数标定</b><span>单目 K / D<br>双目 R / T<br>基线 B</span></div>
+            <div class="pipeline-arrow">→</div>
+            <div class="pipeline-step"><b>04 · 极线校正</b><span>stereoRectify<br>initUndistortRectifyMap<br>remap</span></div>
+            <div class="pipeline-arrow">→</div>
+            <div class="pipeline-step"><b>05 · 视差估计</b><span>StereoSGBM<br>disparity<br>有效值筛选</span></div>
+            <div class="pipeline-arrow">→</div>
+            <div class="pipeline-step"><b>06 · 三维重建</b><span>Q 矩阵<br>reprojectImageTo3D<br>X / Y / Z</span></div>
+          </div>
+          <p class="mini">该链路展示从设备采集到三维重建的完整数据流。设备节点识别、视频格式与网络传输属于工程接入层；相机标定、极线校正和视差估计属于几何计算层。</p>
+        </div>
+        <div class="card">
+          <div class="card-title">实验准备 <small>实验前置条件与设备检查</small></div>
+          <div class="grid-2">
+            <div><span class="tag teal">Windows</span><div class="code">py -m venv .venv
+.\.venv\Scripts\activate
+python -m pip install --upgrade pip
+pip install opencv-python numpy</div></div>
+            <div><span class="tag teal">Linux</span><div class="code">python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+pip install opencv-python numpy</div></div>
+          </div>
+          <div class="note">Linux 可用 <code>v4l2-ctl --list-devices</code> 查看设备映射；Windows 可在设备管理器或 OpenCV 中检查摄像头索引。先用最小采集脚本确认实际分辨率与帧率，再开始标定。</div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">实验 A：单目标定</div>
+            <ol class="step-list">
+              <li>打印或准备平整棋盘格，测量方格边长，记录内角点行列数。</li>
+              <li>从不同位置、距离、倾角采集图像，避免重复姿态。</li>
+              <li>检测角点并可视化，剔除模糊、漏检或严重反光图像。</li>
+              <li>运行 calibrateCamera，保存 K、D、RMS、图像尺寸。</li>
+              <li>用 undistort 对比原图和校正图，检查边缘变化。</li>
+            </ol>
+            <span class="tag">Windows / Linux 本机可完成</span>
+          </div>
+          <div class="card">
+            <div class="card-title">实验 B：双目标定与校正</div>
+            <ol class="step-list">
+              <li>采集同步左右图像；若设备输出 SBS，先按实际格式拆分左右图。</li>
+              <li>确认左右图分辨率一致，成对保存，不要错配帧。</li>
+              <li>检测左右角点，检查顺序和对应关系。</li>
+              <li>运行 stereoCalibrate，再运行 stereoRectify 与 remap。</li>
+              <li>画水平参考线，检查对应角点的纵向差；记录基线并用尺量复核。</li>
+            </ol>
+            <span class="tag">需要双目设备或同步双路图像</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">本地实验目录建议</div>
+          <div class="code">camera_calibration/
+├─ images/
+│  ├─ mono/                 # 单目原始图像
+│  └─ stereo/
+│     ├─ left/              # 成对左目图像
+│     └─ right/             # 成对右目图像
+├─ scripts/
+│  ├─ collect_mono.py
+│  ├─ calibrate_mono.py
+│  ├─ collect_stereo_sbs.py
+│  ├─ calibrate_stereo.py
+│  └─ check_rectification.py
+├─ results/                 # 脚本运行后生成
+│  ├─ mono_calibration.npz
+│  └─ stereo_calibration.npz
+└─ requirements.txt</div>
+          <p class="mini">以上为本项目实际脚本路径与默认输出文件名。images/ 和 results/ 在首次采集或标定运行后自动生成；正式实验仍应保留原始图像、脚本版本与参数配置。</p>
+        </div>
+        <div class="card">
+          <div class="card-title">树莓派：原理与连接实践，不作为核心实验门槛</div>
+          <ul class="check-list">
+            <li><span>•</span>掌握 V4L2 设备节点的基本机制及 /dev/videoX 编号变化的原因。</li>
+            <li><span>•</span>使用设备标识或 /dev/v4l/by-id/ 路径稳定定位摄像头。</li>
+            <li><span>•</span>理解 MJPEG 采集、左右图像拆分、网络传输与上位机处理之间的数据关系。</li>
+            <li><span>•</span>在 PC 端完成算法验证与参数确认后，再开展树莓派端部署及性能测试。</li>
+          </ul>
+          <div class="note warn">摄像头安装于防水舱后，光线经过水体、透明窗口与空气的多介质界面，折射效应会改变等效成像几何。空气中标定参数不能直接视为水下有效参数，应在最终光学结构下重新标定并开展距离验证。</div>
+        </div>
+        <div class="card">
+          <div class="card-title">可下载的 PC 实验脚本 <small>Python + OpenCV，Windows / Linux</small></div>
+          <div class="inline-actions">
+            <a class="btn" href="scripts/collect_mono.py" download>下载单目采集脚本</a>
+            <a class="btn" href="scripts/calibrate_mono.py" download>下载单目标定脚本</a>
+            <a class="btn" href="scripts/collect_stereo_sbs.py" download>下载双目 SBS 采集脚本</a>
+            <a class="btn" href="scripts/calibrate_stereo.py" download>下载双目标定脚本</a>
+            <a class="btn" href="scripts/check_rectification.py" download>下载校正检查脚本</a>
+            <a class="btn" href="requirements.txt" download>下载依赖清单</a>
+            <a class="btn" href="零基础课堂讲稿.docx" download>下载零基础教师逐字讲稿</a>
+          </div>
+          <p class="mini">双目脚本针对“单个设备输出左右横向拼接（SBS）”的采集方式；若你的设备是两个独立视频流，需要按设备同步方式调整采集程序。双目标定脚本提供手动角点顺序选项，必须先检查左右角点编号，不能盲目选择。</p>
+        </div>
+        <button class="btn teal mark-done" data-section="workflow">标记章节完成</button>
+      </section>
+
+      <section class="section" id="troubleshoot">
+        <div class="section-head"><div><div class="kicker">09 · DEBUG PLAYBOOK</div><h2>故障排查：现象 → 可能原因 → 建议检查步骤</h2><p class="section-intro">依据问题发生环节组织排查，优先检查可观测证据，避免同时修改多个参数导致故障来源无法定位。</p></div></div>
+        <div class="card">
+          <div class="field" style="max-width:300px"><label>故障类型筛选</label><select id="troubleFilter"><option value="all">全部现象</option><option value="corners">角点检测</option><option value="rms">RMS / 参数</option><option value="stereo">双目对应</option><option value="rectify">图像校正</option><option value="depth">测距 / 深度</option><option value="device">设备接入</option></select></div>
+          <div id="troubleCards">
+            <details data-kind="corners" open><summary>棋盘格角点检测失败或数量不稳定</summary><p><b>可能原因：</b>模糊、反光、曝光不均、棋盘太小、角点规格设置错误、棋盘被遮挡。</p><p><b>建议检查：</b>核对内角点行列数；检查图像清晰度与曝光；确认棋盘平整且完整进入画面；逐张可视化检测结果，并执行亚像素优化。</p></details>
+            <details data-kind="rms"><summary>单目 RMS 偏大或不同批次波动明显</summary><p><b>可能原因：</b>角点定位误差、采集姿态重复、方格边长测量不准、图像尺寸混用、镜头模型不匹配。</p><p><b>建议检查：</b>核对图像尺寸与棋盘规格；分析逐图重投影残差；检查角点覆盖；剔除模糊与异常图像。总 RMS 应与残差分布及几何验证联合判断。</p></details>
+            <details data-kind="stereo"><summary>左右单目 RMS 正常，但 Stereo RMS 很大</summary><p><b>可能原因：</b>左右图不同步、图像错配、左右角点顺序不同、左右图尺寸或裁剪不一致。</p><p><b>建议检查：</b>抽查同步左右图像；逐对叠加角点编号；确认 corner[i] 在左右图中指向同一物理角点，再执行双目标定。角点检测成功不等同于左右对应关系正确。</p></details>
+            <details data-kind="rectify"><summary>校正后对应点仍不在同一水平线上</summary><p><b>可能原因：</b>R/T 不可靠、左右图顺序或尺寸错误、校正映射使用了错误图像尺寸、相机安装在标定后发生变化。</p><p><b>建议检查：</b>核对左右相机顺序；检查 stereoRectify 输入 K/D/R/T；使用同一 image_size 生成 map；在多张图像上画水平参考线比较纵向残差。</p></details>
+            <details data-kind="depth"><summary>视差有结果，但深度明显不合理</summary><p><b>可能原因：</b>视差符号或尺度处理错误、基线单位混乱、校正失败、弱纹理/反光/遮挡、无效视差未过滤。</p><p><b>建议检查：</b>统一视差定义 d = xL − xR；确保 f、B、d 的单位一致；将 OpenCV StereoSGBM 定点视差除以 16.0 后再参与重建；使用已知距离开展独立验证。</p></details>
+            <details data-kind="device"><summary>找不到摄像头、设备编号变化或提示 Device busy</summary><p><b>可能原因：</b>设备节点编号变化、打开了 metadata 节点、其他进程占用、后台服务自动重启采集程序。</p><p><b>建议检查：</b>Windows 查看设备管理器；Linux 用 v4l2-ctl --list-devices 与 /dev/v4l/by-id/；检查占用进程；若进程被自动拉起，继续检查 systemd 或 supervisor。</p></details>
+          </div>
+        </div>
+        <button class="btn teal mark-done" data-section="troubleshoot">标记章节完成</button>
+      </section>
+
+      <section class="section" id="records">
+        <div class="section-head"><div><div class="kicker">10 · EXPERIMENT LOGBOOK</div><h2>实验记录台：把每次标定变成可追溯记录</h2><p class="section-intro">填写真实设备与实验结果。未知项可以留空，或明确写“待确认”。保存后记录只存放在当前浏览器；可导出 CSV / JSON 备份。</p></div></div>
+        <div class="card">
+          <div class="card-title">新建实验记录 <small>实验结果字段保持空白</small><span class="tag amber">空白模板</span></div>
+          <form id="recordForm">
+            <div class="field-grid three">
+              <div class="field"><label>实验名称</label><input name="title" type="text" placeholder="例如：USB 双目相机空气标定"></div>
+              <div class="field"><label>实验日期</label><input name="date" type="date"></div>
+              <div class="field"><label>记录状态</label><select name="status"><option>待确认</option><option>进行中</option><option>已完成</option><option>需要复查</option></select></div>
+              <div class="field"><label>相机型号</label><input name="camera" type="text" placeholder="填写实际型号"></div>
+              <div class="field"><label>采集分辨率</label><input name="resolution" type="text" placeholder="例如：左/右目各自分辨率"></div>
+              <div class="field"><label>采集张数 / 组数</label><input name="count" type="text" placeholder="未知可留空"></div>
+              <div class="field"><label>棋盘格内角点</label><input name="board" type="text" placeholder="例如：8 × 8"></div>
+              <div class="field"><label>方格边长（mm）</label><input name="square" type="text" placeholder="实测后填写"></div>
+              <div class="field"><label>单目 RMS（px）</label><input name="monoRms" type="text" placeholder="左 / 右，可分别填写"></div>
+              <div class="field"><label>双目 RMS（px）</label><input name="stereoRms" type="text" placeholder="未知可留空"></div>
+              <div class="field"><label>基线 ||T||（mm）</label><input name="baseline" type="text" placeholder="标定值 / 实测值"></div>
+              <div class="field"><label>采集平台</label><select name="platform"><option value="">待确认</option><option>Windows PC</option><option>Linux PC</option><option>树莓派（连接记录）</option><option>其他</option></select></div>
+            </div>
+            <div class="field-grid" style="margin-top:12px">
+              <div class="field"><label>左目参数（K / D / 备注）</label><textarea name="leftParams" placeholder="K1、D1、图像尺寸等；未知留空或写待确认"></textarea></div>
+              <div class="field"><label>右目参数（K / D / 备注）</label><textarea name="rightParams" placeholder="K2、D2、图像尺寸等；未知留空或写待确认"></textarea></div>
+              <div class="field"><label>双目外参（R / T）</label><textarea name="stereoParams" placeholder="R、T、坐标方向约定；未知留空或写待确认"></textarea></div>
+              <div class="field"><label>待确认项 / 异常现象</label><textarea name="pending" placeholder="例如：角点顺序、机械基线、校正残差、已知距离验证"></textarea></div>
+            </div>
+            <div class="inline-actions"><button class="btn primary" type="submit">保存实验记录</button><button class="btn" type="reset">重置表单</button><button class="btn" type="button" id="exportCsv">导出 CSV</button><button class="btn" type="button" id="exportJson">导出 JSON</button></div>
+          </form>
+        </div>
+        <div class="card">
+          <div class="card-title">已保存记录 <small id="recordCount">0 条</small></div>
+          <div class="table-wrap"><table><thead><tr><th>实验名称</th><th>日期</th><th>相机型号</th><th>分辨率</th><th>采集张数/组数</th><th>单目 RMS</th><th>双目 RMS</th><th>状态</th><th>操作</th></tr></thead><tbody id="recordRows"><tr><td colspan="9" class="empty">当前暂无实验记录。请填写表单并保存。</td></tr></tbody></table></div>
+          <p class="mini">提示：清除浏览器站点数据可能导致本机记录丢失。重要实验请定期导出 JSON 或 CSV，并与原始图像、标定脚本一起归档。</p>
+        </div>
+        <div class="card">
+          <div class="card-title">历史双目标定案例 <small>SPCA2100 实际实践记录，仅用于案例分析</small><span class="tag">历史数据</span></div>
+          <div class="grid-3">
+            <div class="stat"><strong>28 / 32</strong><span>有效标定图组</span></div>
+            <div class="stat"><strong>0.917 / 0.912</strong><span>左 / 右单目 RMS（px）</span></div>
+            <div class="stat"><strong>1.005 px</strong><span>修正角点顺序后的 Stereo RMS</span></div>
+          </div>
+          <div class="table-wrap" style="margin-top:12px">
+            <table><thead><tr><th>项目</th><th>历史记录值</th><th>说明</th></tr></thead><tbody>
+              <tr><td>设备输出</td><td>2560 × 720 @ 30 FPS，MJPEG</td><td>左右目横向拼接，各 1280 × 720</td></tr>
+              <tr><td>棋盘格</td><td>8 × 8 内角点，方格 30 mm</td><td>对应 9 × 9 个方格</td></tr>
+              <tr><td>第一次 Stereo RMS</td><td>25.601 px</td><td>左右角点编号方向不一致</td></tr>
+              <tr><td>修正后 Stereo RMS</td><td>1.005 px</td><td>修正右目角点排列后重新标定</td></tr>
+              <tr><td>基线 ||T||</td><td>60.856 mm</td><td>与实测镜头中心距约 60.9 mm 接近</td></tr>
+            </tbody></table>
+          </div>
+          <div class="table-wrap" style="margin-top:12px">
+            <table><thead><tr><th>真实距离</th><th>程序输出 Z</th><th>绝对误差</th><th>相对误差</th></tr></thead><tbody>
+              <tr><td>0.500 m</td><td>0.493 m</td><td>7 mm</td><td>1.40%</td></tr>
+              <tr><td>0.800 m</td><td>0.791 m</td><td>9 mm</td><td>1.13%</td></tr>
+              <tr><td>1.000 m</td><td>0.980 m</td><td>20 mm</td><td>2.00%</td></tr>
+              <tr><td>1.500 m</td><td>待测</td><td>待测</td><td>待测</td></tr>
+              <tr><td>2.000 m</td><td>待测</td><td>待测</td><td>待测</td></tr>
+            </tbody></table>
+          </div>
+          <p class="mini">该案例用于说明双目角点顺序对 Stereo RMS 的影响，以及基线、校正与测距结果之间的交叉验证关系。上述数据不得作为其他相机或新一轮实验的默认参数。</p>
+        </div>
+        <button class="btn teal mark-done" data-section="records">标记章节完成</button>
+      </section>
+
+      <section class="section" id="practice">
+        <div class="section-head"><div><div class="kicker">11 · KNOWLEDGE CHECK</div><h2>知识检查与阶段考核</h2><p class="section-intro">通过概念辨析与参数识别检查关键知识点。答题结果保存在当前浏览器。</p></div></div>
+        <div class="card">
+          <div class="card-title">知识检查 <small id="quizProgress">0 / 6 项已答对</small></div>
+          <div id="quizList">
+            <div class="quiz-q" data-q="q1" data-answer="B"><h4>任务 1｜识别内参矩阵 K 中描述焦距与主点的参数组合。</h4><label class="option"><input type="radio" name="q1" value="A">A. k₁、k₂、p₁、p₂</label><label class="option"><input type="radio" name="q1" value="B">B. fₓ、fᵧ、cₓ、cᵧ</label><label class="option"><input type="radio" name="q1" value="C">C. R、T、E、F</label><label class="option"><input type="radio" name="q1" value="D">D. X、Y、Z、视差</label><button class="btn check-answer" type="button">检查答案</button><div class="feedback"></div></div>
+            <div class="quiz-q" data-q="q2" data-answer="C"><h4>任务 2｜说明变换 Xc = R·Xw + T 中 R 与 T 的物理含义。</h4><label class="option"><input type="radio" name="q2" value="A">A. 焦距和主点</label><label class="option"><input type="radio" name="q2" value="B">B. 径向和切向畸变</label><label class="option"><input type="radio" name="q2" value="C">C. 世界坐标到相机坐标的旋转与平移</label><label class="option"><input type="radio" name="q2" value="D">D. 图像宽度和高度</label><button class="btn check-answer" type="button">检查答案</button><div class="feedback"></div></div>
+            <div class="quiz-q" data-q="q3" data-answer="A"><h4>任务 3｜说明重投影 RMS 的主要评价对象。</h4><label class="option"><input type="radio" name="q3" value="A">A. 模型投影点与检测角点之间的像素误差</label><label class="option"><input type="radio" name="q3" value="B">B. 摄像头每秒输出的帧数</label><label class="option"><input type="radio" name="q3" value="C">C. 两镜头的物理距离</label><label class="option"><input type="radio" name="q3" value="D">D. 棋盘格方格边长的测量误差</label><button class="btn check-answer" type="button">检查答案</button><div class="feedback"></div></div>
+            <div class="quiz-q" data-q="q4" data-answer="D"><h4>任务 4｜判断 Brown–Conrady 五参数模型中 p₁、p₂ 描述的畸变类型。</h4><label class="option"><input type="radio" name="q4" value="A">A. 径向畸变</label><label class="option"><input type="radio" name="q4" value="B">B. 运动模糊</label><label class="option"><input type="radio" name="q4" value="C">C. 透视缩放</label><label class="option"><input type="radio" name="q4" value="D">D. 切向畸变</label><button class="btn check-answer" type="button">检查答案</button><div class="feedback"></div></div>
+            <div class="quiz-q" data-q="q5" data-answer="B"><h4>任务 5｜概述双目极线校正的几何目标。</h4><label class="option"><input type="radio" name="q5" value="A">A. 左右图像完全相同</label><label class="option"><input type="radio" name="q5" value="B">B. 对应点尽量位于同一水平线上</label><label class="option"><input type="radio" name="q5" value="C">C. 左右图像都变成灰度图</label><label class="option"><input type="radio" name="q5" value="D">D. 图像分辨率自动提高</label><button class="btn check-answer" type="button">检查答案</button><div class="feedback"></div></div>
+            <div class="quiz-q" data-q="q6" data-answer="A"><h4>任务 6｜写出双目外参平移向量 T 与基线长度的关系。</h4><label class="option"><input type="radio" name="q6" value="A">A. B = ||T||</label><label class="option"><input type="radio" name="q6" value="B">B. B = trace(R)</label><label class="option"><input type="radio" name="q6" value="C">C. B = fx / fy</label><label class="option"><input type="radio" name="q6" value="D">D. B = cx + cy</label><button class="btn check-answer" type="button">检查答案</button><div class="feedback"></div></div>
+          </div>
+        </div>
+<div class="card">
+          <div class="card-title">本课程的最终验收目标</div>
+          <p class="mini">课程验收要求：能够完整说明相机标定的几何基础、棋盘格数据采集方法、K / D / R / T 的估计过程、重投影误差的评价边界、双目极线校正原理及已知距离验证方法；能够在 Windows 或 Linux PC 上独立完成核心实验，并形成可复查的实验记录。</p>
+        </div>
+        <button class="btn teal mark-done" data-section="practice">标记章节完成</button>
+      </section>
+
+      <footer class="mini" style="padding:20px 2px 0;border-top:1px solid var(--line)">Camera Calibration Lab · 教学仿真用于理解几何关系；实际标定请以真实采集数据、OpenCV 计算结果和独立验证为准。</footer>
+    </div>
+  </main>
+
+  <aside class="rightbar">
+    <div class="right-block">
+      <div class="right-label">CURRENT CHAPTER</div>
+      <div class="right-title" id="rightChapter">学习总览</div>
+      <div class="right-tip" id="rightSummary">按照成像模型、参数估计、标定流程与几何验证的顺序组织课程内容。</div>
+    </div>
+    <div class="right-block">
+      <div class="right-label">KEY FORMULA</div>
+      <div class="right-formula" id="rightFormula">K、D、R、T<br>建立相机几何模型</div>
+    </div>
+    <div class="right-block">
+      <div class="right-label">WATCH OUT</div>
+      <div class="right-tip" id="rightPitfall">不要把教学滑块值当成真实标定参数；实验数据必须来自实际采集与计算。</div>
+    </div>
+    <div class="right-block">
+      <div class="right-label">IN THIS CHAPTER</div>
+      <div id="rightLinks"><button class="right-link" data-jump="imaging">01 相机成像原理</button><button class="right-link" data-jump="intrinsics">02 内参与外参</button></div>
+    </div>
+    <div class="right-block">
+      <div class="right-label">LEARNING PROGRESS</div>
+      <div class="right-progress"><span>章节</span><strong id="sideProgress">0 / 11</strong></div>
+      <div class="progress-track"><div class="progress-fill" id="sideProgressBar"></div></div>
+      <div class="right-progress"><span>练习正确</span><strong id="sideQuiz">0 / 6</strong></div>
+      <div class="right-progress"><span>实验记录</span><strong id="sideRecords">0 条</strong></div>
+    </div>
+    <div class="right-block">
+      <div class="right-label">QUALITY CONTROL</div>
+      <div class="right-tip">标定结果的交叉验证项目：<br>① RMS / 重投影残差<br>② K、D 的合理性<br>③ R、T 与机械结构<br>④ 校正后极线对齐<br>⑤ 已知距离验证</div>
+    </div>
+    <div class="mini">章节进度、练习结果与实验记录保存在当前浏览器本地存储中，不会自动跨浏览器或跨设备同步。</div>
+  </aside>
+</div>
+
+<script>
+let $ = (s, root=document) => root.querySelector(s);
+const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+const STORE = "cameraCalibrationLab.v1";
+const sections = ["overview","imaging","intrinsics","distortion","corners","mono","stereo","rectify","workflow","troubleshoot","records","practice"];
+const chapterNames = {
+ overview:"学习总览",imaging:"01 相机成像原理",intrinsics:"02 内参与外参",distortion:"03 镜头畸变",
+ corners:"04 棋盘格与角点",mono:"05 单目标定",stereo:"06 双目标定",rectify:"07 图像校正",
+ workflow:"08 PC 实验流程",troubleshoot:"09 故障排查手册",records:"10 实验记录台",practice:"11 知识检查"
+};
+const knowledge = {
+ overview:["从针孔模型到双目校正，建立完整的相机几何模型。","K、D、R、T","不要把仿真参数当作实测结果。",["imaging","intrinsics","workflow"]],
+ imaging:["空间点通过光心投影到成像平面，深度和焦距共同影响投影尺度。","u = fx·X/Z + cx","注意焦距单位：仿真滑块 mm，标定矩阵 fx/fy 通常为 pixel。",["intrinsics","distortion"]],
+ intrinsics:["K 描述相机内部几何；R、T 描述坐标系之间的刚体变换。","Xc = R·Xw + T","R/T 的方向取决于坐标变换约定，写报告时必须说明。",["distortion","mono"]],
+ distortion:["径向畸变与切向畸变共同描述真实镜头偏离理想针孔模型的部分。","r² = x² + y²","不能只凭 k1 的正负给镜头定性；要看模型约定和实际图像。",["corners","mono"]],
+ corners:["棋盘格提供已知平面对象点；角点检测建立对象点与像素点对应。","Pij ↔ pij","双目左右角点编号必须指向同一个物理角点。",["mono","stereo"]],
+ mono:["多张不同姿态图像共同约束共享的 K、D；每张图像有各自外参。","min Σ ||p − p̂||²","图像数量不能替代姿态多样性；应检查视场覆盖与逐图残差分布。",["stereo","records"]],
+ stereo:["双目标定在左右单目标定基础上估计相对 R、T。","B = ||T||","同步、尺寸一致、角点同序；基线要和机械尺寸交叉验证。",["rectify","records"]],
+ rectify:["校正变换让对应点尽量位于同一水平线上。","y′L ≈ y′R","校正图视觉上整齐不等于测距准确，还要验证视差和已知距离。",["workflow","troubleshoot"]],
+ workflow:["Windows/Linux PC 可完成核心采集与标定；树莓派只作为连接与部署实践。","calibrateCamera → stereoCalibrate → stereoRectify","记录脚本版本、原始图像、图像尺寸和参数单位。",["troubleshoot","records"]],
+ troubleshoot:["按证据定位问题：采集、角点、参数估计、对应关系、校正或测距。","现象 → 原因 → 检查","每次优先验证单一环节，保留修改前后的配置与结果，以便定位误差来源。",["records","practice"]],
+ records:["实验记录必须可追溯；未知项留空或写待确认。","K / D / R / T / RMS","RMS 不能替代基线、极线对齐和已知距离验证。",["practice","workflow"]],
+ practice:["通过概念辨析与参数识别检查关键知识点。","理解 → 实验 → 验证","知识检查不能替代真实设备上的完整标定实践。",["overview","records"]]
+};
+let state = {done:[], quizCorrect:[], records:[]};
+try { const saved = JSON.parse(localStorage.getItem(STORE)||"null"); if(saved) state={...state,...saved}; } catch(e){}
+function persist(){
+ try { localStorage.setItem(STORE,JSON.stringify(state)); }
+ catch(e) { console.warn("本机浏览器未允许持久化存储，请及时导出实验记录。",e); }
+ updateProgress();
+}
+function updateProgress(){
+ const n=state.done.length, q=state.quizCorrect.length;
+ const pct=Math.round(n/11*100);
+ $("#progressText").textContent=`${n} / 11 个章节已完成`;
+ $("#progressPercent").textContent=pct+"%"; $("#mainProgress").style.width=pct+"%";
+ $("#sideProgress").textContent=`${n} / 11`; $("#sideProgressBar").style.width=pct+"%";
+ $("#sideQuiz").textContent=`${q} / 6`; $("#quizProgress").textContent=`${q} / 6 项已答对`;
+ if($("#sideRecords")) $("#sideRecords").textContent=`${(state.records||[]).length} 条`;
+ $$(".nav-item[data-target]").forEach(b=>{const id=b.dataset.target;b.classList.toggle("completed",state.done.includes(id));const num=$(".nav-num",b);if(num)num.textContent=state.done.includes(id)?"✓":String(sections.indexOf(id)).padStart(2,"0");});
+}
+function jump(id){
+ const el=$("#"+id); if(!el)return;
+ el.scrollIntoView({behavior:"smooth",block:"start"});
+ setActive(id);
+}
+function setActive(id){
+ $$(".nav-item").forEach(b=>b.classList.toggle("active",b.dataset.target===id));
+ $("#crumbTitle").textContent=chapterNames[id]||"学习总览";
+ $("#rightChapter").textContent=chapterNames[id]||"学习总览";
+ const k=knowledge[id]||knowledge.overview;
+ $("#rightSummary").textContent=k[0]; $("#rightFormula").textContent=k[1]; $("#rightPitfall").textContent=k[2];
+ $("#rightLinks").innerHTML=k[3].map(x=>`<button class="right-link" data-jump="${x}">${chapterNames[x]}</button>`).join("");
+}
+$$(".nav-item").forEach(b=>b.addEventListener("click",()=>{
+ jump(b.dataset.target);
+ $("#app").classList.remove("mobile-menu-open");
+}));
+$$("[data-jump]").forEach(b=>b.addEventListener("click",()=>jump(b.dataset.jump)));
+$("#rightLinks").addEventListener("click",e=>{const b=e.target.closest("[data-jump]");if(b)jump(b.dataset.jump)});
+const mainScroll=$("#mainScroll");
+let scrollTick=false;
+function updateActiveFromScroll(){
+ scrollTick=false;
+ const top=mainScroll.getBoundingClientRect().top+105;
+ let current="overview";
+ for(const id of sections){
+  const el=$("#"+id);
+  if(el && el.getBoundingClientRect().top<=top)current=id;
+ }
+ setActive(current);
+}
+mainScroll.addEventListener("scroll",()=>{
+ if(scrollTick)return;
+ scrollTick=true;
+ requestAnimationFrame(updateActiveFromScroll);
+},{passive:true});
+$$(".mark-done").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.section;if(!state.done.includes(id))state.done.push(id);persist();b.textContent="本章已完成";b.classList.add("primary")}));
+$("#collapseBtn").addEventListener("click",()=>{
+ if(window.innerWidth<=760){
+  $("#app").classList.remove("collapsed-left");
+  $("#app").classList.toggle("mobile-menu-open");
+ }else{
+  $("#app").classList.toggle("collapsed-left");
+ }
+});
+$("#resetProgressBtn").addEventListener("click",()=>{
+ if(!confirm("该操作仅重置章节完成状态与知识检查结果，不会删除实验记录。确认执行。"))return;
+ state.done=[];state.quizCorrect=[];persist();
+ $$(".mark-done").forEach(b=>{b.textContent="标记章节完成";b.classList.remove("primary")});
+ $$(".quiz-q").forEach(q=>{$(".feedback",q).className="feedback";$(".feedback",q).textContent="";$$("input",q).forEach(i=>i.checked=false)});
+
+});
+function presentation(on){
+ $("#app").classList.toggle("presentation",on);
+ if(on && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(()=>{});
+ if(!on && document.fullscreenElement) document.exitFullscreen().catch(()=>{});
+}
+$("#presentBtn").addEventListener("click",()=>presentation(true));
+$("#exitPresentBtn").addEventListener("click",()=>presentation(false));
+document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement)$("#app").classList.remove("presentation")});
+
+/* Pinhole projection diagram */
+function drawPinhole(){
+ const c=$("#pinholeCanvas"),ctx=c.getContext("2d");
+ const f=+$("#focal").value,z=+$("#depth").value,x=+$("#pointX").value;
+ const physicalX=f*x/z;
+ $("#focalOut").textContent=f+" mm";
+ $("#depthOut").textContent=z.toFixed(1)+" m";
+ $("#pointXOut").textContent=x.toFixed(2)+" m";
+ $("#imageXOut").textContent=physicalX.toFixed(3)+" mm";
+ $("#imageRatioOut").textContent=(x/z).toFixed(3);
+ const w=c.width,h=c.height, ox=135,cy=175;
+ ctx.clearRect(0,0,w,h); ctx.fillStyle="#fbfdff"; ctx.fillRect(0,0,w,h);
+ const planeX=ox+45+f*1.15;
+ // Optical distances are non-uniformly compressed for legibility.
+ // The projection p is ALWAYS the exact intersection of ray O-P and planeX.
+ const objX=340+z*43;
+ const objY=cy-x*108;
+ const fraction=(planeX-ox)/(objX-ox);
+ const projY=cy+(objY-cy)*fraction;
+ const ray=(x1,y1,x2,y2,color,width,dash)=>{
+   ctx.beginPath(); ctx.strokeStyle=color; ctx.lineWidth=width||1;
+   ctx.setLineDash(dash||[]); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke(); ctx.setLineDash([]);
+ };
+ ray(45,cy,625,cy,"#c4d0df",1,[5,5]);
+ ray(ox,cy,objX,objY,"#2477b7",1.8,[]);
+ ray(planeX,projY,objX,objY,"#18a59d",1.3,[5,5]);
+ ray(ox,cy-33,ox,cy+33,"#2f74d0",3);
+ ray(planeX,cy-100,planeX,cy+100,"#16a6a1",3);
+ ctx.fillStyle="#2f74d0";ctx.beginPath();ctx.arc(ox,cy,5,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle="#16a6a1";ctx.beginPath();ctx.arc(planeX,projY,6,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle="#cf8b27";ctx.beginPath();ctx.arc(objX,objY,7,0,Math.PI*2);ctx.fill();
+ ctx.font="12px sans-serif"; ctx.fillStyle="#39516c";
+ ctx.fillText("O：光心",ox-28,cy+48);
+ ctx.fillText("光轴（Z 方向）",520,cy-11);
+ ctx.fillStyle="#148781";ctx.fillText("p：投影点",planeX+11,projY-10);
+ ctx.fillText("虚拟成像平面",planeX-35,cy+120);
+ ctx.fillStyle="#926023";ctx.fillText("P：空间点",Math.min(538,objX+12),objY-12);
+ ctx.fillStyle="#526881";ctx.font="11px sans-serif";
+ ctx.fillText("光线 O–p–P 共线",20,26);
+ ctx.fillText(`f = ${f} mm     X = ${x.toFixed(2)} m     Z = ${z.toFixed(1)} m`,325,26);
+ ctx.fillText("横向坐标 X 在该二维截面中沿竖向绘制",20,314);
+} 
+["focal","depth","pointX"].forEach(id=>$("#"+id).addEventListener("input",drawPinhole));
+
+/* Distortion grid */
+function drawDistortion(){
+ const c=$("#distortionCanvas"),ctx=c.getContext("2d"),w=c.width,h=c.height;
+ const k1=+$("#k1").value,k2=+$("#k2").value,p1=+$("#p1").value,p2=+$("#p2").value;
+ $("#k1Out").textContent=k1.toFixed(2);$("#k2Out").textContent=k2.toFixed(2);$("#p1Out").textContent=p1.toFixed(3);$("#p2Out").textContent=p2.toFixed(3);
+ ctx.clearRect(0,0,w,h);ctx.fillStyle="#fbfdff";ctx.fillRect(0,0,w,h);
+ const cx=w/2,cy=h/2,s=190;
+ function map(x,y){const r2=x*x+y*y,rad=1+k1*r2+k2*r2*r2;return [x*rad+2*p1*x*y+p2*(r2+2*x*x),y*rad+p1*(r2+2*y*y)+2*p2*x*y]}
+ function line(points,color,width,dash=[]){ctx.beginPath();ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(dash);points.forEach((p,i)=>{const q=map(p[0],p[1]);const X=cx+q[0]*s,Y=cy-q[1]*s;if(i===0)ctx.moveTo(X,Y);else ctx.lineTo(X,Y)});ctx.stroke();ctx.setLineDash([])}
+ ctx.strokeStyle="#e5ebf3";ctx.lineWidth=1;ctx.setLineDash([3,4]);
+ for(let v=-.9;v<=.9001;v+=.3){ctx.beginPath();ctx.moveTo(cx+v*s,20);ctx.lineTo(cx+v*s,h-20);ctx.stroke();ctx.beginPath();ctx.moveTo(20,cy-v*s);ctx.lineTo(w-20,cy-v*s);ctx.stroke()}
+ ctx.setLineDash([]);
+ for(let v=-.9;v<=.9001;v+=.3){
+  let pts=[];for(let t=-.95;t<=.9501;t+=.025)pts.push([v,t]);line(pts,"#16a6a1",1.8);
+  pts=[];for(let t=-.95;t<=.9501;t+=.025)pts.push([t,v]);line(pts,"#16a6a1",1.8);
+ }
+ ctx.strokeStyle="#8293a9";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(cx,18);ctx.lineTo(cx,h-18);ctx.moveTo(18,cy);ctx.lineTo(w-18,cy);ctx.stroke();
+ ctx.fillStyle="#5e7087";ctx.font="11px sans-serif";ctx.fillText("主点",cx+7,cy-8);ctx.fillText("畸变后网格",18,18);
+}
+["k1","k2","p1","p2"].forEach(id=>$("#"+id).addEventListener("input",drawDistortion));
+$("#distReset").addEventListener("click",()=>{Object.assign($("#k1"),{value:-.18});$("#k2").value=.04;$("#p1").value=0;$("#p2").value=0;drawDistortion()});
+
+/* Chessboard corner map */
+function drawChess(){
+ const c=$("#chessCanvas"),ctx=c.getContext("2d"),angle=+$("#boardAngle").value*Math.PI/180,scale=+$("#boardScale").value,reverse=$("#reverseCorners").checked;
+ $("#boardAngleOut").textContent=Math.round(angle*180/Math.PI)+"°";$("#boardScaleOut").textContent=scale.toFixed(2)+"×";
+ ctx.clearRect(0,0,c.width,c.height);ctx.fillStyle="#fbfdff";ctx.fillRect(0,0,c.width,c.height);
+ const cell=30*scale,cols=9,rows=9,cx=310,cy=205;
+ ctx.save();ctx.translate(cx,cy);ctx.rotate(angle);
+ for(let r=0;r<rows;r++)for(let col=0;col<cols;col++){
+  ctx.fillStyle=((r+col)%2===0)?"#263c57":"#eef2f7";
+  ctx.fillRect((col-4.5)*cell,(r-4.5)*cell,cell,cell);
+ }
+ let id=0;
+ for(let r=1;r<=8;r++)for(let col=1;col<=8;col++){
+  id++;let idx=reverse?64-id+1:id;
+  const x=(col-4.5)*cell,y=(r-4.5)*cell;
+  ctx.fillStyle="#17b5a8";ctx.beginPath();ctx.arc(x,y,3.3,0,Math.PI*2);ctx.fill();
+  if(idx<=8 || idx===64){ctx.fillStyle="#087d77";ctx.font="9px sans-serif";ctx.fillText(idx,x+5,y-5)}
+ }
+ ctx.restore();
+ ctx.fillStyle="#53647a";ctx.font="11px sans-serif";ctx.fillText("8 × 8 内角点",20,28);ctx.fillText(reverse?"角点编号方向：反转（示意）":"角点编号方向：正向",20,46);
+ ctx.fillText("注：此处为平面旋转示意，真实采集还需覆盖不同透视倾角。",20, c.height-16);
+}
+["boardAngle","boardScale","reverseCorners"].forEach(id=>$("#"+id).addEventListener("input",drawChess));
+
+/* Monocular pose coverage: deterministic illustrative poses, not data */
+function drawPose(){
+ const c=$("#poseCanvas"),ctx=c.getContext("2d"),count=+$("#poseCount").value,variety=+$("#poseVariety").value;
+ $("#poseCountOut").textContent=count+" 张";$("#poseVarietyOut").textContent=variety+" / 5";
+ ctx.clearRect(0,0,c.width,c.height);ctx.fillStyle="#fbfdff";ctx.fillRect(0,0,c.width,c.height);
+ const x0=35,y0=25,W=c.width-70,H=c.height-55;
+ ctx.strokeStyle="#dce5ef";ctx.strokeRect(x0,y0,W,H);
+ for(let i=1;i<4;i++){ctx.beginPath();ctx.moveTo(x0+W*i/4,y0);ctx.lineTo(x0+W*i/4,y0+H);ctx.stroke();ctx.beginPath();ctx.moveTo(x0,y0+H*i/4);ctx.lineTo(x0+W,y0+H*i/4);ctx.stroke()}
+ for(let i=0;i<count;i++){
+  const a=i*2.399963229728653;
+  const spread=0.13+variety*.115;
+  const rx=.5+Math.cos(a)*spread*(.65+((i*7)%5)/10);
+  const ry=.5+Math.sin(a)*spread*(.65+((i*3)%7)/12);
+  const r=5+((i*5)%4)*1.5;
+  ctx.save();ctx.translate(x0+rx*W,y0+ry*H);ctx.rotate((i%7-3)*.08*variety);
+  ctx.fillStyle="rgba(22,166,161,.15)";ctx.strokeStyle="#16a6a1";ctx.lineWidth=1.2;ctx.fillRect(-r,-r*.72,2*r,1.44*r);ctx.strokeRect(-r,-r*.72,2*r,1.44*r);ctx.restore();
+ }
+ ctx.fillStyle="#5f7189";ctx.font="10px sans-serif";ctx.fillText("图像左上",x0,y0-8);ctx.fillText("图像右下",x0+W-50,y0+H+18);
+ let status=variety<=2?"覆盖度：偏低。应增加倾斜角度与边缘位置。":variety===3?"覆盖度：中等。建议增加边缘位置与倾斜姿态。":"覆盖度：姿态较丰富。仍需检查图像清晰度与角点检测质量。";
+ if(count<10)status="样本数量较少；先增加有效图像，再检查姿态多样性。";
+ $("#poseStatus").textContent=status;
+}
+["poseCount","poseVariety"].forEach(id=>$("#"+id).addEventListener("input",drawPose));
+
+/* Stereo geometry */
+function drawStereo(){
+ const c=$("#stereoCanvas"),ctx=c.getContext("2d"),B=+$("#baseline").value;
+ const yaw=+$("#stYaw").value,off=+$("#stVertical").value;
+ $("#baselineOut").textContent=B+" mm";
+ $("#stYawOut").textContent=yaw.toFixed(1)+"°";
+ $("#stVerticalOut").textContent=off+" px";
+ ctx.clearRect(0,0,c.width,c.height);
+ ctx.fillStyle="#fbfdff";ctx.fillRect(0,0,c.width,c.height);
+ const cl={x:125,y:164},cr={x:125+B*1.85,y:164},P={x:506,y:54};
+ const theta=yaw*Math.PI/180,cos=Math.cos(theta),sin=Math.sin(theta);
+ function line(x1,y1,x2,y2,color,width,dash){ctx.beginPath();ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(dash||[]);ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();ctx.setLineDash([])}
+ line(cl.x,cl.y,cr.x,cr.y,"#c88727",3);
+ [cl,cr].forEach((cam,i)=>{
+   ctx.fillStyle="#234b6a";ctx.fillRect(cam.x-16,cam.y-10,32,20);
+   ctx.fillStyle="#16a6a1";ctx.beginPath();ctx.arc(cam.x,cam.y,5,0,2*Math.PI);ctx.fill();
+   line(cam.x,cam.y,P.x,P.y,i===0?"#2f74d0":"#d68b2c",1.4,[5,4]);
+ });
+ line(cr.x,cr.y,cr.x+56*cos,cr.y-56*sin,"#16a6a1",2);
+ ctx.fillStyle="#d68b2c";ctx.beginPath();ctx.arc(P.x,P.y,6,0,Math.PI*2);ctx.fill();
+ ctx.font="11px sans-serif";ctx.fillStyle="#425a74";
+ ctx.fillText("左相机",cl.x-19,189);ctx.fillText("右相机",cr.x-19,189);ctx.fillText("空间点 P",P.x+9,P.y-5);
+ ctx.fillText(`基线 B = ${B} mm`,cl.x+12,148);
+ ctx.fillText("右目光轴偏转",cr.x+20,112);
+ // Horizontal yaw projection for an ideal pinhole pair with a synthetic
+ // vertical offset to illustrate unrectified vertical mismatch.
+ const fx=650,cx=320,cy=240,Z=2.0,X=0.25,Y=0.05;
+ const xR=X-B/1000;
+ const Xrc=xR*cos-Z*sin, Zrc=xR*sin+Z*cos;
+ const uL=fx*X/Z+cx, vL=fx*Y/Z+cy;
+ const uR=fx*Xrc/Zrc+cx, vR=fx*Y/Zrc+cy+off;
+ function panel(x,label,u,v,color){
+   const y=219,W=295,H=142;
+   ctx.fillStyle="#f5f9fd";ctx.fillRect(x,y,W,H);
+   ctx.strokeStyle="#d7e2ee";ctx.strokeRect(x,y,W,H);
+   line(x+10,y+H/2,x+W-10,y+H/2,"#dbe4ec",1,[3,4]);
+   line(x+W/2,y+15,x+W/2,y+H-12,"#dbe4ec",1,[3,4]);
+   const px=x+u/640*W,py=y+v/480*H;
+   ctx.fillStyle=color;ctx.beginPath();ctx.arc(px,py,5.5,0,Math.PI*2);ctx.fill();
+   ctx.fillStyle="#486078";ctx.font="11px sans-serif";ctx.fillText(label,x+12,y+16);
+   ctx.fillText(`u=${u.toFixed(1)} px   v=${v.toFixed(1)} px`,x+12,y+H-10);
+ }
+ panel(17,"左目图像（理想针孔）",uL,vL,"#2f74d0");
+ panel(339,"右目图像（含示意垂直错位）",uR,vR,"#d68b2c");
+ ctx.fillStyle="#5f7188";ctx.font="11px sans-serif";
+ ctx.fillText(`横向像素差 Δu=${(uL-uR).toFixed(1)} px，纵向像素差 Δv=${(vL-vR).toFixed(1)} px`,17,383);
+}
+["baseline","stYaw","stVertical"].forEach(id=>$("#"+id).addEventListener("input",drawStereo));
+
+/* Rectification comparison */
+function drawRectify(){
+ const c=$("#rectifyCanvas"),ctx=c.getContext("2d"),off=+$("#rectOffset").value,res=+$("#rectResidual").value;
+ $("#rectOffsetOut").textContent=off+" px";$("#rectResidualOut").textContent=res+" px";
+ ctx.clearRect(0,0,c.width,c.height);ctx.fillStyle="#fbfdff";ctx.fillRect(0,0,c.width,c.height);
+ function panel(x,title,shift,after){
+  const y=54,w=380,h=300;ctx.fillStyle="#f6f9fc";ctx.fillRect(x,y,w,h);ctx.strokeStyle="#dce5ef";ctx.strokeRect(x,y,w,h);
+  ctx.fillStyle="#32465f";ctx.font="bold 13px sans-serif";ctx.fillText(title,x+12,34);
+  for(let i=0;i<5;i++){ctx.strokeStyle="#dbe4ef";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x+15,y+35+i*52);ctx.lineTo(x+w-15,y+35+i*52);ctx.stroke()}
+  const ys=[y+86,y+166,y+236],xL=x+125,xR=x+255;
+  ys.forEach((yy,i)=>{
+   const dy=after?(i%2?res:-res):shift*(i%2?-.45:.55);
+   ctx.fillStyle="#2f74d0";ctx.beginPath();ctx.arc(xL,yy,6,0,Math.PI*2);ctx.fill();
+   ctx.fillStyle="#d68b2c";ctx.beginPath();ctx.arc(xR,yy+dy,6,0,Math.PI*2);ctx.fill();
+   ctx.strokeStyle="#9babc0";ctx.setLineDash([3,3]);ctx.beginPath();ctx.moveTo(xL,yy);ctx.lineTo(xR,yy+dy);ctx.stroke();ctx.setLineDash([]);
+  });
+  ctx.fillStyle="#2f74d0";ctx.fillText("左目",xL-13,y+h-16);ctx.fillStyle="#a36a1d";ctx.fillText("右目",xR-13,y+h-16);
+ }
+ panel(35,"校正前：对应点纵坐标不同",off,false);panel(485,"校正后：对应点纵坐标接近",res,true);
+ ctx.fillStyle="#60728b";ctx.font="11px sans-serif";ctx.fillText("蓝点与橙点代表同一个空间点在左右图中的对应位置（示意）",35,392);
+}
+["rectOffset","rectResidual"].forEach(id=>$("#"+id).addEventListener("input",drawRectify));
+
+
+/* Disparity-to-depth teaching visualization */
+function drawDepth(){
+ const c=$("#depthCanvas"),ctx=c.getContext("2d");
+ const f=+$("#depthF").value,B=+$("#depthB").value,d=+$("#depthDisp").value;
+ const Z=f*B/d;
+ $("#depthFOut").textContent=f.toFixed(1)+" px";
+ $("#depthBOut").textContent=B.toFixed(1)+" mm";
+ $("#depthDispOut").textContent=d.toFixed(0)+" px";
+ $("#depthResult").textContent=Z.toFixed(1)+" mm";
+ $("#depthResultM").textContent=(Z/1000).toFixed(3)+" m";
+ ctx.clearRect(0,0,c.width,c.height);ctx.fillStyle="#fbfdff";ctx.fillRect(0,0,c.width,c.height);
+ const y=230,L={x:155,y},R={x:300,y},P={x:650,y:72};
+ ctx.strokeStyle="#9eb0c4";ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(L.x,L.y);ctx.lineTo(R.x,R.y);ctx.stroke();
+ ctx.fillStyle="#244b6b";ctx.fillRect(L.x-18,L.y-10,36,20);ctx.fillRect(R.x-18,R.y-10,36,20);
+ ctx.fillStyle="#16a6a1";[L,R].forEach(p=>{ctx.beginPath();ctx.arc(p.x,p.y,5,0,Math.PI*2);ctx.fill()});
+ ctx.fillStyle="#405773";ctx.font="12px sans-serif";ctx.fillText("左相机 Oₗ",L.x-32,L.y+34);ctx.fillText("右相机 Oᵣ",R.x-32,R.y+34);
+ ctx.strokeStyle="#c88727";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(L.x,L.y-22);ctx.lineTo(R.x,R.y-22);ctx.stroke();
+ ctx.fillStyle="#98651e";ctx.fillText(`基线 B = ${B.toFixed(1)} mm`,185,195);
+ ctx.fillStyle="#d68b2c";ctx.beginPath();ctx.arc(P.x,P.y,7,0,Math.PI*2);ctx.fill();ctx.fillText("空间点 P",P.x+12,P.y-9);
+ ctx.strokeStyle="#8ea4bd";ctx.setLineDash([6,5]);ctx.beginPath();ctx.moveTo(L.x,L.y);ctx.lineTo(P.x,P.y);ctx.moveTo(R.x,R.y);ctx.lineTo(P.x,P.y);ctx.stroke();ctx.setLineDash([]);
+ const imgY=294;ctx.strokeStyle="#16a6a1";ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(90,imgY);ctx.lineTo(365,imgY);ctx.stroke();
+ const xL=175,xR=Math.max(110,xL-Math.min(120,d*.75));
+ ctx.fillStyle="#2f74d0";ctx.beginPath();ctx.arc(xL,imgY,5,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle="#c88727";ctx.beginPath();ctx.arc(xR,imgY,5,0,Math.PI*2);ctx.fill();
+ ctx.strokeStyle="#526b87";ctx.beginPath();ctx.moveTo(xR,imgY+17);ctx.lineTo(xL,imgY+17);ctx.stroke();
+ ctx.beginPath();ctx.moveTo(xR,imgY+12);ctx.lineTo(xR,imgY+22);ctx.moveTo(xL,imgY+12);ctx.lineTo(xL,imgY+22);ctx.stroke();
+ ctx.fillStyle="#526b87";ctx.font="11px sans-serif";ctx.fillText(`视差 d = ${d.toFixed(0)} px`,xR+8,imgY+39);
+ ctx.fillStyle="#60728b";ctx.fillText("校正后图像中的横向坐标差",90,328);
+ ctx.fillText(`Z = fB/d = ${Z.toFixed(1)} mm`,520,285);
+}
+["depthF","depthB","depthDisp"].forEach(id=>$("#"+id).addEventListener("input",drawDepth));
+
+function drawRange(){
+ const c=$("#rangeCanvas"),ctx=c.getContext("2d");
+ ctx.clearRect(0,0,c.width,c.height);ctx.fillStyle="#fbfdff";ctx.fillRect(0,0,c.width,c.height);
+ const O={x:95,y:250},P={x:420,y:70},Q={x:420,y:250};
+ ctx.strokeStyle="#2f74d0";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(O.x,O.y);ctx.lineTo(500,O.y);ctx.stroke();
+ ctx.strokeStyle="#16a6a1";ctx.beginPath();ctx.moveTo(O.x,O.y);ctx.lineTo(O.x,35);ctx.stroke();
+ ctx.strokeStyle="#9aacc1";ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(P.x,P.y);ctx.lineTo(Q.x,Q.y);ctx.stroke();ctx.setLineDash([]);
+ ctx.strokeStyle="#c88727";ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(O.x,O.y);ctx.lineTo(P.x,P.y);ctx.stroke();
+ ctx.fillStyle="#244b6b";ctx.beginPath();ctx.arc(O.x,O.y,6,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle="#d68b2c";ctx.beginPath();ctx.arc(P.x,P.y,7,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle="#405773";ctx.font="11px sans-serif";ctx.fillText("相机光心 O",O.x-32,O.y+22);ctx.fillText("目标点 P(X,Y,Z)",P.x-48,P.y-14);
+ ctx.fillStyle="#2f74d0";ctx.fillText("Z 轴方向",255,O.y+20);ctx.fillStyle="#168c88";ctx.fillText("Y",O.x-18,40);
+ ctx.fillStyle="#a36a1d";ctx.fillText("Range",240,142);ctx.fillStyle="#60728b";ctx.fillText("Z",Q.x+10,180);ctx.fillText("X",245,270);
+}
+
+/* Troubleshooting filter */
+$("#troubleFilter").addEventListener("change",e=>{
+ const v=e.target.value;
+ $$("[data-kind]",$("#troubleCards")).forEach(d=>d.style.display=(v==="all"||d.dataset.kind===v)?"":"none");
+});
+
+/* Quiz */
+const quizFeedback={
+ q1:"K 的四个主要参数是 fx、fy、cx、cy；畸变参数属于 D，外参属于 R/T。",
+ q2:"R 和 T 将世界坐标系中的点变换到相机坐标系，分别表示旋转和平移。",
+ q3:"RMS 反映重投影位置与检测角点之间的像素差异，不能单独作为最终验收结论。",
+ q4:"常见 OpenCV 五参数模型中 k1、k2、k3 为径向项，p1、p2 为切向项。",
+ q5:"极线校正希望同一空间点在左右图中具有近似相同的纵坐标。",
+ q6:"基线长度是平移向量的欧氏范数；单位由 T 的对象点单位决定。"
+};
+$$(".check-answer").forEach(btn=>btn.addEventListener("click",()=>{
+ const q=btn.closest(".quiz-q"),id=q.dataset.q,answer=q.dataset.answer,selected=$(`input[name="${id}"]:checked`,q),fb=$(".feedback",q);
+ if(!selected){fb.textContent="请选择一个选项后提交检查。";fb.className="feedback show bad";return}
+ if(selected.value===answer){
+  if(!state.quizCorrect.includes(id))state.quizCorrect.push(id);
+  fb.textContent="回答正确。"+quizFeedback[id];fb.className="feedback show good";
+ }else{
+  state.quizCorrect=state.quizCorrect.filter(x=>x!==id);
+  fb.textContent="答案不正确。请依据反馈内容重新核对相关概念。"+quizFeedback[id];fb.className="feedback show bad";
+ }
+ persist();
+}));
+
+/* Experiment records */
+const recordFields=["title","date","status","camera","resolution","count","board","square","monoRms","stereoRms","baseline","platform","leftParams","rightParams","stereoParams","pending"];
+function renderRecords(){
+ const tbody=$("#recordRows");$("#recordCount").textContent=state.records.length+" 条";
+ if(!state.records.length){tbody.innerHTML='<tr><td colspan="9" class="empty">当前暂无实验记录。请填写表单并保存。</td></tr>';return}
+ tbody.innerHTML=state.records.map((r,i)=>`<tr><td>${esc(r.title||"未命名实验")}</td><td>${esc(r.date||"—")}</td><td>${esc(r.camera||"—")}</td><td>${esc(r.resolution||"—")}</td><td>${esc(r.count||"—")}</td><td>${esc(r.monoRms||"—")}</td><td>${esc(r.stereoRms||"—")}</td><td>${esc(r.status||"待确认")}</td><td><button class="btn" data-delete="${i}" type="button">删除</button></td></tr>`).join("");
+}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("#recordForm").addEventListener("submit",e=>{
+ e.preventDefault();const fd=new FormData(e.currentTarget),r={id:Date.now()};
+ recordFields.forEach(k=>r[k]=String(fd.get(k)||"").trim());
+ state.records.push(r);persist();renderRecords();e.currentTarget.reset();
+});
+$("#recordRows").addEventListener("click",e=>{
+ const b=e.target.closest("[data-delete]");if(!b)return;
+ const i=+b.dataset.delete;if(confirm("确认删除当前实验记录。")){state.records.splice(i,1);persist();renderRecords()}
+});
+function download(name,content,type){
+ const blob=new Blob([content],{type});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=name;a.click();URL.revokeObjectURL(url);
+}
+$("#exportJson").addEventListener("click",()=>download("camera_calibration_records.json",JSON.stringify(state.records,null,2),"application/json;charset=utf-8"));
+$("#exportCsv").addEventListener("click",()=>{
+ const cols=recordFields,rows=[cols.join(","),...state.records.map(r=>cols.map(k=>'"'+String(r[k]||"").replace(/"/g,'""')+'"').join(","))];
+ download("camera_calibration_records.csv","\uFEFF"+rows.join("\r\n"),"text/csv;charset=utf-8");
+});
+document.querySelectorAll("canvas.diagram").forEach(canvas=>{
+ const logicalWidth=canvas.width,logicalHeight=canvas.height;
+ const scale=Math.max(3,window.devicePixelRatio||1);
+ canvas.width=Math.round(logicalWidth*scale);canvas.height=Math.round(logicalHeight*scale);
+ const context=canvas.getContext("2d");context.scale(scale,scale);
+ // Draw functions retain their original logical dimensions.
+ const proxy=new Proxy(canvas,{get(target,key){
+   if(key==="width")return logicalWidth;if(key==="height")return logicalHeight;
+   const value=Reflect.get(target,key,target);return typeof value==="function"?value.bind(target):value;
+ }});
+ const original=canvas.getContext.bind(canvas);
+ canvas.getContext=()=>context;
+ canvas._logicalProxy=proxy;
+});
+const originalQuery=$;
+$=(selector,root=document)=>{const element=originalQuery(selector,root);return element?._logicalProxy||element};
+renderRecords();updateProgress();drawPinhole();drawDistortion();drawChess();drawPose();drawStereo();drawRectify();drawDepth();drawRange();
+</script>
+</body>
+</html>

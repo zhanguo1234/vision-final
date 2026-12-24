@@ -1,0 +1,78 @@
+{
+ "created": "2026-12-23T12:28:35.797Z",
+ "width": 1280,
+ "height": 720,
+ "vis_min": 0.45,
+ "sessions": [
+  {
+   "session": "train_v5_near_edge_a",
+   "seed": 8101,
+   "accepted": 100,
+   "positives": 100,
+   "background": 0,
+   "attempts": 411,
+   "rejected": {
+    "target_not_near_edge": 311
+   },
+   "boxes": 165,
+   "clipped_boxes": 128,
+   "near_edge_boxes": 101,
+   "gate_counts": {
+    "0": 51,
+    "1": 60,
+    "2": 54
+   },
+   "water_counts": {
+    "overcast": 26,
+    "clear": 41,
+    "training": 33
+   }
+  },
+  {
+   "session": "train_v5_near_edge_b",
+   "seed": 8202,
+   "accepted": 100,
+   "positives": 100,
+   "background": 0,
+   "attempts": 449,
+   "rejected": {
+    "target_not_near_edge": 349
+   },
+   "boxes": 163,
+   "clipped_boxes": 130,
+   "near_edge_boxes": 104,
+   "gate_counts": {
+    "0": 52,
+    "1": 58,
+    "2": 53
+   },
+   "water_counts": {
+    "clear": 34,
+    "overcast": 29,
+    "training": 37
+   }
+  },
+  {
+   "session": "train_v5_overcast_wall_neg",
+   "seed": 8303,
+   "accepted": 64,
+   "positives": 0,
+   "background": 64,
+   "attempts": 119,
+   "rejected": {
+    "gate_visible": 55
+   },
+   "boxes": 0,
+   "clipped_boxes": 0,
+   "near_edge_boxes": 0,
+   "gate_counts": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+   },
+   "water_counts": {
+    "overcast": 64
+   }
+  }
+ ]
+}

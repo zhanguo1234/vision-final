@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Only needed to re-record gate captures/video; training and inference use the Python requirements.",
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

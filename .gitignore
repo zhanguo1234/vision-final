@@ -1,0 +1,42 @@
+# 虚拟环境与工具缓存
+.venv*/
+cache/
+node_modules/
+__pycache__/
+*.py[cod]
+*.cache
+.pytest_cache/
+
+# 内部记录、临时产物、审阅拼图
+_work/
+*.log
+*.tmp
+
+# 第二次任务的静态检查与相机逻辑测试日志作为证据保留
+!second_vision/results/evidence/
+!second_vision/results/evidence/*.log
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 密钥与凭据
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+
+# 综合任务：合并版超过 GitHub 单文件 100MB 限制，5 个分段已在仓库中
+final_digit_yolo/videos/inference_final/all_five_full.mp4
+
+# 第三次任务：待用户放实拍视频的入口
+third_yolo/incoming/
+
+# 第三次任务：录屏中间件与未入选候选帧只留本地，控制仓库体积
+third_yolo/videos/raw/
+third_yolo/dataset/candidates/

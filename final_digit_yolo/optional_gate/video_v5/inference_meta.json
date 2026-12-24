@@ -1,0 +1,15 @@
+{
+ "weights": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\optional_gate\\runs\\gate_yolo11n_v5_edge800_e40\\weights\\best.pt",
+ "imgsz": 800,
+ "conf": 0.35,
+ "iou": 0.5,
+ "fps": 24,
+ "frames": 1728,
+ "width": 1280,
+ "height": 720,
+ "fx_px": 762.722,
+ "assumed_gate_outer_width_m": 1.556,
+ "depth_formula": "Z = fx * 1.556 / bbox_width_px (near-frontal approximation)",
+ "theta_formula": "theta = atan((u_center - 640) / fx) in degrees",
+ "video": "final_digit_yolo\\optional_gate\\video_v5\\gate_full_inference_24fps.mp4"
+}

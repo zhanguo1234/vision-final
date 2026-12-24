@@ -1,0 +1,79 @@
+{
+ "createdAt": "2026-12-23T07:31:57.200Z",
+ "fps": 24,
+ "width": 1280,
+ "height": 720,
+ "fx": 762.722,
+ "dry": false,
+ "chapters": [
+  {
+   "id": "01_clear",
+   "water": "clear",
+   "seconds": 24,
+   "frames": 576,
+   "sampled": 576,
+   "totalGates": 1357,
+   "minGates": 1,
+   "maxGates": 3,
+   "fullyVisible": 1167,
+   "partialOrOccluded": 190,
+   "perGate": [
+    319,
+    462,
+    576
+   ],
+   "perGateFullyVisible": [
+    231,
+    405,
+    531
+   ],
+   "secondsElapsed": 29.7
+  },
+  {
+   "id": "02_training",
+   "water": "training",
+   "seconds": 24,
+   "frames": 576,
+   "sampled": 576,
+   "totalGates": 1299,
+   "minGates": 1,
+   "maxGates": 3,
+   "fullyVisible": 1120,
+   "partialOrOccluded": 179,
+   "perGate": [
+    264,
+    459,
+    576
+   ],
+   "perGateFullyVisible": [
+    203,
+    391,
+    526
+   ],
+   "secondsElapsed": 29.3
+  },
+  {
+   "id": "03_overcast",
+   "water": "overcast",
+   "seconds": 24,
+   "frames": 576,
+   "sampled": 576,
+   "totalGates": 1295,
+   "minGates": 1,
+   "maxGates": 3,
+   "fullyVisible": 1083,
+   "partialOrOccluded": 212,
+   "perGate": [
+    264,
+    455,
+    576
+   ],
+   "perGateFullyVisible": [
+    208,
+    406,
+    469
+   ],
+   "secondsElapsed": 27.7
+  }
+ ]
+}

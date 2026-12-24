@@ -1,0 +1,86 @@
+[
+ {
+  "chapter": "01_clear",
+  "kind": "wide",
+  "global_frame": 0,
+  "chapter_frame": 0,
+  "caption": "01 clear | widest: 3 full gates"
+ },
+ {
+  "chapter": "01_clear",
+  "kind": "near",
+  "global_frame": 230,
+  "chapter_frame": 230,
+  "caption": "01 clear | nearest gate_left GT 2.42 m"
+ },
+ {
+  "chapter": "01_clear",
+  "kind": "far",
+  "global_frame": 1,
+  "chapter_frame": 1,
+  "caption": "01 clear | farthest gate_right GT 9.04 m"
+ },
+ {
+  "chapter": "01_clear",
+  "kind": "multi",
+  "global_frame": 116,
+  "chapter_frame": 116,
+  "caption": "01 clear | 3 gates in frame, frame 116"
+ },
+ {
+  "chapter": "02_training",
+  "kind": "wide",
+  "global_frame": 576,
+  "chapter_frame": 0,
+  "caption": "02 training | widest: 3 full gates"
+ },
+ {
+  "chapter": "02_training",
+  "kind": "near",
+  "global_frame": 1053,
+  "chapter_frame": 477,
+  "caption": "02 training | nearest gate_left GT 1.84 m"
+ },
+ {
+  "chapter": "02_training",
+  "kind": "far",
+  "global_frame": 577,
+  "chapter_frame": 1,
+  "caption": "02 training | farthest gate_right GT 8.62 m"
+ },
+ {
+  "chapter": "02_training",
+  "kind": "multi",
+  "global_frame": 678,
+  "chapter_frame": 102,
+  "caption": "02 training | 3 gates in frame, frame 102"
+ },
+ {
+  "chapter": "03_overcast",
+  "kind": "wide",
+  "global_frame": 1152,
+  "chapter_frame": 0,
+  "caption": "03 overcast | widest: 3 full gates"
+ },
+ {
+  "chapter": "03_overcast",
+  "kind": "near",
+  "global_frame": 1577,
+  "chapter_frame": 425,
+  "caption": "03 overcast | nearest gate_left GT 1.84 m"
+ },
+ {
+  "chapter": "03_overcast",
+  "kind": "far",
+  "global_frame": 1153,
+  "chapter_frame": 1,
+  "caption": "03 overcast | farthest gate_right GT 8.31 m"
+ },
+ {
+  "chapter": "03_overcast",
+  "kind": "multi",
+  "global_frame": 1625,
+  "chapter_frame": 473,
+  "caption": "03 overcast | 3 gates in frame, frame 473"
+ }
+]

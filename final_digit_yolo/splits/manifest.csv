@@ -1,0 +1,911 @@
+﻿id,split,session,water,shot,target_digit,n_boxes,classes
+tr_a_0003,train,tr_a,training,large_right,0,1,0
+tr_a_0004,train,tr_a,training,medium_center,0,1,0
+tr_a_0007,train,tr_a,training,angled_near,0,2,0 8
+tr_a_0008,train,tr_a,training,large_center,1,1,1
+tr_a_0009,train,tr_a,training,large_left,1,1,1
+tr_a_0010,train,tr_a,training,large_right,1,1,1
+tr_a_0011,train,tr_a,training,medium_center,1,1,1
+tr_a_0012,train,tr_a,training,medium_left,1,1,1
+tr_a_0013,train,tr_a,training,medium_right,1,1,1
+tr_a_0014,train,tr_a,training,angled_near,1,2,1 6
+tr_a_0016,train,tr_a,training,large_left,2,1,2
+tr_a_0017,train,tr_a,training,large_right,2,1,2
+tr_a_0018,train,tr_a,training,medium_center,2,1,2
+tr_a_0019,train,tr_a,training,medium_left,2,1,2
+tr_a_0020,train,tr_a,training,medium_right,2,1,2
+tr_a_0021,train,tr_a,training,angled_near,2,2,2 5
+tr_a_0023,train,tr_a,training,large_left,3,1,3
+tr_a_0026,train,tr_a,training,medium_left,3,1,3
+tr_a_0027,train,tr_a,training,medium_right,3,1,3
+tr_a_0028,train,tr_a,training,angled_near,3,2,3 7
+tr_a_0029,train,tr_a,training,large_center,4,1,4
+tr_a_0030,train,tr_a,training,large_left,4,1,4
+tr_a_0031,train,tr_a,training,large_right,4,1,4
+tr_a_0032,train,tr_a,training,medium_center,4,1,4
+tr_a_0033,train,tr_a,training,medium_left,4,1,4
+tr_a_0034,train,tr_a,training,medium_right,4,1,4
+tr_a_0035,train,tr_a,training,angled_near,4,2,4 9
+tr_a_0036,train,tr_a,training,large_center,5,1,5
+tr_a_0037,train,tr_a,training,large_left,5,1,5
+tr_a_0038,train,tr_a,training,large_right,5,1,5
+tr_a_0039,train,tr_a,training,medium_center,5,1,5
+tr_a_0040,train,tr_a,training,medium_left,5,1,5
+tr_a_0041,train,tr_a,training,medium_right,5,1,5
+tr_a_0042,train,tr_a,training,angled_near,5,1,5
+tr_a_0043,train,tr_a,training,large_center,6,1,6
+tr_a_0044,train,tr_a,training,large_left,6,1,6
+tr_a_0045,train,tr_a,training,large_right,6,1,6
+tr_a_0046,train,tr_a,training,medium_center,6,1,6
+tr_a_0047,train,tr_a,training,medium_left,6,1,6
+tr_a_0048,train,tr_a,training,medium_right,6,1,6
+tr_a_0049,train,tr_a,training,angled_near,6,2,6 0
+tr_a_0051,train,tr_a,training,large_left,7,1,7
+tr_a_0053,train,tr_a,training,medium_center,7,1,7
+tr_a_0054,train,tr_a,training,medium_left,7,1,7
+tr_a_0056,train,tr_a,training,large_center,8,1,8
+tr_a_0057,train,tr_a,training,large_left,8,1,8
+tr_a_0058,train,tr_a,training,large_right,8,1,8
+tr_a_0059,train,tr_a,training,medium_center,8,1,8
+tr_a_0060,train,tr_a,training,medium_left,8,1,8
+tr_a_0061,train,tr_a,training,medium_right,8,1,8
+tr_a_0062,train,tr_a,training,angled_near,8,2,8 4
+tr_a_0063,train,tr_a,training,large_center,9,1,9
+tr_a_0064,train,tr_a,training,large_left,9,1,9
+tr_a_0065,train,tr_a,training,large_right,9,1,9
+tr_a_0066,train,tr_a,training,medium_center,9,1,9
+tr_a_0067,train,tr_a,training,medium_left,9,1,9
+tr_a_0068,train,tr_a,training,medium_right,9,1,9
+tr_a_0069,train,tr_a,training,angled_near,9,2,9 2
+tr_a_0072,train,tr_a,training,pair_angled,None,2,7 1
+tr_a_0073,train,tr_a,training,pair_mid,None,2,1 6
+tr_a_0074,train,tr_a,training,pair_angled,None,2,1 6
+tr_a_0075,train,tr_a,training,pair_mid,None,2,6 0
+tr_a_0077,train,tr_a,training,pair_angled,None,2,0 8
+tr_a_0082,train,tr_a,training,pair_mid,None,2,2 5
+tr_a_0083,train,tr_a,training,pair_angled,None,2,2 5
+tr_a_0090,train,tr_a,training,overview_oblique,None,2,7 1
+tr_a_0091,train,tr_a,training,overview_oblique,None,2,1 6
+tr_a_0092,train,tr_a,training,overview_oblique,None,2,6 0
+tr_a_0093,train,tr_a,training,overview_oblique,None,1,0
+tr_a_0094,train,tr_a,training,overview_oblique,None,2,8 4
+tr_a_0095,train,tr_a,training,overview_oblique,None,2,4 9
+tr_b_0001,train,tr_b,clear,large_center,0,1,0
+tr_b_0002,train,tr_b,clear,large_left,0,1,0
+tr_b_0003,train,tr_b,clear,large_right,0,1,0
+tr_b_0004,train,tr_b,clear,medium_center,0,1,0
+tr_b_0005,train,tr_b,clear,medium_left,0,1,0
+tr_b_0006,train,tr_b,clear,medium_right,0,1,0
+tr_b_0007,train,tr_b,clear,angled_near,0,2,0 4
+tr_b_0008,train,tr_b,clear,large_center,1,1,1
+tr_b_0009,train,tr_b,clear,large_left,1,1,1
+tr_b_0010,train,tr_b,clear,large_right,1,1,1
+tr_b_0011,train,tr_b,clear,medium_center,1,1,1
+tr_b_0012,train,tr_b,clear,medium_left,1,1,1
+tr_b_0013,train,tr_b,clear,medium_right,1,1,1
+tr_b_0014,train,tr_b,clear,angled_near,1,2,1 9
+tr_b_0015,train,tr_b,clear,large_center,2,1,2
+tr_b_0016,train,tr_b,clear,large_left,2,1,2
+tr_b_0017,train,tr_b,clear,large_right,2,1,2
+tr_b_0018,train,tr_b,clear,medium_center,2,1,2
+tr_b_0019,train,tr_b,clear,medium_left,2,1,2
+tr_b_0020,train,tr_b,clear,medium_right,2,1,2
+tr_b_0021,train,tr_b,clear,angled_near,2,2,2 6
+tr_b_0022,train,tr_b,clear,large_center,3,1,3
+tr_b_0023,train,tr_b,clear,large_left,3,1,3
+tr_b_0024,train,tr_b,clear,large_right,3,1,3
+tr_b_0025,train,tr_b,clear,medium_center,3,1,3
+tr_b_0026,train,tr_b,clear,medium_left,3,1,3
+tr_b_0027,train,tr_b,clear,medium_right,3,1,3
+tr_b_0028,train,tr_b,clear,angled_near,3,2,3 7
+tr_b_0029,train,tr_b,clear,large_center,4,1,4
+tr_b_0030,train,tr_b,clear,large_left,4,1,4
+tr_b_0032,train,tr_b,clear,medium_center,4,1,4
+tr_b_0033,train,tr_b,clear,medium_left,4,1,4
+tr_b_0034,train,tr_b,clear,medium_right,4,1,4
+tr_b_0035,train,tr_b,clear,angled_near,4,2,4 8
+tr_b_0036,train,tr_b,clear,large_center,5,1,5
+tr_b_0039,train,tr_b,clear,medium_center,5,1,5
+tr_b_0040,train,tr_b,clear,medium_left,5,1,5
+tr_b_0041,train,tr_b,clear,medium_right,5,1,5
+tr_b_0042,train,tr_b,clear,large_center,6,1,6
+tr_b_0043,train,tr_b,clear,large_left,6,1,6
+tr_b_0044,train,tr_b,clear,large_right,6,1,6
+tr_b_0045,train,tr_b,clear,medium_center,6,1,6
+tr_b_0046,train,tr_b,clear,medium_left,6,1,6
+tr_b_0047,train,tr_b,clear,medium_right,6,1,6
+tr_b_0048,train,tr_b,clear,angled_near,6,2,6 1
+tr_b_0049,train,tr_b,clear,large_center,7,1,7
+tr_b_0051,train,tr_b,clear,large_right,7,1,7
+tr_b_0052,train,tr_b,clear,medium_center,7,1,7
+tr_b_0053,train,tr_b,clear,medium_left,7,1,7
+tr_b_0054,train,tr_b,clear,medium_right,7,1,7
+tr_b_0055,train,tr_b,clear,large_center,8,1,8
+tr_b_0056,train,tr_b,clear,large_left,8,1,8
+tr_b_0058,train,tr_b,clear,medium_center,8,1,8
+tr_b_0059,train,tr_b,clear,medium_left,8,1,8
+tr_b_0060,train,tr_b,clear,medium_right,8,1,8
+tr_b_0061,train,tr_b,clear,angled_near,8,2,8 2
+tr_b_0062,train,tr_b,clear,large_center,9,1,9
+tr_b_0063,train,tr_b,clear,large_left,9,1,9
+tr_b_0064,train,tr_b,clear,large_right,9,1,9
+tr_b_0065,train,tr_b,clear,medium_center,9,1,9
+tr_b_0066,train,tr_b,clear,medium_left,9,1,9
+tr_b_0067,train,tr_b,clear,medium_right,9,1,9
+tr_b_0068,train,tr_b,clear,angled_near,9,2,9 5
+tr_b_0071,train,tr_b,clear,pair_angled,None,2,4 8
+tr_b_0073,train,tr_b,clear,pair_angled,None,2,8 2
+tr_b_0074,train,tr_b,clear,pair_mid,None,2,2 6
+tr_b_0075,train,tr_b,clear,pair_angled,None,2,2 6
+tr_b_0076,train,tr_b,clear,pair_mid,None,2,6 1
+tr_b_0077,train,tr_b,clear,pair_angled,None,2,6 1
+tr_b_0078,train,tr_b,clear,pair_mid,None,2,1 9
+tr_b_0079,train,tr_b,clear,pair_angled,None,2,1 9
+tr_b_0080,train,tr_b,clear,pair_angled,None,2,9 5
+tr_b_0081,train,tr_b,clear,pair_mid,None,2,5 3
+tr_b_0082,train,tr_b,clear,pair_angled,None,2,5 3
+tr_b_0083,train,tr_b,clear,pair_mid,None,2,3 7
+tr_b_0084,train,tr_b,clear,pair_angled,None,2,3 7
+tr_b_0086,train,tr_b,clear,triple_center,None,3,0 4 8
+tr_b_0088,train,tr_b,clear,triple_center,None,3,8 2 6
+tr_b_0089,train,tr_b,clear,triple_center,None,3,2 6 1
+tr_b_0092,train,tr_b,clear,triple_center,None,2,3 7
+tr_b_0093,train,tr_b,clear,overview_oblique,None,2,4 8
+tr_b_0094,train,tr_b,clear,overview_oblique,None,2,8 2
+tr_b_0095,train,tr_b,clear,overview_oblique,None,2,2 6
+tr_b_0096,train,tr_b,clear,overview_oblique,None,2,6 1
+tr_b_0097,train,tr_b,clear,overview_oblique,None,2,1 9
+tr_b_0098,train,tr_b,clear,overview_oblique,None,2,9 5
+tr_c_0001,train,tr_c,green,large_center,0,1,0
+tr_c_0007,train,tr_c,green,angled_near,0,2,0 7
+tr_c_0008,train,tr_c,green,large_center,1,1,1
+tr_c_0014,train,tr_c,green,angled_near,1,2,1 8
+tr_c_0019,train,tr_c,green,medium_left,2,1,2
+tr_c_0021,train,tr_c,green,angled_near,2,2,2 5
+tr_c_0024,train,tr_c,green,large_right,3,1,3
+tr_c_0027,train,tr_c,green,medium_right,3,1,3
+tr_c_0031,train,tr_c,green,medium_center,4,1,4
+tr_c_0032,train,tr_c,green,medium_left,4,1,4
+tr_c_0034,train,tr_c,green,angled_near,4,1,4
+tr_c_0035,train,tr_c,green,large_center,5,1,5
+tr_c_0036,train,tr_c,green,large_left,5,1,5
+tr_c_0037,train,tr_c,green,large_right,5,1,5
+tr_c_0040,train,tr_c,green,medium_right,5,1,5
+tr_c_0044,train,tr_c,green,large_right,6,1,6
+tr_c_0045,train,tr_c,green,medium_center,6,1,6
+tr_c_0046,train,tr_c,green,medium_left,6,1,6
+tr_c_0048,train,tr_c,green,angled_near,6,2,6 1
+tr_c_0050,train,tr_c,green,large_left,7,1,7
+tr_c_0053,train,tr_c,green,medium_left,7,1,7
+tr_c_0054,train,tr_c,green,medium_right,7,1,7
+tr_c_0057,train,tr_c,green,large_left,8,1,8
+tr_c_0059,train,tr_c,green,medium_center,8,1,8
+tr_c_0060,train,tr_c,green,medium_left,8,1,8
+tr_c_0062,train,tr_c,green,angled_near,8,2,8 4
+tr_c_0063,train,tr_c,green,large_center,9,1,9
+tr_c_0064,train,tr_c,green,large_left,9,1,9
+tr_c_0065,train,tr_c,green,large_right,9,1,9
+tr_c_0066,train,tr_c,green,medium_center,9,1,9
+tr_c_0067,train,tr_c,green,medium_left,9,1,9
+tr_c_0069,train,tr_c,green,angled_near,9,2,9 2
+tr_c_0071,train,tr_c,green,pair_angled,None,2,9 2
+tr_c_0075,train,tr_c,green,pair_angled,None,2,5 0
+tr_c_0080,train,tr_c,green,pair_mid,None,2,6 1
+tr_c_0082,train,tr_c,green,pair_angled,None,2,1 8
+tr_c_0084,train,tr_c,green,pair_angled,None,2,8 4
+tr_d_0021,train,tr_d,overcast,angled_near,2,1,2
+tr_d_0041,train,tr_d,overcast,angled_near,5,2,5 8
+tr_d_0045,train,tr_d,overcast,medium_center,6,1,6
+tr_d_0052,train,tr_d,overcast,medium_center,7,1,7
+tr_d_0061,train,tr_d,overcast,angled_near,8,2,8 0
+tr_d_0068,train,tr_d,overcast,angled_near,9,2,9 3
+tr_d_0074,train,tr_d,overcast,pair_angled,None,2,9 3
+tr_d_0076,train,tr_d,overcast,pair_angled,None,2,3 5
+tr_d_0080,train,tr_d,overcast,pair_angled,None,2,8 0
+tr_d_0081,train,tr_d,overcast,pair_mid,None,2,0 4
+tr_d_0082,train,tr_d,overcast,pair_angled,None,2,0 4
+tr_d_0084,train,tr_d,overcast,pair_angled,None,2,4 7
+tr_d_0085,train,tr_d,overcast,pair_mid,None,2,7 2
+tr_d_0086,train,tr_d,overcast,pair_angled,None,2,7 2
+tr_d_0089,train,tr_d,overcast,triple_center,None,3,3 5 8
+tr_d_0092,train,tr_d,overcast,triple_center,None,3,0 4 7
+tr_d_0093,train,tr_d,overcast,triple_center,None,3,4 7 2
+tr_d_0096,train,tr_d,overcast,overview_oblique,None,1,3
+tr_d_0097,train,tr_d,overcast,overview_oblique,None,2,8 0
+tr_d_0098,train,tr_d,overcast,overview_oblique,None,2,0 4
+val_a_0001,val,val_a,training,large_center,0,1,0
+val_a_0002,val,val_a,training,large_left,0,1,0
+val_a_0003,val,val_a,training,large_right,0,1,0
+val_a_0004,val,val_a,training,medium_center,0,1,0
+val_a_0005,val,val_a,training,medium_left,0,1,0
+val_a_0006,val,val_a,training,medium_right,0,1,0
+val_a_0007,val,val_a,training,angled_near,0,3,0 6 3
+val_a_0008,val,val_a,training,large_center,1,1,1
+val_a_0009,val,val_a,training,large_left,1,1,1
+val_a_0010,val,val_a,training,large_right,1,1,1
+val_a_0011,val,val_a,training,medium_center,1,1,1
+val_a_0012,val,val_a,training,medium_left,1,1,1
+val_a_0013,val,val_a,training,medium_right,1,1,1
+val_a_0014,val,val_a,training,angled_near,1,2,1 5
+val_a_0015,val,val_a,training,large_center,2,1,2
+val_a_0016,val,val_a,training,large_left,2,1,2
+val_a_0017,val,val_a,training,large_right,2,1,2
+val_a_0018,val,val_a,training,medium_center,2,1,2
+val_a_0019,val,val_a,training,medium_left,2,1,2
+val_a_0020,val,val_a,training,medium_right,2,1,2
+val_a_0021,val,val_a,training,angled_near,2,2,2 7
+val_a_0022,val,val_a,training,large_center,3,1,3
+val_a_0023,val,val_a,training,large_left,3,1,3
+val_a_0024,val,val_a,training,large_right,3,1,3
+val_a_0025,val,val_a,training,medium_center,3,1,3
+val_a_0026,val,val_a,training,medium_left,3,1,3
+val_a_0027,val,val_a,training,medium_right,3,1,3
+val_a_0028,val,val_a,training,angled_near,3,1,3
+val_a_0029,val,val_a,training,large_center,4,1,4
+val_a_0030,val,val_a,training,large_left,4,1,4
+val_a_0031,val,val_a,training,large_right,4,1,4
+val_a_0032,val,val_a,training,medium_center,4,1,4
+val_a_0033,val,val_a,training,medium_left,4,1,4
+val_a_0034,val,val_a,training,medium_right,4,1,4
+val_a_0035,val,val_a,training,angled_near,4,2,4 9
+val_a_0036,val,val_a,training,large_center,5,1,5
+val_a_0037,val,val_a,training,large_left,5,1,5
+val_a_0038,val,val_a,training,large_right,5,1,5
+val_a_0039,val,val_a,training,medium_center,5,1,5
+val_a_0040,val,val_a,training,medium_left,5,1,5
+val_a_0041,val,val_a,training,medium_right,5,1,5
+val_a_0042,val,val_a,training,angled_near,5,2,5 8
+val_a_0043,val,val_a,training,large_center,6,1,6
+val_a_0044,val,val_a,training,large_left,6,1,6
+val_a_0045,val,val_a,training,large_right,6,1,6
+val_a_0046,val,val_a,training,medium_center,6,1,6
+val_a_0047,val,val_a,training,medium_left,6,1,6
+val_a_0048,val,val_a,training,medium_right,6,1,6
+val_a_0049,val,val_a,training,large_center,7,1,7
+val_a_0050,val,val_a,training,large_left,7,1,7
+val_a_0051,val,val_a,training,large_right,7,1,7
+val_a_0052,val,val_a,training,medium_center,7,1,7
+val_a_0053,val,val_a,training,medium_left,7,1,7
+val_a_0054,val,val_a,training,medium_right,7,1,7
+val_a_0055,val,val_a,training,angled_near,7,2,7 1
+val_a_0056,val,val_a,training,large_center,8,1,8
+val_a_0057,val,val_a,training,large_left,8,1,8
+val_a_0058,val,val_a,training,large_right,8,1,8
+val_a_0059,val,val_a,training,medium_center,8,1,8
+val_a_0060,val,val_a,training,medium_left,8,1,8
+val_a_0061,val,val_a,training,medium_right,8,1,8
+val_a_0062,val,val_a,training,angled_near,8,2,8 0
+val_a_0063,val,val_a,training,large_center,9,1,9
+val_a_0064,val,val_a,training,large_left,9,1,9
+val_a_0065,val,val_a,training,large_right,9,1,9
+val_a_0066,val,val_a,training,medium_center,9,1,9
+val_a_0067,val,val_a,training,medium_left,9,1,9
+val_a_0068,val,val_a,training,medium_right,9,1,9
+val_a_0069,val,val_a,training,angled_near,9,2,9 2
+val_a_0070,val,val_a,training,pair_mid,None,2,4 9
+val_a_0071,val,val_a,training,pair_mid,None,2,9 2
+val_a_0072,val,val_a,training,pair_angled,None,2,9 2
+val_a_0073,val,val_a,training,pair_mid,None,2,2 7
+val_a_0074,val,val_a,training,pair_angled,None,2,2 7
+val_a_0075,val,val_a,training,pair_mid,None,2,7 1
+val_a_0076,val,val_a,training,pair_mid,None,2,1 5
+val_a_0077,val,val_a,training,pair_angled,None,2,1 5
+val_a_0078,val,val_a,training,pair_mid,None,2,5 8
+val_a_0079,val,val_a,training,pair_angled,None,2,5 8
+val_a_0080,val,val_a,training,pair_mid,None,2,8 0
+val_a_0081,val,val_a,training,pair_mid,None,2,0 6
+val_a_0082,val,val_a,training,pair_angled,None,2,0 6
+val_a_0083,val,val_a,training,pair_angled,None,2,6 3
+val_a_0084,val,val_a,training,triple_center,None,2,4 9
+val_a_0085,val,val_a,training,triple_center,None,3,9 2 7
+val_a_0086,val,val_a,training,triple_center,None,3,2 7 1
+val_a_0087,val,val_a,training,triple_center,None,3,7 1 5
+val_a_0088,val,val_a,training,triple_center,None,3,1 5 8
+val_a_0089,val,val_a,training,triple_center,None,3,5 8 0
+val_a_0090,val,val_a,training,triple_center,None,3,0 6 3
+val_a_0091,val,val_a,training,triple_center,None,2,6 3
+val_a_0092,val,val_a,training,overview_oblique,None,2,9 2
+val_a_0093,val,val_a,training,overview_oblique,None,2,2 7
+val_a_0094,val,val_a,training,overview_oblique,None,2,7 1
+val_a_0095,val,val_a,training,overview_oblique,None,1,1
+val_a_0096,val,val_a,training,overview_oblique,None,2,8 0
+val_b_0001,val,val_b,green,large_center,0,1,0
+val_b_0002,val,val_b,green,large_left,0,1,0
+val_b_0003,val,val_b,green,large_right,0,1,0
+val_b_0004,val,val_b,green,medium_center,0,1,0
+val_b_0005,val,val_b,green,medium_left,0,1,0
+val_b_0006,val,val_b,green,medium_right,0,1,0
+val_b_0007,val,val_b,green,angled_near,0,2,0 7
+val_b_0008,val,val_b,green,large_center,1,1,1
+val_b_0009,val,val_b,green,large_left,1,1,1
+val_b_0010,val,val_b,green,large_right,1,1,1
+val_b_0011,val,val_b,green,medium_center,1,1,1
+val_b_0012,val,val_b,green,medium_left,1,1,1
+val_b_0013,val,val_b,green,medium_right,1,1,1
+val_b_0014,val,val_b,green,angled_near,1,2,1 6
+val_b_0015,val,val_b,green,large_center,2,1,2
+val_b_0016,val,val_b,green,large_left,2,1,2
+val_b_0017,val,val_b,green,large_right,2,1,2
+val_b_0018,val,val_b,green,medium_center,2,1,2
+val_b_0019,val,val_b,green,medium_left,2,1,2
+val_b_0020,val,val_b,green,medium_right,2,1,2
+val_b_0021,val,val_b,green,angled_near,2,2,2 5
+val_b_0022,val,val_b,green,large_center,3,1,3
+val_b_0023,val,val_b,green,large_left,3,1,3
+val_b_0024,val,val_b,green,large_right,3,1,3
+val_b_0025,val,val_b,green,medium_center,3,1,3
+val_b_0026,val,val_b,green,medium_left,3,1,3
+val_b_0027,val,val_b,green,medium_right,3,1,3
+val_b_0028,val,val_b,green,angled_near,3,2,3 9
+val_b_0029,val,val_b,green,large_center,4,1,4
+val_b_0030,val,val_b,green,large_left,4,1,4
+val_b_0031,val,val_b,green,large_right,4,1,4
+val_b_0032,val,val_b,green,medium_center,4,1,4
+val_b_0033,val,val_b,green,medium_left,4,1,4
+val_b_0034,val,val_b,green,medium_right,4,1,4
+val_b_0035,val,val_b,green,angled_near,4,2,4 8
+val_b_0036,val,val_b,green,large_center,5,1,5
+val_b_0037,val,val_b,green,large_left,5,1,5
+val_b_0038,val,val_b,green,large_right,5,1,5
+val_b_0039,val,val_b,green,medium_center,5,1,5
+val_b_0040,val,val_b,green,medium_left,5,1,5
+val_b_0041,val,val_b,green,medium_right,5,1,5
+val_b_0042,val,val_b,green,angled_near,5,2,5 4
+val_b_0043,val,val_b,green,large_center,6,1,6
+val_b_0044,val,val_b,green,large_left,6,1,6
+val_b_0045,val,val_b,green,large_right,6,1,6
+val_b_0046,val,val_b,green,medium_center,6,1,6
+val_b_0047,val,val_b,green,medium_left,6,1,6
+val_b_0048,val,val_b,green,medium_right,6,1,6
+val_b_0049,val,val_b,green,large_center,7,1,7
+val_b_0050,val,val_b,green,large_left,7,1,7
+val_b_0051,val,val_b,green,large_right,7,1,7
+val_b_0052,val,val_b,green,medium_center,7,1,7
+val_b_0053,val,val_b,green,medium_left,7,1,7
+val_b_0054,val,val_b,green,medium_right,7,1,7
+val_b_0055,val,val_b,green,angled_near,7,2,7 2
+val_b_0056,val,val_b,green,large_center,8,1,8
+val_b_0057,val,val_b,green,large_left,8,1,8
+val_b_0058,val,val_b,green,large_right,8,1,8
+val_b_0059,val,val_b,green,medium_center,8,1,8
+val_b_0060,val,val_b,green,medium_left,8,1,8
+val_b_0061,val,val_b,green,medium_right,8,1,8
+val_b_0062,val,val_b,green,angled_near,8,1,8
+val_b_0063,val,val_b,green,large_center,9,1,9
+val_b_0064,val,val_b,green,large_left,9,1,9
+val_b_0065,val,val_b,green,large_right,9,1,9
+val_b_0066,val,val_b,green,medium_center,9,1,9
+val_b_0067,val,val_b,green,medium_left,9,1,9
+val_b_0068,val,val_b,green,medium_right,9,1,9
+val_b_0069,val,val_b,green,angled_near,9,2,9 0
+val_b_0070,val,val_b,green,pair_mid,None,2,1 6
+val_b_0071,val,val_b,green,pair_angled,None,2,1 6
+val_b_0072,val,val_b,green,pair_mid,None,2,6 3
+val_b_0073,val,val_b,green,pair_angled,None,2,6 3
+val_b_0074,val,val_b,green,pair_mid,None,2,3 9
+val_b_0075,val,val_b,green,pair_angled,None,2,3 9
+val_b_0076,val,val_b,green,pair_mid,None,2,0 7
+val_b_0077,val,val_b,green,pair_mid,None,2,7 2
+val_b_0078,val,val_b,green,pair_angled,None,2,7 2
+val_b_0079,val,val_b,green,pair_mid,None,2,5 4
+val_b_0080,val,val_b,green,pair_angled,None,2,5 4
+val_b_0081,val,val_b,green,pair_mid,None,2,4 8
+val_b_0082,val,val_b,green,pair_angled,None,2,4 8
+val_b_0083,val,val_b,green,triple_center,None,2,1 6
+val_b_0084,val,val_b,green,triple_center,None,3,6 3 9
+val_b_0085,val,val_b,green,triple_center,None,3,0 7 2
+val_b_0086,val,val_b,green,triple_center,None,3,7 2 5
+val_b_0087,val,val_b,green,triple_center,None,3,5 4 8
+val_b_0088,val,val_b,green,triple_center,None,2,4 8
+val_b_0089,val,val_b,green,overview_oblique,None,2,6 3
+val_b_0090,val,val_b,green,overview_oblique,None,2,3 9
+val_b_0091,val,val_b,green,overview_oblique,None,1,9
+val_b_0092,val,val_b,green,overview_oblique,None,2,0 7
+val_b_0093,val,val_b,green,overview_oblique,None,2,7 2
+val_b_0094,val,val_b,green,overview_oblique,None,2,2 5
+test_a_0001,test,test_a,clear,large_center,0,1,0
+test_a_0002,test,test_a,clear,large_left,0,1,0
+test_a_0003,test,test_a,clear,large_right,0,1,0
+test_a_0004,test,test_a,clear,medium_center,0,1,0
+test_a_0005,test,test_a,clear,medium_left,0,1,0
+test_a_0006,test,test_a,clear,medium_right,0,1,0
+test_a_0007,test,test_a,clear,angled_near,0,2,0 9
+test_a_0008,test,test_a,clear,large_center,1,1,1
+test_a_0009,test,test_a,clear,large_left,1,1,1
+test_a_0010,test,test_a,clear,large_right,1,1,1
+test_a_0011,test,test_a,clear,medium_center,1,1,1
+test_a_0012,test,test_a,clear,medium_left,1,1,1
+test_a_0013,test,test_a,clear,medium_right,1,1,1
+test_a_0014,test,test_a,clear,angled_near,1,2,1 7
+test_a_0015,test,test_a,clear,large_center,2,1,2
+test_a_0016,test,test_a,clear,large_left,2,1,2
+test_a_0017,test,test_a,clear,large_right,2,1,2
+test_a_0018,test,test_a,clear,medium_center,2,1,2
+test_a_0019,test,test_a,clear,medium_left,2,1,2
+test_a_0020,test,test_a,clear,medium_right,2,1,2
+test_a_0021,test,test_a,clear,angled_near,2,2,2 5
+test_a_0022,test,test_a,clear,large_center,3,1,3
+test_a_0023,test,test_a,clear,large_left,3,1,3
+test_a_0024,test,test_a,clear,large_right,3,1,3
+test_a_0025,test,test_a,clear,medium_center,3,1,3
+test_a_0026,test,test_a,clear,medium_left,3,1,3
+test_a_0027,test,test_a,clear,medium_right,3,1,3
+test_a_0028,test,test_a,clear,angled_near,3,2,3 6
+test_a_0029,test,test_a,clear,large_center,4,1,4
+test_a_0030,test,test_a,clear,large_left,4,1,4
+test_a_0031,test,test_a,clear,large_right,4,1,4
+test_a_0032,test,test_a,clear,medium_center,4,1,4
+test_a_0033,test,test_a,clear,medium_left,4,1,4
+test_a_0034,test,test_a,clear,medium_right,4,1,4
+test_a_0035,test,test_a,clear,angled_near,4,2,4 1
+test_a_0036,test,test_a,clear,large_center,5,1,5
+test_a_0037,test,test_a,clear,large_left,5,1,5
+test_a_0038,test,test_a,clear,large_right,5,1,5
+test_a_0039,test,test_a,clear,medium_center,5,1,5
+test_a_0040,test,test_a,clear,medium_left,5,1,5
+test_a_0041,test,test_a,clear,medium_right,5,1,5
+test_a_0042,test,test_a,clear,angled_near,5,1,5
+test_a_0043,test,test_a,clear,large_center,6,1,6
+test_a_0044,test,test_a,clear,large_left,6,1,6
+test_a_0045,test,test_a,clear,large_right,6,1,6
+test_a_0046,test,test_a,clear,medium_center,6,1,6
+test_a_0047,test,test_a,clear,medium_left,6,1,6
+test_a_0048,test,test_a,clear,medium_right,6,1,6
+test_a_0049,test,test_a,clear,angled_near,6,2,6 0
+test_a_0050,test,test_a,clear,large_center,7,1,7
+test_a_0051,test,test_a,clear,large_left,7,1,7
+test_a_0052,test,test_a,clear,large_right,7,1,7
+test_a_0053,test,test_a,clear,medium_center,7,1,7
+test_a_0054,test,test_a,clear,medium_left,7,1,7
+test_a_0055,test,test_a,clear,medium_right,7,1,7
+test_a_0056,test,test_a,clear,angled_near,7,2,7 2
+test_a_0057,test,test_a,clear,large_center,8,1,8
+test_a_0058,test,test_a,clear,large_left,8,1,8
+test_a_0059,test,test_a,clear,large_right,8,1,8
+test_a_0060,test,test_a,clear,medium_center,8,1,8
+test_a_0061,test,test_a,clear,medium_left,8,1,8
+test_a_0062,test,test_a,clear,medium_right,8,1,8
+test_a_0063,test,test_a,clear,angled_near,8,2,8 3
+test_a_0064,test,test_a,clear,large_center,9,1,9
+test_a_0065,test,test_a,clear,large_left,9,1,9
+test_a_0066,test,test_a,clear,large_right,9,1,9
+test_a_0067,test,test_a,clear,medium_center,9,1,9
+test_a_0068,test,test_a,clear,medium_left,9,1,9
+test_a_0069,test,test_a,clear,medium_right,9,1,9
+test_a_0070,test,test_a,clear,angled_near,9,2,9 4
+test_a_0071,test,test_a,clear,pair_mid,None,2,8 3
+test_a_0072,test,test_a,clear,pair_mid,None,2,3 6
+test_a_0073,test,test_a,clear,pair_angled,None,2,3 6
+test_a_0074,test,test_a,clear,pair_mid,None,2,6 0
+test_a_0075,test,test_a,clear,pair_mid,None,2,0 9
+test_a_0076,test,test_a,clear,pair_angled,None,2,0 9
+test_a_0077,test,test_a,clear,pair_angled,None,2,9 4
+test_a_0078,test,test_a,clear,pair_mid,None,2,4 1
+test_a_0079,test,test_a,clear,pair_angled,None,2,4 1
+test_a_0080,test,test_a,clear,pair_mid,None,2,1 7
+test_a_0081,test,test_a,clear,pair_mid,None,2,7 2
+test_a_0082,test,test_a,clear,pair_angled,None,2,7 2
+test_a_0083,test,test_a,clear,pair_mid,None,2,2 5
+test_a_0084,test,test_a,clear,triple_center,None,2,8 3
+test_a_0085,test,test_a,clear,triple_center,None,3,3 6 0
+test_a_0086,test,test_a,clear,triple_center,None,3,4 1 7
+test_a_0087,test,test_a,clear,triple_center,None,3,7 2 5
+test_a_0088,test,test_a,clear,overview_oblique,None,2,3 6
+test_a_0089,test,test_a,clear,overview_oblique,None,2,0 9
+test_a_0090,test,test_a,clear,overview_oblique,None,2,4 1
+test_a_0091,test,test_a,clear,overview_oblique,None,2,1 7
+test_b_0001,test,test_b,overcast,large_center,0,1,0
+test_b_0002,test,test_b,overcast,large_left,0,1,0
+test_b_0003,test,test_b,overcast,large_right,0,1,0
+test_b_0004,test,test_b,overcast,medium_center,0,1,0
+test_b_0005,test,test_b,overcast,medium_left,0,1,0
+test_b_0006,test,test_b,overcast,medium_right,0,1,0
+test_b_0007,test,test_b,overcast,angled_near,0,2,0 8
+test_b_0008,test,test_b,overcast,large_center,1,1,1
+test_b_0009,test,test_b,overcast,large_left,1,1,1
+test_b_0010,test,test_b,overcast,large_right,1,1,1
+test_b_0011,test,test_b,overcast,medium_center,1,1,1
+test_b_0012,test,test_b,overcast,medium_left,1,1,1
+test_b_0013,test,test_b,overcast,medium_right,1,1,1
+test_b_0014,test,test_b,overcast,angled_near,1,1,1
+test_b_0015,test,test_b,overcast,large_center,2,1,2
+test_b_0016,test,test_b,overcast,large_left,2,1,2
+test_b_0017,test,test_b,overcast,large_right,2,1,2
+test_b_0018,test,test_b,overcast,medium_center,2,1,2
+test_b_0019,test,test_b,overcast,medium_left,2,1,2
+test_b_0020,test,test_b,overcast,medium_right,2,1,2
+test_b_0021,test,test_b,overcast,angled_near,2,2,2 4
+test_b_0022,test,test_b,overcast,large_center,3,1,3
+test_b_0023,test,test_b,overcast,large_left,3,1,3
+test_b_0024,test,test_b,overcast,large_right,3,1,3
+test_b_0025,test,test_b,overcast,medium_center,3,1,3
+test_b_0026,test,test_b,overcast,medium_left,3,1,3
+test_b_0027,test,test_b,overcast,medium_right,3,1,3
+test_b_0028,test,test_b,overcast,angled_near,3,3,3 6 1
+test_b_0029,test,test_b,overcast,large_center,4,1,4
+test_b_0030,test,test_b,overcast,large_left,4,1,4
+test_b_0031,test,test_b,overcast,large_right,4,1,4
+test_b_0032,test,test_b,overcast,medium_center,4,1,4
+test_b_0033,test,test_b,overcast,medium_left,4,1,4
+test_b_0034,test,test_b,overcast,medium_right,4,1,4
+test_b_0035,test,test_b,overcast,angled_near,4,2,4 9
+test_b_0036,test,test_b,overcast,large_center,5,1,5
+test_b_0037,test,test_b,overcast,large_left,5,1,5
+test_b_0038,test,test_b,overcast,large_right,5,1,5
+test_b_0039,test,test_b,overcast,medium_center,5,1,5
+test_b_0040,test,test_b,overcast,medium_left,5,1,5
+test_b_0041,test,test_b,overcast,medium_right,5,1,5
+test_b_0042,test,test_b,overcast,angled_near,5,2,5 0
+test_b_0043,test,test_b,overcast,large_center,6,1,6
+test_b_0044,test,test_b,overcast,large_left,6,1,6
+test_b_0045,test,test_b,overcast,large_right,6,1,6
+test_b_0046,test,test_b,overcast,medium_center,6,1,6
+test_b_0047,test,test_b,overcast,medium_left,6,1,6
+test_b_0048,test,test_b,overcast,medium_right,6,1,6
+test_b_0049,test,test_b,overcast,angled_near,6,2,6 1
+test_b_0050,test,test_b,overcast,large_center,7,1,7
+test_b_0051,test,test_b,overcast,large_left,7,1,7
+test_b_0052,test,test_b,overcast,large_right,7,1,7
+test_b_0053,test,test_b,overcast,medium_center,7,1,7
+test_b_0054,test,test_b,overcast,medium_left,7,1,7
+test_b_0055,test,test_b,overcast,medium_right,7,1,7
+test_b_0056,test,test_b,overcast,angled_near,7,2,7 3
+test_b_0057,test,test_b,overcast,large_center,8,1,8
+test_b_0058,test,test_b,overcast,large_left,8,1,8
+test_b_0059,test,test_b,overcast,large_right,8,1,8
+test_b_0060,test,test_b,overcast,medium_center,8,1,8
+test_b_0061,test,test_b,overcast,medium_left,8,1,8
+test_b_0062,test,test_b,overcast,medium_right,8,1,8
+test_b_0063,test,test_b,overcast,angled_near,8,2,8 2
+test_b_0064,test,test_b,overcast,large_center,9,1,9
+test_b_0065,test,test_b,overcast,large_left,9,1,9
+test_b_0066,test,test_b,overcast,large_right,9,1,9
+test_b_0067,test,test_b,overcast,medium_center,9,1,9
+test_b_0068,test,test_b,overcast,medium_left,9,1,9
+test_b_0069,test,test_b,overcast,medium_right,9,1,9
+test_b_0070,test,test_b,overcast,pair_mid,None,2,5 0
+test_b_0071,test,test_b,overcast,pair_angled,None,2,5 0
+test_b_0072,test,test_b,overcast,pair_mid,None,2,0 8
+test_b_0073,test,test_b,overcast,pair_angled,None,2,0 8
+test_b_0074,test,test_b,overcast,pair_mid,None,2,8 2
+test_b_0075,test,test_b,overcast,pair_angled,None,2,8 2
+test_b_0076,test,test_b,overcast,pair_mid,None,2,2 4
+test_b_0077,test,test_b,overcast,pair_mid,None,2,4 9
+test_b_0078,test,test_b,overcast,pair_mid,None,2,9 7
+test_b_0079,test,test_b,overcast,pair_angled,None,2,9 7
+test_b_0080,test,test_b,overcast,pair_mid,None,2,3 6
+test_b_0081,test,test_b,overcast,pair_angled,None,2,3 6
+test_b_0082,test,test_b,overcast,pair_angled,None,2,6 1
+test_b_0083,test,test_b,overcast,triple_center,None,2,5 0
+test_b_0084,test,test_b,overcast,triple_center,None,3,0 8 2
+test_b_0085,test,test_b,overcast,triple_center,None,3,4 9 7
+test_b_0086,test,test_b,overcast,triple_center,None,3,9 7 3
+test_b_0087,test,test_b,overcast,triple_center,None,2,6 1
+test_b_0088,test,test_b,overcast,overview_oblique,None,2,0 8
+test_b_0089,test,test_b,overcast,overview_oblique,None,2,8 2
+test_b_0090,test,test_b,overcast,overview_oblique,None,2,2 4
+test_b_0091,test,test_b,overcast,overview_oblique,None,2,4 9
+tr_e_0002,train,tr_e,green,large_left,0,1,0
+tr_e_0007,train,tr_e,green,angled_near,0,2,0 8
+tr_e_0008,train,tr_e,green,large_center,1,1,1
+tr_e_0010,train,tr_e,green,large_right,1,1,1
+tr_e_0011,train,tr_e,green,medium_center,1,1,1
+tr_e_0012,train,tr_e,green,medium_left,1,1,1
+tr_e_0013,train,tr_e,green,medium_right,1,1,1
+tr_e_0015,train,tr_e,green,large_center,2,1,2
+tr_e_0017,train,tr_e,green,large_right,2,1,2
+tr_e_0018,train,tr_e,green,medium_center,2,1,2
+tr_e_0019,train,tr_e,green,medium_left,2,1,2
+tr_e_0021,train,tr_e,green,angled_near,2,2,2 6
+tr_e_0024,train,tr_e,green,large_right,3,1,3
+tr_e_0025,train,tr_e,green,medium_center,3,1,3
+tr_e_0028,train,tr_e,green,angled_near,3,1,3
+tr_e_0029,train,tr_e,green,large_center,4,1,4
+tr_e_0035,train,tr_e,green,angled_near,4,2,4 0
+tr_e_0037,train,tr_e,green,large_left,5,1,5
+tr_e_0049,train,tr_e,green,large_center,7,1,7
+tr_e_0050,train,tr_e,green,large_left,7,1,7
+tr_e_0052,train,tr_e,green,medium_center,7,1,7
+tr_e_0053,train,tr_e,green,medium_left,7,1,7
+tr_e_0054,train,tr_e,green,medium_right,7,1,7
+tr_e_0058,train,tr_e,green,medium_center,8,1,8
+tr_e_0060,train,tr_e,green,medium_right,8,1,8
+tr_e_0061,train,tr_e,green,angled_near,8,2,8 5
+tr_e_0062,train,tr_e,green,large_center,9,1,9
+tr_e_0063,train,tr_e,green,large_left,9,1,9
+tr_e_0064,train,tr_e,green,large_right,9,1,9
+tr_e_0065,train,tr_e,green,medium_center,9,1,9
+tr_e_0066,train,tr_e,green,medium_left,9,1,9
+tr_e_0068,train,tr_e,green,angled_near,9,2,9 4
+tr_e_0073,train,tr_e,green,pair_mid,None,2,4 0
+tr_e_0074,train,tr_e,green,pair_angled,None,2,4 0
+tr_e_0079,train,tr_e,green,pair_angled,None,2,5 1
+tr_e_0081,train,tr_e,green,pair_angled,None,2,1 7
+tr_e_0086,train,tr_e,green,triple_center,None,3,9 4 0
+tr_e_0088,train,tr_e,green,triple_center,None,3,5 1 7
+tr_e_0094,train,tr_e,green,overview_oblique,None,2,8 5
+tr_e_0095,train,tr_e,green,overview_oblique,None,2,5 1
+tr_f_0008,train,tr_f,overcast,large_center,1,1,1
+tr_f_0009,train,tr_f,overcast,large_left,1,1,1
+tr_f_0021,train,tr_f,overcast,angled_near,2,2,2 4
+tr_f_0027,train,tr_f,overcast,medium_right,3,1,3
+tr_f_0033,train,tr_f,overcast,medium_left,4,1,4
+tr_f_0037,train,tr_f,overcast,large_right,5,1,5
+tr_f_0041,train,tr_f,overcast,angled_near,5,2,5 1
+tr_f_0045,train,tr_f,overcast,medium_center,6,1,6
+tr_f_0052,train,tr_f,overcast,medium_center,7,1,7
+tr_f_0055,train,tr_f,overcast,angled_near,7,1,7
+tr_f_0067,train,tr_f,overcast,medium_left,9,1,9
+tr_f_0074,train,tr_f,overcast,pair_angled,None,2,1 7
+tr_f_0079,train,tr_f,overcast,pair_angled,None,2,2 4
+tr_f_0082,train,tr_f,overcast,pair_mid,None,2,3 0
+tr_f_0083,train,tr_f,overcast,pair_angled,None,2,3 0
+tr_f_0085,train,tr_f,overcast,triple_center,None,3,7 8 2
+tr_f_0088,train,tr_f,overcast,triple_center,None,3,6 3 0
+tr_f_0091,train,tr_f,overcast,overview_oblique,None,2,1 7
+tr_f_0094,train,tr_f,overcast,overview_oblique,None,2,2 4
+tr_f_0095,train,tr_f,overcast,overview_oblique,None,2,4 6
+tr_g_0001,train,tr_g,green,large_center,0,1,0
+tr_g_0002,train,tr_g,green,large_left,0,1,0
+tr_g_0004,train,tr_g,green,medium_center,0,1,0
+tr_g_0005,train,tr_g,green,medium_left,0,1,0
+tr_g_0007,train,tr_g,green,angled_near,0,2,0 6
+tr_g_0019,train,tr_g,green,medium_left,2,1,2
+tr_g_0021,train,tr_g,green,angled_near,2,2,2 7
+tr_g_0022,train,tr_g,green,large_center,3,1,3
+tr_g_0027,train,tr_g,green,medium_right,3,1,3
+tr_g_0029,train,tr_g,green,large_center,4,1,4
+tr_g_0039,train,tr_g,green,medium_center,5,1,5
+tr_g_0042,train,tr_g,green,angled_near,5,2,5 2
+tr_g_0043,train,tr_g,green,large_center,6,1,6
+tr_g_0045,train,tr_g,green,large_right,6,1,6
+tr_g_0047,train,tr_g,green,medium_left,6,1,6
+tr_g_0053,train,tr_g,green,medium_center,7,1,7
+tr_g_0054,train,tr_g,green,medium_left,7,1,7
+tr_g_0056,train,tr_g,green,angled_near,7,1,7
+tr_g_0060,train,tr_g,green,medium_center,8,1,8
+tr_g_0063,train,tr_g,green,angled_near,8,2,8 0
+tr_g_0065,train,tr_g,green,large_left,9,1,9
+tr_g_0067,train,tr_g,green,medium_center,9,1,9
+tr_g_0076,train,tr_g,green,pair_mid,None,2,6 3
+tr_g_0078,train,tr_g,green,pair_angled,None,2,3 9
+tr_g_0082,train,tr_g,green,pair_angled,None,2,5 2
+tr_g_0084,train,tr_g,green,pair_angled,None,2,2 7
+tr_g_0086,train,tr_g,green,triple_center,None,3,4 8 0
+tr_g_0090,train,tr_g,green,triple_center,None,3,1 5 2
+tr_g_0095,train,tr_g,green,overview_oblique,None,2,3 9
+tr_h_0006,train,tr_h,overcast,medium_right,0,1,0
+tr_h_0007,train,tr_h,overcast,angled_near,0,2,0 3
+tr_h_0014,train,tr_h,overcast,angled_near,1,2,1 8
+tr_h_0034,train,tr_h,overcast,angled_near,4,2,4 9
+tr_h_0040,train,tr_h,overcast,medium_right,5,1,5
+tr_h_0048,train,tr_h,overcast,angled_near,6,2,6 1
+tr_h_0055,train,tr_h,overcast,angled_near,7,2,7 2
+tr_h_0060,train,tr_h,overcast,medium_left,8,1,8
+tr_h_0062,train,tr_h,overcast,angled_near,8,2,8 4
+tr_h_0067,train,tr_h,overcast,medium_left,9,1,9
+tr_h_0069,train,tr_h,overcast,angled_near,9,2,9 5
+tr_h_0076,train,tr_h,overcast,pair_angled,None,2,2 6
+tr_h_0080,train,tr_h,overcast,pair_angled,None,2,8 4
+tr_h_0082,train,tr_h,overcast,pair_angled,None,2,4 9
+tr_h_0086,train,tr_h,overcast,triple_center,None,3,7 2 6
+tr_h_0088,train,tr_h,overcast,triple_center,None,3,4 9 5
+tr_h_0091,train,tr_h,overcast,overview_oblique,None,1,7
+tr_h_0094,train,tr_h,overcast,overview_oblique,None,2,8 4
+tr_i_0003,train,tr_i,overcast,large_right,0,1,0
+tr_i_0004,train,tr_i,overcast,medium_center,0,1,0
+tr_i_0005,train,tr_i,overcast,medium_left,0,1,0
+tr_i_0009,train,tr_i,overcast,large_left,1,1,1
+tr_i_0012,train,tr_i,overcast,medium_left,1,1,1
+tr_i_0014,train,tr_i,overcast,large_center,2,1,2
+tr_i_0018,train,tr_i,overcast,medium_left,2,1,2
+tr_i_0020,train,tr_i,overcast,angled_near,2,2,2 6
+tr_i_0022,train,tr_i,overcast,large_left,3,1,3
+tr_i_0024,train,tr_i,overcast,medium_center,3,1,3
+tr_i_0025,train,tr_i,overcast,medium_right,3,1,3
+tr_i_0026,train,tr_i,overcast,large_center,4,1,4
+tr_i_0030,train,tr_i,overcast,medium_left,4,1,4
+tr_i_0031,train,tr_i,overcast,angled_near,4,2,4 7
+tr_i_0033,train,tr_i,overcast,large_left,5,1,5
+tr_i_0035,train,tr_i,overcast,medium_center,5,1,5
+tr_i_0036,train,tr_i,overcast,medium_left,5,1,5
+tr_i_0037,train,tr_i,overcast,medium_right,5,1,5
+tr_i_0038,train,tr_i,overcast,angled_near,5,2,5 3
+tr_i_0039,train,tr_i,overcast,large_center,6,1,6
+tr_i_0041,train,tr_i,overcast,large_right,6,1,6
+tr_i_0042,train,tr_i,overcast,medium_center,6,1,6
+tr_i_0043,train,tr_i,overcast,medium_left,6,1,6
+tr_i_0045,train,tr_i,overcast,angled_near,6,1,6
+tr_i_0048,train,tr_i,overcast,medium_center,7,1,7
+tr_i_0049,train,tr_i,overcast,medium_left,7,1,7
+tr_i_0057,train,tr_i,overcast,angled_near,8,2,8 2
+tr_i_0059,train,tr_i,overcast,large_left,9,1,9
+tr_i_0063,train,tr_i,overcast,medium_right,9,1,9
+tr_i_0064,train,tr_i,overcast,angled_near,9,1,9
+tr_i_0068,train,tr_i,overcast,pair_mid,None,1,9
+tr_i_0069,train,tr_i,overcast,pair_angled,None,1,4
+tr_i_0072,train,tr_i,overcast,pair_angled,None,1,3
+tr_i_0075,train,tr_i,overcast,triple_center,None,3,6 0 9
+tr_i_0076,train,tr_i,overcast,triple_center,None,2,9 4
+tr_i_0077,train,tr_i,overcast,triple_center,None,2,1 5
+tr_i_0078,train,tr_i,overcast,triple_center,None,3,1 5 3
+tr_i_0080,train,tr_i,overcast,overview_oblique,None,2,2 6
+tr_i_0084,train,tr_i,overcast,overview_oblique,None,1,4
+tr_i_0085,train,tr_i,overcast,overview_oblique,None,2,1 5
+tr_i_0086,train,tr_i,overcast,overview_oblique,None,2,5 3
+tr_j_0001,train,tr_j,overcast,large_center,0,1,0
+tr_j_0002,train,tr_j,overcast,large_left,0,1,0
+tr_j_0003,train,tr_j,overcast,large_right,0,1,0
+tr_j_0004,train,tr_j,overcast,medium_center,0,1,0
+tr_j_0005,train,tr_j,overcast,medium_left,0,1,0
+tr_j_0008,train,tr_j,overcast,large_center,1,1,1
+tr_j_0010,train,tr_j,overcast,large_right,1,1,1
+tr_j_0011,train,tr_j,overcast,medium_center,1,1,1
+tr_j_0012,train,tr_j,overcast,medium_left,1,1,1
+tr_j_0015,train,tr_j,overcast,large_center,2,1,2
+tr_j_0020,train,tr_j,overcast,large_center,3,1,3
+tr_j_0023,train,tr_j,overcast,medium_center,3,1,3
+tr_j_0025,train,tr_j,overcast,medium_right,3,1,3
+tr_j_0026,train,tr_j,overcast,angled_near,3,2,3 7
+tr_j_0027,train,tr_j,overcast,large_center,4,1,4
+tr_j_0029,train,tr_j,overcast,medium_left,4,1,4
+tr_j_0030,train,tr_j,overcast,medium_right,4,1,4
+tr_j_0034,train,tr_j,overcast,medium_center,5,1,5
+tr_j_0036,train,tr_j,overcast,medium_right,5,1,5
+tr_j_0037,train,tr_j,overcast,angled_near,5,2,5 1
+tr_j_0039,train,tr_j,overcast,large_left,6,1,6
+tr_j_0042,train,tr_j,overcast,medium_left,6,1,6
+tr_j_0044,train,tr_j,overcast,angled_near,6,1,6
+tr_j_0050,train,tr_j,overcast,large_center,8,1,8
+tr_j_0051,train,tr_j,overcast,large_left,8,1,8
+tr_j_0052,train,tr_j,overcast,medium_center,8,1,8
+tr_j_0055,train,tr_j,overcast,angled_near,8,2,8 4
+tr_j_0058,train,tr_j,overcast,medium_center,9,1,9
+tr_j_0061,train,tr_j,overcast,angled_near,9,2,9 6
+tr_j_0062,train,tr_j,overcast,pair_mid,None,2,3 7
+tr_j_0063,train,tr_j,overcast,pair_angled,None,2,3 7
+tr_j_0065,train,tr_j,overcast,pair_angled,None,2,7 0
+tr_j_0066,train,tr_j,overcast,pair_mid,None,2,5 1
+tr_j_0068,train,tr_j,overcast,pair_angled,None,2,1 9
+tr_j_0069,train,tr_j,overcast,pair_mid,None,2,9 6
+tr_j_0070,train,tr_j,overcast,pair_angled,None,2,9 6
+tr_j_0071,train,tr_j,overcast,pair_angled,None,1,2
+tr_j_0073,train,tr_j,overcast,pair_mid,None,2,8 4
+tr_j_0074,train,tr_j,overcast,pair_angled,None,2,8 4
+tr_j_0076,train,tr_j,overcast,triple_center,None,3,3 7 0
+tr_j_0077,train,tr_j,overcast,triple_center,None,2,5 1
+tr_j_0080,train,tr_j,overcast,triple_center,None,2,2 8
+tr_j_0081,train,tr_j,overcast,triple_center,None,2,8 4
+tr_j_0084,train,tr_j,overcast,overview_oblique,None,2,0 5
+tr_j_0085,train,tr_j,overcast,overview_oblique,None,3,5 1 9
+tr_j_0087,train,tr_j,overcast,overview_oblique,None,2,9 6
+tr_j_0088,train,tr_j,overcast,overview_oblique,None,2,6 2
+tr_k_0001,train,tr_k,green,large_center,0,1,0
+tr_k_0002,train,tr_k,green,large_left,0,1,0
+tr_k_0003,train,tr_k,green,large_right,0,1,0
+tr_k_0004,train,tr_k,green,medium_center,0,1,0
+tr_k_0005,train,tr_k,green,medium_left,0,1,0
+tr_k_0006,train,tr_k,green,medium_right,0,1,0
+tr_k_0007,train,tr_k,green,angled_near,0,2,0 4
+tr_k_0008,train,tr_k,green,large_center,1,1,1
+tr_k_0009,train,tr_k,green,large_left,1,1,1
+tr_k_0010,train,tr_k,green,large_right,1,1,1
+tr_k_0011,train,tr_k,green,medium_center,1,1,1
+tr_k_0012,train,tr_k,green,medium_left,1,1,1
+tr_k_0013,train,tr_k,green,medium_right,1,1,1
+tr_k_0014,train,tr_k,green,angled_near,1,2,1 5
+tr_k_0015,train,tr_k,green,large_center,2,1,2
+tr_k_0017,train,tr_k,green,large_right,2,1,2
+tr_k_0021,train,tr_k,green,angled_near,2,1,2
+tr_k_0023,train,tr_k,green,large_left,3,1,3
+tr_k_0024,train,tr_k,green,large_right,3,1,3
+tr_k_0028,train,tr_k,green,large_left,4,1,4
+tr_k_0029,train,tr_k,green,large_right,4,1,4
+tr_k_0030,train,tr_k,green,medium_center,4,1,4
+tr_k_0031,train,tr_k,green,medium_left,4,1,4
+tr_k_0032,train,tr_k,green,medium_right,4,1,4
+tr_k_0033,train,tr_k,green,angled_near,4,1,4
+tr_k_0034,train,tr_k,green,large_center,5,1,5
+tr_k_0035,train,tr_k,green,large_left,5,1,5
+tr_k_0036,train,tr_k,green,medium_center,5,1,5
+tr_k_0037,train,tr_k,green,medium_left,5,1,5
+tr_k_0039,train,tr_k,green,large_center,6,1,6
+tr_k_0040,train,tr_k,green,large_left,6,1,6
+tr_k_0041,train,tr_k,green,large_right,6,1,6
+tr_k_0042,train,tr_k,green,medium_center,6,1,6
+tr_k_0043,train,tr_k,green,medium_left,6,1,6
+tr_k_0044,train,tr_k,green,medium_right,6,1,6
+tr_k_0045,train,tr_k,green,angled_near,6,1,6
+tr_k_0047,train,tr_k,green,large_left,7,1,7
+tr_k_0048,train,tr_k,green,large_right,7,1,7
+tr_k_0049,train,tr_k,green,medium_center,7,1,7
+tr_k_0051,train,tr_k,green,medium_right,7,1,7
+tr_k_0053,train,tr_k,green,large_center,8,1,8
+tr_k_0054,train,tr_k,green,large_left,8,1,8
+tr_k_0055,train,tr_k,green,large_right,8,1,8
+tr_k_0056,train,tr_k,green,medium_center,8,1,8
+tr_k_0058,train,tr_k,green,medium_right,8,1,8
+tr_k_0059,train,tr_k,green,angled_near,8,2,8 2
+tr_k_0060,train,tr_k,green,large_center,9,1,9
+tr_k_0061,train,tr_k,green,large_left,9,1,9
+tr_k_0062,train,tr_k,green,large_right,9,1,9
+tr_k_0063,train,tr_k,green,medium_center,9,1,9
+tr_k_0064,train,tr_k,green,medium_left,9,1,9
+tr_k_0065,train,tr_k,green,medium_right,9,1,9
+tr_k_0066,train,tr_k,green,angled_near,9,2,9 3
+tr_k_0067,train,tr_k,green,pair_angled,None,2,6 0
+tr_k_0069,train,tr_k,green,pair_angled,None,2,0 4
+tr_k_0071,train,tr_k,green,pair_angled,None,2,2 7
+tr_k_0073,train,tr_k,green,pair_angled,None,2,7 9
+tr_k_0074,train,tr_k,green,pair_mid,None,2,9 3
+tr_k_0075,train,tr_k,green,pair_angled,None,1,3
+tr_k_0077,train,tr_k,green,triple_center,None,2,0 4
+tr_k_0079,train,tr_k,green,triple_center,None,2,8 2
+tr_k_0080,train,tr_k,green,triple_center,None,2,3 1
+tr_k_0082,train,tr_k,green,overview_oblique,None,1,0
+tr_k_0085,train,tr_k,green,overview_oblique,None,2,2 7
+tr_k_0086,train,tr_k,green,overview_oblique,None,1,7
+tr_k_0087,train,tr_k,green,overview_oblique,None,2,9 3
+tr_k_0088,train,tr_k,green,overview_oblique,None,2,3 1
+tr_l_0001,train,tr_l,green,large_center,0,1,0
+tr_l_0003,train,tr_l,green,large_right,0,1,0
+tr_l_0004,train,tr_l,green,medium_center,0,1,0
+tr_l_0005,train,tr_l,green,medium_left,0,1,0
+tr_l_0006,train,tr_l,green,medium_right,0,1,0
+tr_l_0007,train,tr_l,green,angled_near,0,2,0 4
+tr_l_0008,train,tr_l,green,large_center,1,1,1
+tr_l_0009,train,tr_l,green,large_left,1,1,1
+tr_l_0010,train,tr_l,green,large_right,1,1,1
+tr_l_0012,train,tr_l,green,medium_left,1,1,1
+tr_l_0013,train,tr_l,green,medium_right,1,1,1
+tr_l_0014,train,tr_l,green,large_center,2,1,2
+tr_l_0015,train,tr_l,green,large_right,2,1,2
+tr_l_0016,train,tr_l,green,medium_center,2,1,2
+tr_l_0017,train,tr_l,green,medium_left,2,1,2
+tr_l_0018,train,tr_l,green,medium_right,2,1,2
+tr_l_0019,train,tr_l,green,angled_near,2,2,2 7
+tr_l_0020,train,tr_l,green,large_center,3,1,3
+tr_l_0021,train,tr_l,green,large_left,3,1,3
+tr_l_0022,train,tr_l,green,large_right,3,1,3
+tr_l_0023,train,tr_l,green,medium_center,3,1,3
+tr_l_0024,train,tr_l,green,medium_left,3,1,3
+tr_l_0025,train,tr_l,green,medium_right,3,1,3
+tr_l_0026,train,tr_l,green,angled_near,3,2,3 8
+tr_l_0027,train,tr_l,green,large_center,4,1,4
+tr_l_0028,train,tr_l,green,large_left,4,1,4
+tr_l_0029,train,tr_l,green,large_right,4,1,4
+tr_l_0030,train,tr_l,green,medium_center,4,1,4
+tr_l_0031,train,tr_l,green,medium_left,4,1,4
+tr_l_0032,train,tr_l,green,medium_right,4,2,4 2
+tr_l_0033,train,tr_l,green,large_center,5,1,5
+tr_l_0035,train,tr_l,green,large_right,5,1,5
+tr_l_0036,train,tr_l,green,medium_center,5,1,5
+tr_l_0037,train,tr_l,green,medium_left,5,1,5
+tr_l_0038,train,tr_l,green,large_center,6,1,6
+tr_l_0039,train,tr_l,green,large_left,6,1,6
+tr_l_0040,train,tr_l,green,large_right,6,1,6
+tr_l_0042,train,tr_l,green,medium_left,6,1,6
+tr_l_0043,train,tr_l,green,medium_right,6,1,6
+tr_l_0044,train,tr_l,green,angled_near,6,2,6 0
+tr_l_0046,train,tr_l,green,large_left,7,1,7
+tr_l_0047,train,tr_l,green,large_right,7,1,7
+tr_l_0049,train,tr_l,green,medium_left,7,1,7
+tr_l_0050,train,tr_l,green,medium_right,7,1,7
+tr_l_0051,train,tr_l,green,angled_near,7,1,7
+tr_l_0052,train,tr_l,green,large_center,8,1,8
+tr_l_0053,train,tr_l,green,large_left,8,1,8
+tr_l_0054,train,tr_l,green,large_right,8,1,8
+tr_l_0055,train,tr_l,green,medium_center,8,1,8
+tr_l_0057,train,tr_l,green,medium_right,8,1,8
+tr_l_0058,train,tr_l,green,large_center,9,1,9
+tr_l_0062,train,tr_l,green,medium_left,9,1,9
+tr_l_0065,train,tr_l,green,pair_angled,None,1,1
+tr_l_0068,train,tr_l,green,pair_angled,None,2,6 0
+tr_l_0069,train,tr_l,green,pair_angled,None,1,2
+tr_l_0072,train,tr_l,green,triple_center,None,2,8 6
+tr_l_0074,train,tr_l,green,triple_center,None,2,4 2
+tr_l_0077,train,tr_l,green,overview_oblique,None,2,1 3
+tr_l_0078,train,tr_l,green,overview_oblique,None,2,3 8
+tr_l_0079,train,tr_l,green,overview_oblique,None,1,8
+tr_l_0081,train,tr_l,green,overview_oblique,None,2,4 2
+tr_l_0082,train,tr_l,green,overview_oblique,None,2,2 7

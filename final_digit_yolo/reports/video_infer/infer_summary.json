@@ -1,0 +1,93 @@
+{
+ "weights": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\runs\\round2_extra_n_640_e40\\weights\\best.pt",
+ "imgsz": 960,
+ "conf": 0.25,
+ "iou_nms": 0.7,
+ "videos": {
+  "vid_01": {
+   "raw": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\raw\\vid_01_clear.mp4",
+   "output": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\inference_final\\vid_01_clear.mp4",
+   "name": "clear",
+   "water": "clear",
+   "frames_in": 859,
+   "frames_out": 859,
+   "fps": 30.0,
+   "size": [
+    1280,
+    720
+   ],
+   "seconds": 13.7,
+   "avg_fps": 62.8,
+   "avg_infer_ms": 12.19,
+   "pred_boxes_total": 1337
+  },
+  "vid_02": {
+   "raw": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\raw\\vid_02_green.mp4",
+   "output": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\inference_final\\vid_02_green.mp4",
+   "name": "green",
+   "water": "green",
+   "frames_in": 859,
+   "frames_out": 859,
+   "fps": 30.0,
+   "size": [
+    1280,
+    720
+   ],
+   "seconds": 13.0,
+   "avg_fps": 66.32,
+   "avg_infer_ms": 11.27,
+   "pred_boxes_total": 1334
+  },
+  "vid_03": {
+   "raw": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\raw\\vid_03_overcast.mp4",
+   "output": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\inference_final\\vid_03_overcast.mp4",
+   "name": "overcast",
+   "water": "overcast",
+   "frames_in": 859,
+   "frames_out": 859,
+   "fps": 30.0,
+   "size": [
+    1280,
+    720
+   ],
+   "seconds": 13.1,
+   "avg_fps": 65.81,
+   "avg_infer_ms": 11.4,
+   "pred_boxes_total": 1340
+  },
+  "vid_04": {
+   "raw": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\raw\\vid_04_training.mp4",
+   "output": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\inference_final\\vid_04_training.mp4",
+   "name": "training",
+   "water": "training",
+   "frames_in": 859,
+   "frames_out": 859,
+   "fps": 30.0,
+   "size": [
+    1280,
+    720
+   ],
+   "seconds": 13.8,
+   "avg_fps": 62.31,
+   "avg_infer_ms": 12.04,
+   "pred_boxes_total": 1345
+  },
+  "vid_05": {
+   "raw": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\raw\\vid_05_green_b.mp4",
+   "output": "C:\\Users\\fgz\\Desktop\\rbwokd\\final_digit_yolo\\videos\\inference_final\\vid_05_green_b.mp4",
+   "name": "green_b",
+   "water": "green",
+   "frames_in": 859,
+   "frames_out": 859,
+   "fps": 30.0,
+   "size": [
+    1280,
+    720
+   ],
+   "seconds": 14.3,
+   "avg_fps": 60.28,
+   "avg_infer_ms": 12.51,
+   "pred_boxes_total": 1327
+  }
+ }
+}

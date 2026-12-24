@@ -1,0 +1,4 @@
+file 'C:\Users\fgz\Desktop\rbwokd/final_digit_yolo\videos\round3_new\inferred/vid_r3_01_clear.mp4'
+file 'C:\Users\fgz\Desktop\rbwokd/final_digit_yolo\videos\round3_new\inferred/vid_r3_02_green.mp4'
+file 'C:\Users\fgz\Desktop\rbwokd/final_digit_yolo\videos\round3_new\inferred/vid_r3_03_overcast.mp4'
+file 'C:\Users\fgz\Desktop\rbwokd/final_digit_yolo\videos\round3_new\inferred/vid_r3_04_training.mp4'
